@@ -1,19 +1,29 @@
-# Section 01: Introduction.
+# Section 01: Introduction. ✅
 
 # What I learned.
 
-# Introduction.
+# Introduction. ✅
 
 - Some cool music here! La la la la.
 
-# What is Spring Integration?
+# What is Spring Integration? ✅
 
-<div align="center">
-    <img src="whatIsSpringIntegrationsMain.png" alt="ticket" width="600">
+<div 
+align="center">
+    <img 
+    src="whatIsSpringIntegrationsMain.png" 
+    alt="ticket" 
+    width="600"
+    />
 </div>
 
-<div align="center">
-    <img src="whatIsSpringIntegration.png" alt="ticket" width="600">
+<div 
+align="center">
+    <img 
+    src="whatIsSpringIntegration.png" 
+    alt="ticket" 
+    width="600"
+    />
 </div>
 
 1. **Spring Integration** is open source framework for the **enterprise application integrations**.

@@ -29,7 +29,7 @@ Template for the questions:
 # Quiz 07: Atomic Operations, Volatile & Metrics Practical Example.
 
 <details>
-<summary id="Question_01" open="true"> <b>Question 01.</b> </summary>
+<summary id="Question_01" open="true"/> <b>Question 01.</b> </summary>
 ````yaml
 Question 01:
 The question comes here!
@@ -70,15 +70,17 @@ align="center">
     id="studying"
     style="height: 200px; width: 900px;"
     />
-  <text>Java rabbit that goes deep into to the rabbit hole of <b>Java</b> and Java ecosystem!</text>
+  <text><b>Java rabbit</b> that goes deep into 🐇 The <b>Java Rabbit Hole, with its ecosystems</b>! 🐇 </text>
 </p>
+
 
 <p 
 align="center">
-   <img src="Java_Rabbit.gif"
-    alt="Java rabbit!" 
-    width="400" height="300"
-    />
+   <img 
+   src="Java_Rabbit.gif"
+   alt="Java rabbit!" 
+   width="400" height="300"
+   />
 </p>
 
 - For these courses one should configure **GIT** for handle projects.
@@ -183,7 +185,7 @@ align="center">
     />
 </p>
 
-All course material from *Spring Boot 3, Spring 6 & Hibernate for Beginners* by **Chad Darby** ©. 
+All course material from *Spring Boot 03, Spring 06 & Hibernate for Beginners* by **Chad Darby** ©. 
 
 > Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -247,14 +249,14 @@ align="center">
 - [x] [Section 03](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/tree/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2003#section-03-new---hibernatejpa-crud) - NEW - Hibernate/JPA CRUD. ✅
 - [x] [Section 04](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2004/README.md#section-04-new---rest-crud-apis) - NEW - REST CRUD APIs. ✅
 - [x] [Section 05](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/tree/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2005#section-05-new---rest-api-security) - NEW - REST API Security. ✅
-- [ ] [Section 06](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2006/README.md#section-06-new---spring-mvc) - Section 6: NEW - Spring MVC. ⚠️ In progress! ⚠️
-- [ ] [Section 07](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2007/README.md#section-07-new---spring-mvc-crud) - NEW - Spring MVC CRUD. ⚠️ In progress! ⚠️
-- [ ] [Section 08](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2008/README.md#section-08-new---spring-mvc-security) - NEW - Spring MVC Security. ⚠️ In progress! ⚠️
-- [ ] [Section 09](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2009/README.md#section-09-new---jpa--hibernate-advanced-mappings) - NEW - JPA / Hibernate Advanced Mappings. ⚠️ In progress! ⚠️
-- [ ] [Section 10](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2010/README.md#section-10-new---aop-aspect-oriented-programming) - NEW - AOP: Aspect-Oriented Programming. ⚠️ In progress! ⚠️
-- [ ] [Section 11](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2011/README.md#section-11-summary) - Summary. ⚠️ In progress! ⚠️
-- [ ] [Section 12](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2012/README.md#section-12-appendix) - Appendix. ⚠️ In progress! ⚠️
-- [ ] [Section 13](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2013/README.md#section-13-bonus) - Bonus. ⚠️ In progress! ⚠️
+- [x] [Section 06](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2006/README.md#section-06-new---spring-mvc) - Section 6: NEW - Spring MVC. ✅
+- [x] [Section 07](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2007/README.md#section-07-new---spring-mvc-crud) - NEW - Spring MVC CRUD. ✅
+- [x] [Section 08](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2008/README.md#section-08-new---spring-mvc-security) - NEW - Spring MVC Security. ✅
+- [x] [Section 09](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2009/README.md#section-09-new---jpa--hibernate-advanced-mappings) - NEW - JPA / Hibernate Advanced Mappings. ✅
+- [x] [Section 10](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2010/README.md#section-10-new---aop-aspect-oriented-programming) - NEW - AOP: Aspect-Oriented Programming. ✅
+- [x] [Section 11](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2011/README.md#section-11-summary) - Summary. ✅
+- [x] [Section 12](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2012/README.md#section-12-appendix) - Appendix. ✅
+- [x] [Section 13](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/blob/main/Spring%20Boot%203%2C%20Spring%206%20%26%20Hibernate%20for%20Beginners/Section%2013/README.md#section-13-bonus) - Bonus. ✅
 
 #### Additional stuff.
 
@@ -812,17 +814,11 @@ All course material from *Kubernetes Masterclass For Beginners [Hands-On]* by **
 > Multiple services communicate with each other, exchange data, depend on shared resources, and form complex interconnected ecosystems. But have you ever wondered what keeps all these services running, available, and communicating reliably? 🐟
 >
 > 🔷 Kubernetes cluster architecture — understanding control planes and worker nodes.
->
 > 🔷 Pods, Deployments, and ReplicaSets — managing application workloads.
->
 > 🔷 Services and Service Discovery — enabling communication between microservices.
->
 > 🔷 Scaling and Load Balancing — distributing workloads and handling increased demand.
->
 > 🔷 Health Checks and Probes — keeping applications healthy and traffic routed to ready instances.
->
 > 🔷 ConfigMaps, Secrets, and Namespaces — managing configuration, sensitive data, and resource isolation.
->
 > 🔷 Rolling Updates and Rollbacks — deploying changes while maintaining application availability. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
@@ -898,7 +894,6 @@ align="center">
 
 All course material from *Apache Maven: Beginner to Guru* by **John Thompson** and **Spring Ahead Code Academy** ©. With my own notes need this to manage our corporate POM :fire: $${\color{red}HELL}$$ :fire:.
 
-> 
 > By excluding the transitive dependencies causing the conflicts and explicitly including the correct versions in the POM, order was restored. No more cryptic clashes, no more mystery libraries braking the pipeline! 🐟 <br><br>
 ~ *DevelopersCradle*
 

@@ -1,18 +1,23 @@
-# Section 03: Spring Integration Components.
+# Section 03: Spring Integration Components. ✅
 
 # What I learned.
 
-# Service Activator - Get Mapping.
+# Service Activator - Get Mapping. ✅
 
-<div align="center">
-    <img src="serviceActivatorGet.png" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="serviceActivatorGet.png" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 - We're using the **Gateway interface**, with this we need to call just **one method call**!
     - Spring Integration **turn that method call into a message**, sends it to
      the **right channel** and **optionally waits for a reply**. Service Activator or other endpoint consumes it. 
 
-```
+```Java
 @MessagingGateway
 public interface EmployeeGateway {
 
@@ -21,22 +26,32 @@ public interface EmployeeGateway {
 }
 ```
 
-<div align="center">
-    <img src="MessageConsists.png" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="MessageConsists.png" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 - A `Message` in **Spring Integrations** is like **Envelope**.
     - It has **Payload**, data goes here! Like `JSON`, `String`, `Bussiness objects` ... etc.
     - It has **Headers**, metadata about the message. Like `ID`, `timestamp` ... etc.
 
-<div align="center">
-    <img src="serviceActivator.png" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="serviceActivator.png" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 - We will write the **Service Activator**.
     - The **request** goes from **Gateway (request channel)** to **Service Activator**.
 
-```
+```Java
 package com.sbi.service;
 
 import org.springframework.integration.annotation.ServiceActivator;
@@ -57,7 +72,7 @@ public class EmployeeService{
 
 - The **Controller** class that, will call this service. This is for the **GET**.
 
-```
+```Java
 package com.sbi.controller;
 
 import com.sbi.gateway.EmployeeGateway;
@@ -83,17 +98,22 @@ public class EmployeeController {
 }
 ``` 
 
-# Service Activator - Post Mapping.
+# Service Activator - Post Mapping. ✅
 
-<div align="center">
-    <img src="serviceActivatorPost.png" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="serviceActivatorPost.png" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 - The **Spring Integration Channels** are primary designed for **internal communication** inside you spring application.
 
 - The **Controller** for the `/integrations` part.
 
-```
+```Java
 package com.sbi.controller;
 
 import com.sbi.gateway.EmployeeGateway;
@@ -133,7 +153,7 @@ public class EmployeeController {
 - The **Gateway** looks like such:
     - We will call the method `hireEmployee(Employee employee)`, which in regards call the **channel** `request-hire-emp-channel`. 
 
-```
+```Java
 package com.sbi.gateway;
 
 import com.sbi.model.Employee;
@@ -156,7 +176,7 @@ public interface EmployeeGateway {
 
 - The service code, for the **POST**.
 
-```
+```Java
 package com.sbi.service;
 
 import com.sbi.model.Employee;
@@ -202,19 +222,24 @@ public class EmployeeService{
 
 - The answer from the **POST**.
 
-<div align="center">
-    <img src="answersFromThePost.png" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="answersFromThePost.png" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 1. You can see that `Permament Role` is changed into the `employeeStatus`.
 
-# Transformer.
+# Transformer. ✅
 
 > **Transformer** takes message from channel and creates new message containing converted payload.
 
 - The controller for **Transformer** logic:
 
-```
+```Java
 package com.sbi.controller;
 
 import com.sbi.gateway.EmployeeGateway;
@@ -250,7 +275,7 @@ public class EmployeeController {
 
 - The gateway interface for **Transformer** logic.
 
-```
+```Java
 package com.sbi.gateway;
 
 import com.sbi.model.Employee;
@@ -270,8 +295,7 @@ public interface EmployeeGateway {
 
 - The service class for **Transformer** logic.
 
-```
-
+``` Java
 package com.sbi.service;
 
 import com.sbi.model.Employee;
@@ -287,7 +311,6 @@ import org.springframework.stereotype.Service;
 public class EmployeeService{
 
     // TRANSFORMERS.
-
     @Transformer(inputChannel = "emp-status-channel", outputChannel = "output-channel")
     public Message<String> convertToUpperCase(Message<String> message) {
         String payload = message.getPayload();
@@ -298,14 +321,12 @@ public class EmployeeService{
     }
 
     // COMMON OUTPUT CHANNELS.
-
     @ServiceActivator(inputChannel = "output-channel")
     public void consumesStringMessage(Message<Employee> message) {
         System.out.println("Received message from output channel: " + message.getPayload());
         MessageChannel replyChannel = (MessageChannel) message.getHeaders().getReplyChannel();
         replyChannel.send(message);
     }
-
 }
 ```
 
@@ -313,13 +334,17 @@ public class EmployeeService{
 
 - My humble answer from the **GET**.
 
-<div align="center">
-    <img src="returningTransformedTextToCaller.png" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="returningTransformedTextToCaller.png" alt="ticket" 
+    width="500"
+    />
 </div>
 
 1. The **Transformer** transforms the message and returns it!
 
-# Assignment 1: Create a demo Transformer application.
+# Assignment 01: Create a demo Transformer application. ✅
 
 ```
 Create a Spring Integration application that transforms message as follows by appending a prefix and suffix as dollor sign.
@@ -343,7 +368,7 @@ new message: $$
 
 - The Controller:
 
-```
+```Java
     // Assignment 01: Create a demo Transformer application.
     @GetMapping(value = "/assigement-01/{message}")
     public String addPrefixAndPostFix(@PathVariable("message") String message)
@@ -354,7 +379,7 @@ new message: $$
 
 - The Service:
 
-```
+```Java
 //    Assignment 01: Create a demo Transformer application
 
     @Transformer(inputChannel = "assigment-01", outputChannel = "output-channel")
@@ -373,19 +398,18 @@ new message: $$
 
 - The Gateway Interface:
 
-```
+```Java
     // Assignment 01: Create a demo Transformer application.
 
     @Gateway(requestChannel = "assigment-01")
     public String addingPrefixAndPostFix(String message);
 ```
 
-# Splitter.
+# Splitter. ✅
 
 - Controller:
 
-```
-
+```Java
 package com.sbi.controller;
 
 import com.sbi.gateway.EmployeeGateway;
@@ -413,13 +437,12 @@ public class EmployeeController {
     {
         return employeeGateway.getManagerList(managers);
     }
-
 }
 ```
 
 - The Service:
 
-```
+```Java
 package com.sbi.service;
 
 import com.sbi.model.Employee;
@@ -440,7 +463,6 @@ public class EmployeeService{
 
 
     // SPLITTER.
-
     @Splitter(inputChannel = "emp-managers-channel", outputChannel = "output-channel")
     public List<Message<String>>splitMessage(Message<?> message) {
 
@@ -460,26 +482,19 @@ public class EmployeeService{
         return messages;
     }
 
-
     // COMMON OUTPUT CHANNELS.
-
     @ServiceActivator(inputChannel = "output-channel")
     public void consumesStringMessage(Message<Employee> message) {
         System.out.println("Received message from output channel: " + message.getPayload());
         MessageChannel replyChannel = (MessageChannel) message.getHeaders().getReplyChannel();
         replyChannel.send(message);
     }
-
-
 }
-
-
 ```
 
 - Gateway Interface:
 
-```
-
+```Java
 package com.sbi.gateway;
 
 import com.sbi.model.Employee;
@@ -491,22 +506,25 @@ import org.springframework.messaging.Message;
 public interface EmployeeGateway {
 
     // SPLITTER.
-
     @Gateway(requestChannel = "emp-managers-channel")
     String getManagerList(String managers);
 }
-
 ```
 
 - We can see `@Splitter(inputChannel = "emp-managers-channel", outputChannel = "output-channel")` at working, the provided list is being splitted into several return calls!
 
-<div align="center">
-    <img src="exampleOfSplitting.PNG" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="exampleOfSplitting.PNG" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 - You can see the logs:
 
-```
+```Bash
 2025-08-04T17:44:33.116+03:00  INFO 3636 --- [sprigboot-integration] [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
 2025-08-04T17:44:33.116+03:00  INFO 3636 --- [sprigboot-integration] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2025-08-04T17:44:33.117+03:00  INFO 3636 --- [sprigboot-integration] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
@@ -515,13 +533,12 @@ Received message from output channel: Simo
 Received message from output channel: Ville
 ```
 
-# Filter.
+# Filter. ✅
 
 
 - The Controller:
 
-```
-
+```Java
 package com.sbi.controller;
 
 import com.sbi.gateway.EmployeeGateway;
@@ -557,7 +574,7 @@ public class EmployeeController {
 
 - Gateway Interface:
 
-```
+```Java
 package com.sbi.gateway;
 
 import com.sbi.model.Employee;
@@ -574,21 +591,17 @@ public interface EmployeeGateway {
 
 ```
 
-
 - The Service code:
 
-```
+```Java
     // FILTER.
-
     @Filter(inputChannel = "dev-emp-channel", outputChannel = "output-channel")
     boolean filter(Message<?> message) {
         String messageLocal = message.getPayload().toString();
         return messageLocal.contains("Dev");
     }
 
-
     // COMMON OUTPUT CHANNELS.
-
     @ServiceActivator(inputChannel = "output-channel")
     public void consumesStringMessage(Message<Employee> message) {
         System.out.println("Received message from output channel: " + message.getPayload());
@@ -599,9 +612,13 @@ public interface EmployeeGateway {
 
 - We can see the logs are working when the **Filter** is **true**.
 
-
-<div align="center">
-    <img src="filterAtWorking.jpg" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="filterAtWorking.jpg" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 - You can see the logs:
@@ -611,7 +628,7 @@ public interface EmployeeGateway {
 Received message from output channel: Dev
 ```
 
-# Aggregator.
+# Aggregator. ✅
 
 - We are going to **Aggregate** following **keywords**. These came from the `splitter` method, as following `localhost:8080/integrate/getManagerList/Pekka,Simo,Ville`.
     - [Check the document](https://docs.spring.io/spring-integration/reference/aggregator.html).
@@ -626,19 +643,16 @@ Received message from output channel: Ville
 - Gateway Interface:
     - We use **splitter** gateway point.
 
-```
+```Java
     // SPLITTER.
-
     @Gateway(requestChannel = "emp-managers-channel")
     String getManagerList(String managers);
-
 ```
 
 - We are using splitter endpoint **Controller**:
 
-```
-// SPLITTER.
-
+```Java
+    // SPLITTER.
     @GetMapping(value = "/getManagerList/{managers}")
     public String getManagerList(@PathVariable("managers") String managers)
     {
@@ -653,10 +667,8 @@ Received message from output channel: Ville
         - This is more **general-purpose** version for combining for **strings**.
 
 - The Service code:
-
-```
+```Java
     // AGGREGATOR.
-
     @Aggregator(inputChannel = "managers-channel", outputChannel = "output-channel")
     Message<String> getAllManagers(List<Message<String>> messages)
     {
@@ -676,7 +688,6 @@ Received message from output channel: Ville
     }
 
     // COMMON OUTPUT CHANNELS.
-
     @ServiceActivator(inputChannel = "output-channel")
     public void consumesStringMessage(Message<Employee> message) {
         System.out.println("Received message from output channel: " + message.getPayload());
@@ -694,42 +705,42 @@ Received message from output channel: Ville
 Received message from output channel: [ Pekka & Simo & Ville ]
 ```
 
-<div align="center">
-    <img src="weAreAgrigatingWhatSpliterSplitted.jpg" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="weAreAgrigatingWhatSpliterSplitted.jpg" alt="ticket" 
+    width="500"
+    />
 </div>
 
 1. We can see that, The **Splitter** splits and **Aggregator** aggregates.
 
-# Router.
+# Router. ✅
 
 - Gateway Interface:
     - We use **Splitter** gateway point.
 
-```
+```Java
     // ROUTER.
-
     @Gateway(requestChannel = "emp-dept-channel")
     String getEmployeeDepartment(Employee employee);
 ```
 
 - We are using splitter endpoint **Controller**:
 
-```
+```Java
     // ROUTER.
-
     @GetMapping(value = "/getEmployeeDepartment")
     public String getEmployeeDepartment(@RequestBody Employee employee)
     {
         return employeeGateway.getEmployeeDepartment(employee);
     }
-
 ```
 
 - The Service code:
 
-```
+```Java
     // ROUTER.
-
     @Router(inputChannel = "emp-dept-channel")
     public String getEmployeeDepartment(Message<Employee> message) {
         String deptRoute = null;
@@ -746,13 +757,18 @@ Received message from output channel: [ Pekka & Simo & Ville ]
     }
 ```
 
-<div align="center">
-    <img src="routingTheCall.jpg" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="routingTheCall.jpg" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 1. We can see that `Routing` component, is routing the call based on the criteria and returning it to the service!
 
-# Assignment 2: Create a demo router application.
+# Assignment 02: Create a demo router application. ✅
 
 ```
 Create a Spring Integration application that routes messages based on different social media apps like Whatsapp, Instagram, Facebook and Twitter.
@@ -762,92 +778,86 @@ Create a Spring Integration application that routes messages based on different 
 ```
 
 - The Controller:
-
-```
-
-    // Assignment 02: Create a demo Transformer application.
-    @GetMapping(value = "/assigement-02")
-    public String addPrefixAndPostFix(@RequestBody Employee employee)
-    {
-        return employeeGateway.getSocialMediaApp(employee);
-    }
-```
+    ```Java
+        // Assignment 02: Create a demo Transformer application.
+        @GetMapping(value = "/assigement-02")
+        public String addPrefixAndPostFix(@RequestBody Employee employee)
+        {
+            return employeeGateway.getSocialMediaApp(employee);
+        }
+    ```
 
 - The Gateway:
-
-```
-
-    // Assignment 2: Create a demo router application.
-
-    @Gateway(requestChannel = "assigment-02")
-    public String getSocialMediaApp(String message);
-
-```
+    ```Java
+        // Assignment 2: Create a demo router application.
+        @Gateway(requestChannel = "assigment-02")
+        public String getSocialMediaApp(String message);
+    ```
 
 - The Service:
+    ```Java
+        // Assignment 2: Create a demo router application.
+        @Router(inputChannel = "assigment-02")
+        public String getSocialMediaApp(Message<Employee> message) {
+            String deptRoute = null;
 
-```
-    // Assignment 2: Create a demo router application.
-
-    @Router(inputChannel = "assigment-02")
-    public String getSocialMediaApp(Message<Employee> message) {
-        String deptRoute = null;
-
-        switch (message.getPayload().getEmployeeSocialApp()) {
-            case "WHATSAPP":
-                deptRoute = "whatsapp-channel";
-                break;
-            case "INSTAGRAM":
-                deptRoute = "instagram-channel";
-                break;
-            case "FACEBOOK":
-                deptRoute = "facebook-channel";
-                break;
-            case "TWITTER":
-                deptRoute = "twitter-channel";
-                break;
+            switch (message.getPayload().getEmployeeSocialApp()) {
+                case "WHATSAPP":
+                    deptRoute = "whatsapp-channel";
+                    break;
+                case "INSTAGRAM":
+                    deptRoute = "instagram-channel";
+                    break;
+                case "FACEBOOK":
+                    deptRoute = "facebook-channel";
+                    break;
+                case "TWITTER":
+                    deptRoute = "twitter-channel";
+                    break;
+            }
+            return deptRoute;
         }
 
-        return deptRoute;
-
+        @ServiceActivator(inputChannel = "whatsapp-channel")
+    public void getWhatsappMsg(Message<Employee> employee){
+        Message<String> whatsapp = MessageBuilder.withPayload("WHATSAPP MESSAGE").build();
+        System.out.println("Received message from : " + whatsapp.getPayload());
+        MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
+        replyChannel.send(whatsapp);
     }
 
+    @ServiceActivator(inputChannel = "instagram-channel")
+    public void getInstagramMsg(Message<Employee> employee){
+        Message<String> instagram = MessageBuilder.withPayload("INSTAGRAM MESSAGE").build();
+        System.out.println("Received message from : " + instagram.getPayload());
+        MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
+        replyChannel.send(instagram);
+    }
 
-    @ServiceActivator(inputChannel = "whatsapp-channel")
-public void getWhatsappMsg(Message<Employee> employee){
-	Message<String> whatsapp = MessageBuilder.withPayload("WHATSAPP MESSAGE").build();
-	System.out.println("Received message from : " + whatsapp.getPayload());
-	MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
-	replyChannel.send(whatsapp);
-}
+    @ServiceActivator(inputChannel = "facebook-channel")
+    public void getFacebookMsg(Message<Employee> employee){
+        Message<String> facebook = MessageBuilder.withPayload("FACEBOOK MESSAGE").build();
+        System.out.println("Received message from : " + facebook.getPayload());
+        MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
+        replyChannel.send(facebook);
+    }
 
-@ServiceActivator(inputChannel = "instagram-channel")
-public void getInstagramMsg(Message<Employee> employee){
-	Message<String> instagram = MessageBuilder.withPayload("INSTAGRAM MESSAGE").build();
-	System.out.println("Received message from : " + instagram.getPayload());
-	MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
-	replyChannel.send(instagram);
-}
+    @ServiceActivator(inputChannel = "twitter-channel")
+    public void getTwitterMsg(Message<Employee> employee){
+        Message<String> twitter = MessageBuilder.withPayload("TWITTER MESSAGE").build();
+        System.out.println("Received message from : " + twitter.getPayload());
+        MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
+        replyChannel.send(twitter);
+    }
+    ```
 
-@ServiceActivator(inputChannel = "facebook-channel")
-public void getFacebookMsg(Message<Employee> employee){
-	Message<String> facebook = MessageBuilder.withPayload("FACEBOOK MESSAGE").build();
-	System.out.println("Received message from : " + facebook.getPayload());
-	MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
-	replyChannel.send(facebook);
-}
-
-@ServiceActivator(inputChannel = "twitter-channel")
-public void getTwitterMsg(Message<Employee> employee){
-	Message<String> twitter = MessageBuilder.withPayload("TWITTER MESSAGE").build();
-	System.out.println("Received message from : " + twitter.getPayload());
-	MessageChannel replyChannel = (MessageChannel) employee.getHeaders().getReplyChannel();
-	replyChannel.send(twitter);
-}
-```
-
-<div align="center">
-    <img src="assigment2Working.jpg" alt="ticket" width="500">
+<div 
+align="center">
+    <img 
+    src="assigment2Working.jpg" 
+    alt="ticket" 
+    width="500"
+    />
 </div>
 
 1. You can see that the **assignment 2** is working.
