@@ -1102,5 +1102,76 @@ align="center">
 
 - [ ] [Check this out also](https://www.youtube.com/watch?v=bV85_gIrHTc).
 
+# OpenTelemetry Observability For Java Spring Boot Developers.
+
+<!-- 
+<p 
+align="center">
+    <img 
+    src="Spring_Boot_4_REST_APIs_Building_Modern_REST_APIs_Caption.png" 
+    id="spring" 
+    style="height: 90px; width: 1200px;"
+    />
+</p> -->
+
+<p 
+align="center">
+    <img 
+    src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description.PNG" 
+    id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description?trk=public_profile_see-credential" 
+    alt=" description!"
+    style="width: 680px;"
+    />
+</p>
+
+All course material from * dsad* by **add** and **add** ©. 
+
+> Add story here! 🐟 <br><br> ~ *DevelopersCradle*
+
+<!-- Add here link to java 22 description! -->
+
+We are using [![Java 22](https://img.shields.io/badge/Java%2022-%23ED8B00.svg?logo=openjdk&logoColor=white)](#). Instead, the which are recommended!
+
+Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
+
+This repository is made with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#), therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
+
+[Course at Udemy](#). 
+
+[Content maker](#).
 
 
+If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
+
+<!-- 
+Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
+?trk=public_profile_see-credential 
+-->
+
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="dummy!" 
+    style="width:650px;height:490px;"
+    />
+    <img 
+    src="Dummy_Cert.png"
+    id="#?trk=public_profile_see-credential" 
+    alt="Master the basics of spring integration and its components certificate!" 
+    width="600"
+    />
+</p>
+
+<br>
+
+**Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
+
+#### Progress/Curriculum.
+
+- [ ] [Section 01](#) -
+
+#### Additional stuff.
+
+- todo
