@@ -10,24 +10,24 @@ Compiling Java.
 
 # Review of Java Compile and Packaging.
 
-<img src="javaCompile.PNG"  alt="alt text" width="500"/>
+<img src="javaCompile.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. These files are getting into **javac**.
 2. Maven can handle multiple compilation tasks.
 3. `.class` files are given into the JVM runtime.
 
-<img src="packingJava.PNG"  alt="alt text" width="500"/>
+<img src="packingJava.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. Java project will have many files.
 2. Unzip will happen and **JVM** will run these.
 
-<img src="javaPackaging.PNG"  alt="alt text" width="500"/>
+<img src="javaPackaging.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. There are many ways to back Java application.
 2. The most popular one is `.jar` zip file and the simplest one.
 3. **FAT JAR** contains **all the dependencies**, Used by **Spring Boot**.
 
-<img src="javaDeployment.PNG"  alt="alt text" width="500"/>
+<img src="javaDeployment.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. Nowadays, industry is moving more into **Deployable Stand-Alone** format.
 2. Old school deployables.
@@ -87,7 +87,7 @@ cd temp
 unzip myjar.jar
 ```
 
-<img src="noticeTheUnzipFiles.JPG"  alt="alt text" width="500"/>
+<img src="noticeTheUnzipFiles.JPG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. Notice the **unzipped** files, there is more than one file!
     - `META-INF` folder.
@@ -126,7 +126,7 @@ public class HelloWorld {
 - To **Run** this in the **Windows**, we can run the:
     - `java -classpath ".;lib/*" HelloWorld`.
 
-<img src="weCanSeeTheOutputWorkingCorrectly.JPG"  alt="alt text" width="500"/>
+<img src="weCanSeeTheOutputWorkingCorrectly.JPG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. As you can see, the imported library working, the second print is in **lower** cases.
 

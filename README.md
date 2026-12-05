@@ -270,6 +270,7 @@ align="center">
 - [ ] Section 05 - Spring Boot REST Security with JPA/Hibernate Tutorial.
 - [ ] Make Chapters/headings when reviewing.
 - [ ] Remove numbers from packages.
+- [ ] Name got changed to the `Spring Boot 4, Spring 7 & Hibernate for Beginners` rename folders and other as following!
 
 <details>
 

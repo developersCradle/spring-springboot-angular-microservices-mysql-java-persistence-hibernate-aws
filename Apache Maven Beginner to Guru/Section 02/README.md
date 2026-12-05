@@ -10,15 +10,15 @@ Getting Started.
 
 # System Requirements.
 
-<img src="systemReq.PNG"  alt="alt text" width="500"/>
+<img src="systemReq.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
-<img src="osReq.PNG"  alt="alt text" width="500"/>
+<img src="osReq.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
-<img src="javaReq.PNG"  alt="alt text" width="500"/>
+<img src="javaReq.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 - `OpenJDK` in the past were really buggy, now it's fine.
 
-<img src="IDErequirement.PNG"  alt="alt text" width="500"/>
+<img src="IDErequirement.PNG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 # Maven Installation.
 

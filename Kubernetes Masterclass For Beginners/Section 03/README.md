@@ -6,13 +6,13 @@ Pod.
 
 # 13. Introduction.
 
-<img src="pod.PNG"  alt="alt text" width="500"/>
+<img src="pod.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 - In Java basic building block would be **Java** class.
 
-<img src="summaryDocker.PNG"  alt="alt text" width="500"/>
+<img src="summaryDocker.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
-<img src="pod2.PNG"  alt="alt text" width="500"/>
+<img src="pod2.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Smallest of unit of k8.
 2. Pod can **run one or more containers**.
@@ -21,7 +21,7 @@ Pod.
 
 # 14. Simple Pod Creation
 
-<img src="yaml.PNG"  alt="alt text" width="500"/>
+<img src="yaml.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. `kind` what **kind/type** of Kubernetes resource you will be creating.
 2. `spec` will have parameters for creating of the **type/resource**.
@@ -78,11 +78,11 @@ spec:
 - To get information about the **resource**, we can use the command `resource` example of such. `kubectl describe pod`
     - If we don't have **pod** created, we can create such with following command `kubectl create -f 01-simple-pod.yaml`.
 
-<img src="eventsFromDescribeCommand.PNG"  alt="alt text" width="600"/>
+<img src="eventsFromDescribeCommand.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. This part is one super important when debugging.
 
-<img src="kubectl describe.PNG"  alt="alt text" width="600"/>
+<img src="kubectl describe.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. **First** (the **scheduler**) we assign `worker node` to run the **pod**. 
 2. **Second** (the **kubelet**) Kubelet got the work, "the pod". What it needs to get it to work?
@@ -94,7 +94,7 @@ spec:
 
 # 17. [Quick-Note] - apply Command.
 
-<img src="podUpdate.PNG"  alt="alt text" width="600"/>
+<img src="podUpdate.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. We can change the version of pod, or update its fields using `apply` command.
 
@@ -104,14 +104,14 @@ spec:
 
 # 18. Image Pull Backoff.
 
-<img src="errorToInspectWithDescribe.PNG"  alt="alt text" width="700"/>
+<img src="errorToInspectWithDescribe.PNG"  alt="Kubernetes masterclass for beginners course!" width="700"/>
 
 1. We can see from **describe** that there was error pulling error!
 2. You can see the first step have been made, and how long it took `scheduler` to execute! 
 
 # 19. Crash Loop Backoff.
 
-<img src="kubectl describe second.PNG"  alt="alt text" width="700"/>
+<img src="kubectl describe second.PNG"  alt="Kubernetes masterclass for beginners course!" width="700"/>
 
 1. You can tell that, pulling off this image is having problem.
 
@@ -119,14 +119,14 @@ spec:
 
 # 20. Pod Status.
 
-<img src="podStatus.PNG"  alt="alt text" width="700"/>
+<img src="podStatus.PNG"  alt="Kubernetes masterclass for beginners course!" width="700"/>
 
 1. In Happy case, **1/1** is running.
 2. Failed case, **0/1**.
 
 - This is what you mostly see.
 
-<img src="mostOfPodStatuses.PNG"  alt="alt text" width="700"/>
+<img src="mostOfPodStatuses.PNG"  alt="Kubernetes masterclass for beginners course!" width="700"/>
 
 1. This is when the **workload** has been run successfully. 
 2. **Kubelet** is retrying the connection. There were error in running container.
@@ -202,7 +202,7 @@ spec:
 
 - We have been running `ngnix` container, not connected to the homepage.
 
-<img src="portFoward.PNG"  alt="alt text" width="700"/>
+<img src="portFoward.PNG"  alt="Kubernetes masterclass for beginners course!" width="700"/>
 
 1. These containers are connected to with node network.
   - Every container has their own IP-address.
@@ -213,7 +213,7 @@ spec:
   - We can **simplify** this one with the **port forwarding** concept.
     - This is super simple.
 
-<img src="portFowardTec.PNG"  alt="alt text" width="700"/>
+<img src="portFowardTec.PNG"  alt="Kubernetes masterclass for beginners course!" width="700"/>
 
 1. This creates simple pipe between you machine and your node.
 
@@ -260,7 +260,7 @@ spec:
 
 - Pod is having automatically `restartPolicy: Always`.
 
-<img src="restartingPolicy.PNG"  alt="alt text" width="600"/>
+<img src="restartingPolicy.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. You can see that **Kubelet** is having restarts many times with the restart policy.
 
@@ -270,11 +270,11 @@ spec:
 
 # 27. Docker - ENTRYPOINT vs CMD.
 
-<img src="DockeImage.PNG"  alt="alt text" width="600"/>
+<img src="DockeImage.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
-<img src="entryPoint.PNG"  alt="alt text" width="600"/>
+<img src="entryPoint.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
-<img src="kubernetesTerminologies.PNG"  alt="alt text" width="600"/>
+<img src="kubernetesTerminologies.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. **Docker** and **Kubernetes** terms are different.
 

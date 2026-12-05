@@ -10,22 +10,22 @@ Kubernetes Cluster.
 
 # 5. Kubernetes Architecture - Master.
 
-<img src="kubernetesCluster.PNG"  alt="alt text" width="500"/>
+<img src="kubernetesCluster.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Kubernetes is cluster of machines.
     - We will run our application inside our cluster.
     
-<img src="kubernetesCluster2.PNG"  alt="alt text" width="500"/>
+<img src="kubernetesCluster2.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Usually you will have **one or more** **master/control-plane**. 
 2. Many nodes.
 
-<img src="kubernetesClusterComponents.PNG"  alt="alt text" width="500"/>
+<img src="kubernetesClusterComponents.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. **Master** has 4 **Components**.
     - Every of these will have different role.
 
-<img src="kubernetesClusterDiagram.PNG"  alt="alt text" width="500"/>
+<img src="kubernetesClusterDiagram.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 Master node with the **4 components**:
 1. **api-server**.
@@ -46,11 +46,11 @@ When sending request to **api-server**:
 
 # 6. Kubernetes Architecture - Nodes.
 
-<img src="nodeArchitecture.PNG" alt="alt text" width="500"/>
+<img src="nodeArchitecture.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Components of the **nodes**. You can think of operations that mimics **JRE world** of Java.
 
-<img src="kubernetesClusterDiagramNodePerspective.PNG"  alt="alt text" width="500"/>
+<img src="kubernetesClusterDiagramNodePerspective.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 - Example of **request** where **app A** will be talking **app B**. 
 
@@ -59,7 +59,7 @@ When sending request to **api-server**:
 2. **Kublets** are running inside **nodes**. This agent is running each **node** waiting for instruction from master/api-server.
     - **Kublet** will immediately create **containers-runtime** with health check.
 
-<img src="kubeProxy.PNG" alt="alt text" width="500"/>
+<img src="kubeProxy.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Two instances of app **B**.
 2. One instance of app **A**.
@@ -71,19 +71,19 @@ When sending request to **api-server**:
 
 # 7. Tools Install.
 
-<img src="tools.PNG" alt="alt text" width="500"/>
+<img src="tools.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 - We are not using Docker Kubernetes add-on.
     - We are using **kinds**.
 
 - Installing tool like **Kinds** in **windows**. [Tool](https://kind.sigs.k8s.io/docs/user/quick-start/).
 
-<img src="tools2.PNG" alt="alt text" width="500"/>
+<img src="tools2.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. We are using the **kind** for setting up Kubernetes.
     - Kind is for **local cluster**.
 
-<img src="k8Cluster.PNG" alt="alt text" width="500"/>
+<img src="k8Cluster.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. **Kind** is for creating cluster.
     - Uses docker containers for packing.
@@ -93,7 +93,7 @@ When sending request to **api-server**:
 
 - So this will be like **docker inside docker**. 
 
-<img src="cluster.PNG" alt="alt text" width="500"/>
+<img src="cluster.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. These **clusters** will be hosted by big companies.
 
@@ -123,7 +123,7 @@ nodes:
     - This will have two **workers** node.
     - One **Master** node.
 
-<img src="kindCreatedCluster.PNG" alt="alt text" width="500"/>
+<img src="kindCreatedCluster.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. As you can see the **kind** has created cluster.
     - And master is exposing some **ports**.
@@ -135,7 +135,7 @@ nodes:
 
 - You can see the cluster configuration with **kubectl** command: `kubectl version --output==yaml` with this **k8** can talk the cluster master.
 
-<img src="kubectlConfig.PNG" alt="alt text" width="500"/>
+<img src="kubectlConfig.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. There is for configuration for client.
 2. There is for configuration for server.
@@ -145,11 +145,11 @@ nodes:
 
 # 10. Kube Config.
 
-<img src="kubeConfig.PNG" alt="alt text" width="500"/>
+<img src="kubeConfig.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. K8 will be looking for the configuration, usually this is found from `home` directly.
 
-<img src="kubernetesClusterConfig.PNG" alt="alt text" width="500"/>
+<img src="kubernetesClusterConfig.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. When `kubectl` wants to talk to **master**, it will look for the `config` file.
 
@@ -168,14 +168,14 @@ nodes:
 
 - After deleting, we cannot find the server version. `kubectl version --output=yaml`.
 
-<img src="serversVersionNotFound.PNG" alt="alt text" width="500"/>
+<img src="serversVersionNotFound.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Server version not found.
 
 # 12. Summary.
 
-<img src="summary.PNG" alt="alt text" width="500"/>
+<img src="summary.PNG" alt="Kubernetes masterclass for beginners course!" width="500"/>
 
 1. Master is managing the work.
 
-<img src="summary2.PNG" alt="alt text" width="400"/>
+<img src="summary2.PNG" alt="Kubernetes masterclass for beginners course!" width="400"/>

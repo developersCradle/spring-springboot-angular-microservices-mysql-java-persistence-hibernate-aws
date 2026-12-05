@@ -46,7 +46,7 @@ Getting Started with Maven.
 
 - We will make the `.jar` file with the `mvn package`.
 
-<img src="mvn package command in action.JPG"  alt="alt text" width="500"/>
+<img src="mvn package command in action.JPG"  alt="Apache maven: beginner to guru course!" width="500"/>
 
 1. You can see that **target** folder is made, also there is `SNAPSHOT` version in folder.
 
@@ -116,13 +116,13 @@ Build-Jdk-Spec: 21
 
 - **Enable Auto-import** can be making pc slower for bigger projects, where there are multiple decencies.
 
-<img src="intelliJRunningTheMvnClean.JPG"  alt="alt text" width="300"/>
+<img src="intelliJRunningTheMvnClean.JPG"  alt="Apache maven: beginner to guru course!" width="300"/>
     
 1. Running the **mvn clean** is fundamentally the same as running inside the **IntelliJ** maven lifecycle methods.
 
 # Assignment - Add StringUtils Dep to Project.
 
-<img src="assigment.JPG"  alt="alt text" width="600"/>
+<img src="assigment.JPG"  alt="Apache maven: beginner to guru course!" width="600"/>
 
 1. **Question 1:**
     - Use IDE to add **Apache StringUtils** to the project  

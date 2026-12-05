@@ -6,14 +6,14 @@ Docker Compose.
 
 # 48. Intro.
 
-<img src="dockerCompose.PNG"  alt="alt text" width="500"/>
+<img src="dockerCompose.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
 
 - We have many commands for **Docker**. The **Docker Compose** is doing this, but in the **Declarative way**.
     - This will be **yaml** file.
 
 - Example of **Yaml** file.
 
-<img src="dockerCompose2.PNG"  alt="alt text" width="500"/>
+<img src="dockerCompose2.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
 
 # 49. Docker Compose - Demo - Part 1.
 
@@ -135,7 +135,7 @@ environment:
     - input=56
 ```
 
-<img src="envVariablesOnUserDefined.PNG"  alt="alt text" width="500"/>
+<img src="envVariablesOnUserDefined.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
 
 1. As you can see the following configuration will provide startup variables to the image.
 
