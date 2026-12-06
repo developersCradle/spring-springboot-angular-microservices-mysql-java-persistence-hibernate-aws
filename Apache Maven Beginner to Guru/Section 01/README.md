@@ -114,9 +114,3 @@ width="500"
 - The course is using the **GitHub** workflow.
     - There will be end and start checkpoint.
         - You can `compare` the solutions, when there is error.
-
-
-
-todo jatka tästä ✅
-
-todo muuta kaikki alt tekstit

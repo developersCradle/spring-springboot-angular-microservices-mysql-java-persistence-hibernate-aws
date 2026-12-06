@@ -5,7 +5,7 @@ NEW - Hibernate/JPA CRUD.
 # What I Learned.
 
 <div align="center">
-	<img src="whatIsHibernate.JPG" alt="alt text" width="600"/>
+	<img src="whatIsHibernate.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Lot of enterprise companies uses **Hibernate**
@@ -13,19 +13,19 @@ NEW - Hibernate/JPA CRUD.
 - Used retrieving and saving file from/to database
 
 <div align="center">
-	<img src="benefitsOfHibernate.JPG" alt="alt text" width="600"/>
+	<img src="benefitsOfHibernate.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Less JDBC code with usage of **ORM**
 
 <div align="center">
-	<img src="orm.JPG" alt="alt text" width="600"/>
+	<img src="orm.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Camel case naming
 
 <div align="center">
-	<img src="onlyspesification.JPG" alt="alt text" width="600"/>
+	<img src="onlyspesification.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Remember its only specification
@@ -35,7 +35,7 @@ NEW - Hibernate/JPA CRUD.
 - [JPA Vendor Implementation](luv2code.com/jpa-spec)
 
 <div align="center">
-	<img src="jpaVendorImplementation.JPG" alt="alt text" width="600"/>
+	<img src="jpaVendorImplementation.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Meaning we could easily "technically" swap JPA Implementation to another
@@ -43,7 +43,7 @@ NEW - Hibernate/JPA CRUD.
         - You could switch to Vendor XYZ
 
 <div align="center">
-	<img src="JPAVendorImplementationSwapping.JPG" alt="alt text" width="600"/>
+	<img src="JPAVendorImplementationSwapping.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Example **ExlipseLink** is no more around!
@@ -51,13 +51,13 @@ NEW - Hibernate/JPA CRUD.
 - This is the benefit for Coding **STANDARD API** for ORM
 
 <div align="center">
-	<img src="JPAVendorImplementationSwapping2.JPG" alt="alt text" width="600"/>
+	<img src="JPAVendorImplementationSwapping2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="savingAJavaObjectWithJPA.JPG" alt="alt text" width="600"/>
+	<img src="savingAJavaObjectWithJPA.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Behind the scenes Hibernates implementation of JPA will do all the work for you. **MAKING ALL SQL RELATED THINGS**
@@ -65,7 +65,7 @@ NEW - Hibernate/JPA CRUD.
 - In old days you had to write SQL code for these operations, now hibernate does all the work for you!
 
 <div align="center">
-	<img src="retrieveingJavaObjectWithJPA.JPG" alt="alt text" width="600"/>
+	<img src="retrieveingJavaObjectWithJPA.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Technique for retrieving Student from database. Using **Primary Key** 
@@ -82,7 +82,7 @@ Student myStudent = entityManager.find(Student.calss, theId);
 - TODO too joku JDBC kurssi, koska historian havina.
 
 <div align="center">
-	<img src="queryingForJavaObjects.JPG" alt="alt text" width="600"/>
+	<img src="queryingForJavaObjects.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We are using simple **JPA query language** We are not writing any **SQL** code!
@@ -92,7 +92,7 @@ Student myStudent = entityManager.find(Student.calss, theId);
 - JDBC is still **used background** of JPA/Hibernate
 
 <div align="center">
-	<img src="JPA_JDBC.JPG" alt="alt text" width="600"/>
+	<img src="JPA_JDBC.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
     
 - MySQL is being used here.
@@ -133,20 +133,20 @@ CREATE TABLE `student` (
 ```
 
 <div align="center">
-	<img src="SpringBootDefaultsetting.JPG" alt="alt text" width="600"/>
+	<img src="SpringBootDefaultsetting.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="applicationProperryWillBeUsed.JPG" alt="alt text" width="600"/>
+	<img src="applicationProperryWillBeUsed.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We will be using following configurations, **db** which we created previously
 2. Data source URL
 
 <div align="center">
-	<img src="creatingSpringBootAppConsole.JPG" alt="alt text" width="600"/>
+	<img src="creatingSpringBootAppConsole.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. **CommandLineRunner** is **Spring Boot** hook to run after **Spring Boot** have been loaded
@@ -166,7 +166,7 @@ CREATE TABLE `student` (
 ```
 
 <div align="center">
-	<img src="settingUpJdbc.JPG" alt="alt text" width="600"/>
+	<img src="settingUpJdbc.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 </div>
 
@@ -174,13 +174,13 @@ CREATE TABLE `student` (
 
 
 <div align="center">
-<img src="logsForConnecting.JPG" alt="alt text" width="600"/	>
+<img src="logsForConnecting.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/	>
 </div>
 
 1. We can see that our JDBC drivers successfully logged in to Database
 
 <div align="center">
-	<img src="ourCodeAfterBeans.JPG" alt="alt text" width="600"/>
+	<img src="ourCodeAfterBeans.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We can see our CondeLineRunner is working, executed after bean have been loaded
@@ -191,7 +191,7 @@ CREATE TABLE `student` (
 2. Make Java Code to perform database operation
 
 <div align="center">
-	<img src="entity.JPG" alt="alt text" width="600"/>
+	<img src="entity.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
@@ -199,7 +199,7 @@ CREATE TABLE `student` (
 - Entity class should have:
 
 <div align="center">
-	<img src="entityClass.JPG" alt="alt text" width="600"/>
+	<img src="entityClass.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 ## Java annotations
@@ -208,13 +208,13 @@ CREATE TABLE `student` (
 2. Map fields to database columns
 
 <div align="center">
-	<img src="mappingStep1.JPG" alt="alt text" width="600"/>
+	<img src="mappingStep1.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We are mapping entity maps to database table
 
 <div align="center">
-	<img src="mappingColumns.JPG" alt="alt text" width="600"/>
+	<img src="mappingColumns.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We are using `@Column` to map column to database column
@@ -222,7 +222,7 @@ CREATE TABLE `student` (
 - Notice also Java class naming and database naming are different.
 
 <div align="center">
-	<img src="usingColumnAnnotation.JPG" alt="alt text" 	width="600"/>
+	<img src="usingColumnAnnotation.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" 	width="600"/>
 </div>
 
 1. `@Column` is optional, but **recommended**. When you will refactor your code your column names could get messed up!
@@ -242,7 +242,7 @@ CREATE TABLE student (
 - Same in Java annotations
 
 <div align="center">
-	<img src="JPAclass.JPG" alt="alt text" width="600"/>
+	<img src="JPAclass.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - In JPA world we need to specify **primary key**
@@ -252,7 +252,7 @@ CREATE TABLE student (
 ## Different ID generation strategies
 
 <div align="center">
-	<img src="IDgeneratingStrategyes.JPG" alt="alt text" width="600"/>
+	<img src="IDgeneratingStrategyes.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. `GenrationType.IDENTITY` is most recommended, it should cover most of the cases
@@ -356,20 +356,20 @@ public class Student {
 - It's common to have **D**ata **A**ccess **O**bject(**DAO**)
 
 <div align="center">
-	<img src="DAO.JPG" alt="alt text" width="600"/>
+	<img src="DAO.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. **DAO** is between App and Database. This is like helper class
 
 <div align="center">
-	<img src="daoOperators.JPG" alt="alt text" width="600"/>
+	<img src="daoOperators.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 
 - It's good to plan operations for **DAO**. In our example we are going to use such.
 
 <div align="center">
-	<img src="DAOwithJPAmanager.JPG" alt="alt text" width="600"/>
+	<img src="DAOwithJPAmanager.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - **DAO** communicates with **Entity Manager**, which in return communicates with **our database**
@@ -377,20 +377,20 @@ public class Student {
 2. Main component for **saving/getting** entities
 
 <div align="center">
-	<img src="JPAentityManager.JPG" alt="alt text" width="600"/>
+	<img src="JPAentityManager.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <hr>
 
 <div align="center">
-	<img src="1.JPG" alt="alt text" width="600"/>
+	<img src="1.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Student is our JPA Entity class which we did mapping!
 2. Saves given Student
 
 <div align="center">
-	<img src="2.JPG" alt="alt text" width="600"/>
+	<img src="2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. **StudentDAO** implementation from interface, which we created in step 1.
@@ -399,13 +399,13 @@ public class Student {
 4. We are using our **EntityManager** to save our Student **DAO**
 
 <div align="center">
-	<img src="transactional.JPG" alt="alt text" width="600"/>
+	<img src="transactional.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="2transActional.JPG" alt="alt text" width="600"/>
+	<img src="2transActional.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We want to tell this action is **Transactional**. This annotation is form Spring Framework
@@ -416,7 +416,7 @@ public class Student {
 
 
 <div align="center">
-	<img src="repository.JPG" alt="alt text" width="600"/>
+	<img src="repository.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. This is subcomponent. It is for **DAO**
@@ -424,7 +424,7 @@ public class Student {
 - There is reason why we would apply `@Repository` for our **DAO**
 
 <div align="center">
-	<img src="whyApplyRepositoryForDAO.JPG" alt="alt text" width="600"/>
+	<img src="whyApplyRepositoryForDAO.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
@@ -432,13 +432,13 @@ public class Student {
 - Using `@Repository` in our implementation
 
 <div align="center">
-	<img src="2repository.JPG" alt="alt text" width="600"/>
+	<img src="2repository.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="3.JPG" alt="alt text" width="600"/>
+	<img src="3.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Executed after Beans have been **loaded**
@@ -466,13 +466,13 @@ private Object createStudent(StudentDAO studentDAO) {
 - You can see **Paul** gets saved into database.
 
 <div align="center">
-	<img src="saveingToDb.JPG" alt="alt text" width="600"/>
+	<img src="saveingToDb.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="someDatabaseTables.JPG" alt="alt text" width="600"/>
+	<img src="someDatabaseTables.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Saving multiple **Students**.
@@ -494,7 +494,7 @@ private Object createStudent(StudentDAO studentDAO) {
 ```
 
 <div align="center">
-	<img src="autoIncrementAtWork.JPG" alt="alt text" width="600"/>
+	<img src="autoIncrementAtWork.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
@@ -511,13 +511,13 @@ ALTER TABLE student_tracker.student auto_increment=3000
 
 
 <div align="center">
-	<img src="AlterTableWorkingWithDifferentAutoIncrent.JPG" alt="alt text" width="600"/>
+	<img src="AlterTableWorkingWithDifferentAutoIncrent.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="entityFind.JPG" alt="alt text" width="600"/>
+	<img src="entityFind.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 d
@@ -528,13 +528,13 @@ d
 # Retrieving a Java Object With JPA.
 
 <div align="center">
-	<img src="retrieveingJavaObjectWithJPA2.JPG" alt="alt text" width="600"/>
+	<img src="retrieveingJavaObjectWithJPA2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="entityFind.JPG" alt="alt text" width="600"/>
+	<img src="entityFind.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 </div>
 
@@ -549,7 +549,7 @@ d
 <br>
 
 <div align="center">
-	<img src="jpqlLanguage.JPG" alt="alt text" width="600"/>
+	<img src="jpqlLanguage.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Remember **(s)**, since objects are queried thought **entity manager**. Query Language is used to retrieve multiple objects.
@@ -559,13 +559,13 @@ d
 3. **JPQL** is based on **entity names** and **entity fields** rather than **table name** and **table fields** like in **SQL**.
 
 <div align="center">
-	<img src="retrieveingAllStudents.JPG" alt="alt text" width="600"/>
+	<img src="retrieveingAllStudents.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. This is names in **Entity** not database tables. All **JPQL syntax** is based on **Entity Names** and **Entity Fields**.
 
 <div align="center">
-	<img src="retrievingStudentsWithName.JPG" alt="alt text" width="600"/>
+	<img src="retrievingStudentsWithName.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
@@ -573,20 +573,20 @@ d
 - You can use **OR** also..
 
 <div align="center">
-	<img src="retrievingStudentsOr.JPG" alt="alt text" width="600"/>
+	<img src="retrievingStudentsOr.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Using **LIKE** Ends in `luv2code.com`.
 
 <div align="center">
-	<img src="retrievingStudentsLike.JPG" alt="alt text" width="600"/>
+	<img src="retrievingStudentsLike.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 
 <br>
 
 <div align="center">
-	<img src="jpqlNamedParameters.JPG" alt="alt text" 	width="600"/>
+	<img src="jpqlNamedParameters.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" 	width="600"/>
 </div>
 
 1. **JPQL Named Parameter** are prefixed with a colon `:`.
@@ -605,7 +605,7 @@ d
 ```
 
 <div align="center">
-	<img src="typedQuery.JPG" alt="alt text" width="600"/>
+	<img src="typedQuery.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - After semicolons come place filler
@@ -622,7 +622,7 @@ return theQuery.getResultList();
 ```
 
 <div align="center">
-	<img src="typedQueryFindLastNameWorking.JPG" alt="alt text" width="600"/>
+	<img src="typedQueryFindLastNameWorking.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 # Updating an Object.
@@ -643,14 +643,14 @@ entityManager.merge(theStudent); // Updating the entity, with MERGE!
 
 
 <div align="center">
-	<img src="updateForAllStudents.JPG" alt="alt text" width="600"/>
+	<img src="updateForAllStudents.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Field of the entity
 
 
 <div align="center">
-	<img src="updatingPatient.JPG" alt="alt text" width="600"/>
+	<img src="updatingPatient.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We can use `@Transactional` since we rare performing updating old pation
@@ -658,13 +658,13 @@ entityManager.merge(theStudent); // Updating the entity, with MERGE!
 # Delete student and student(s) 
 
 <div align="center">
-	<img src="deleteStudent.JPG" alt="alt text" width="600"/>
+	<img src="deleteStudent.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="DeleteBasedOnCondition.JPG" alt="alt text" width="600"/>
+	<img src="DeleteBasedOnCondition.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Updating is generic term. **Here** we are modifying the database.
@@ -688,7 +688,7 @@ int numRowsDelted = entityManager.createQuery("DELETE FROM Student")
 ```
 
 <div align="center">
-	<img src="creatingDatabaseOnFly.JPG" alt="alt text" width="600"/>
+	<img src="creatingDatabaseOnFly.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 
@@ -700,7 +700,7 @@ int numRowsDelted = entityManager.createQuery("DELETE FROM Student")
 - When starting your application JPA/Hibernate will **Drop** and **Create** tables, based on JPA/Hibernate annotations in Java Code.
 
 <div align="center">
-	<img src="creatingTablesInJPAnnotation.JPG" alt="alt text" width="600"/>
+	<img src="creatingTablesInJPAnnotation.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 2. Such will be created based on annotation provided by **1.**
@@ -708,7 +708,7 @@ int numRowsDelted = entityManager.createQuery("DELETE FROM Student")
 - Different values for configurations.
 
 <div align="center">
-	<img src="configuringApplicationTableCreation.JPG" alt="alt text" width="600"/>
+	<img src="configuringApplicationTableCreation.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. When all database tables are dropped all data will be lost. This is convenient when **Unit testing**
@@ -716,25 +716,25 @@ int numRowsDelted = entityManager.createQuery("DELETE FROM Student")
 ### Create configuration
 
 <div align="center">
-	<img src="createConfiguration.JPG" alt="alt text" width="600"/>
+	<img src="createConfiguration.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="updateConfiguration.JPG" alt="alt text" width="600"/>
+	<img src="updateConfiguration.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - Careful using this for basic projects.
 
 <div align="center">
-	<img src="warning.JPG" alt="alt text" width="600"/>
+	<img src="warning.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 ### What you should do.
 
 <div align="center">
-	<img src="recommendation.JPG" alt="alt text" width="600"/>
+	<img src="recommendation.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 2. We don't recommend this

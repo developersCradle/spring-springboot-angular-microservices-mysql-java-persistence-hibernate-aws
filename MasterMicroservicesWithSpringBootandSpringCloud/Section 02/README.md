@@ -8,11 +8,11 @@ Introduction.
 
 - Web apps in web, is fb web service?
 
-<img src="webServicesSummary.PNG"  alt="alt text" width="500"/>
+<img src="webServicesSummary.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 - HTML is not for designed for **application** to **application**
 
-<img src="webServices.PNG"  alt="alt text" width="500"/>
+<img src="webServices.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. I could separate business logic and data to serve new consumers. Wrong way to deploy app. We would need always to publish new **.jar** in enterprise environment.
 
@@ -21,23 +21,23 @@ Introduction.
 > interoperable machine-to-machine
 > interaction over network.
 
-<img src="app.PNG"  alt="alt text" width="500"/>
+<img src="app.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. This application is **not** designed for **web services**!
     - It is designed for **human** to **human** interaction!
 
 ### Web service should be having
 
-<img src="webServicesAreDesigned.PNG"  alt="alt text" width="500"/>
+<img src="webServicesAreDesigned.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 # 7. Important How Questions related to Web Services
 
 - **Application** calling **Web Service** and its responding.
 
-<img src="webServiceWorking.PNG"  alt="alt text" width="500"/>
+<img src="webServiceWorking.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 
-<img src="platformIndependent.PNG"  alt="alt text" width="500"/>
+<img src="platformIndependent.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 - Not platform independent.
 
@@ -47,15 +47,15 @@ Introduction.
 
 - There is **two** popular data exchange format.
 
-<img src="xml.PNG"  alt="alt text" width="500"/>
+<img src="xml.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 <br>
 
-<img src="json.PNG"  alt="alt text" width="500"/>
+<img src="json.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 <br>
 
-<img src="serviceDefination.PNG"  alt="alt text" width="500"/>
+<img src="serviceDefination.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. **Service definition** is telling request, response, format of response, where to send.
 
@@ -64,7 +64,7 @@ Introduction.
 - **Transport**. How service is called.
     - Is over internet  **HTTP** or over **MQ**.
 
-<img src="mq.PNG"  alt="alt text" width="500"/>
+<img src="mq.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. MQ can be any provider.
 
@@ -72,17 +72,17 @@ Introduction.
 
 - There is two main groups of web services.
 
-<img src="webServicesGroups.PNG"  alt="alt text" width="500"/>
+<img src="webServicesGroups.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 - These two are **not** comparable.
     - REST architectural approach.
     - Restrictions on **XML** which is exchanged between service and consumer.
 
-<img src="soapXML.PNG"  alt="alt text" width="500"/>
+<img src="soapXML.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. SOAP using **XML** for request and responses.
 
-<img src="soapStructure.PNG"  alt="alt text" width="500"/>
+<img src="soapStructure.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. Defines the structure.
 2. Message is inside body.
@@ -90,17 +90,17 @@ Introduction.
 
 - Example SOAP response below.
 
-<img src="soapResponse.PNG"  alt="alt text" width="500"/>
+<img src="soapResponse.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. We can see **Envelope**.
 2. We can see **Header**.
 3. We can see **Body**.
 
-<img src="summarySOAP.PNG"  alt="alt text" width="500"/>
+<img src="summarySOAP.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 <br>
 
-<img src="wsdlStructure.PNG"  alt="alt text" width="500"/>
+<img src="wsdlStructure.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. Where endpoint is exposed.
 2. All the operations allowed.
@@ -112,15 +112,15 @@ Introduction.
 
 # 11. Introduction to RESTful Web Services
 
-<img src="royFieldMeme.jpg"  alt="alt text" width="500"/>
+<img src="royFieldMeme.jpg"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 - **Roy Field** why we need re-invent the wheel.
 
-<img src="bestUsageOfHTTP.PNG"  alt="alt text" width="500"/>
+<img src="bestUsageOfHTTP.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. REST is wanted to be best usage of HTTP.
 
-<img src="rest.PNG"  alt="alt text" width="500"/>
+<img src="rest.PNG"  alt="Master microservices with spring boot and spring cloud course!" width="500"/>
 
 1. There is no contract for data format like in **SOAP**.
 2. In **REST** it needs to happen in **HTTP**.

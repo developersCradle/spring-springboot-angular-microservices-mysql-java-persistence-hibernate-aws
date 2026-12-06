@@ -1,15 +1,15 @@
-# Section 04: Docker Crash Course.
+# Section 04: Docker Crash Course. ✅
 
 Docker crash course.
 
 # What I Learned.
 
-# 6. Installing Docker.
+# Installing Docker. ✅
 
 - [Source](https://www.docker.com/) Normal install ✅.
 
-# 7. Install Verification.
-
+# Install Verification. ✅
+todo heikki continues here
 <img src="dockerArchitecture.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
 
 1. Server application will be running.

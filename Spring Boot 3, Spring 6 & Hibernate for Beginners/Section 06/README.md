@@ -6,7 +6,7 @@ NEW - Spring MVC.
 
 # Spring Boot - Spring MVC with Thymeleaf - Overview
 
-<img src="thymeleaf.jpg"  alt="alt text" width="500"/>
+<img src="thymeleaf.jpg"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Templating engine, more information [Thymeleaf](www.thymeleaf.org).
 
@@ -17,24 +17,24 @@ NEW - Spring MVC.
 - Can be HTML page with **Thymeleaf** expressions.
     - These can access HTML code, java code, Beans.
     
-<img src="templateThymeleaf.jpg"  alt="alt text" width="500"/>
+<img src="templateThymeleaf.jpg"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Web Browser makes request, it goes to **Spring MVC Controller**.
 2. Controller adds data to model.
 3. Template sends back HTML.
 
-<img src="addingThymeLeaf.JPG"  alt="alt text" width="500"/>
+<img src="addingThymeLeaf.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Adding Thymeleaf to POM. 
 
-<img src="developingSpringMVC.jpg"  alt="alt text" width="500"/>
+<img src="developingSpringMVC.jpg"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. When **Thymeleaf** is configured, Spring will automatically look for template with corresponding name.
 
 - In Spring Boot **Thymeleaf** templates go into `src/main/resources/templates`.
     - For web apps, **Thymeleaf** uses `.html` extension.
 
-<img src="Thymelef template.jpg"  alt="alt text" width="500"/>
+<img src="Thymelef template.jpg"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - HTML page will be having **Thymeleaf** namespace.
     - Elements referring to he **Thymeleaf** will be having same namespace `th:element here`.
@@ -110,22 +110,22 @@ public class DemoController {
 
 - We can see rendered in realtime.
 
-<img src="thymeLeafInRealTime.JPG"  alt="alt text" width="500"/>
+<img src="thymeLeafInRealTime.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 # Spring Boot - Spring MVC with Thymeleaf and CSS - Overview.
 
 - Using CSS with **Thymeleaf**.
 
-<img src="usingCssInThymeleaf.JPG"  alt="alt text" width="500"/>
+<img src="usingCssInThymeleaf.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. There is two ways to apply css for this resource.
 
 <img src="createCSSinStaticResource.JPG
-"  alt="alt text" width="500"/>
+"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Naming of folders does not matter if your under static. 
 
-<img src="referencingInCSS.JPG"  alt="alt text" width="500"/>
+<img src="referencingInCSS.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. We are referring in css.
 
@@ -134,7 +134,7 @@ public class DemoController {
 - There is other paths for finding resource.
   - Default is from **top-down** in following order.
 
-<img src="OtherSearchDirectories.JPG"  alt="alt text" width="500"/>
+<img src="OtherSearchDirectories.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Most common place to store resources. 
 
@@ -142,11 +142,11 @@ public class DemoController {
 
 - We can reference in following way using **Bootstrap**.
 
-<img src="referencingCSSBootstarp.JPG"  alt="alt text" width="500"/>
+<img src="referencingCSSBootstarp.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Or we can reference **Bootstrap** which is in internet.
 
-<img src="referencingCSSBootstarpInNetwork.JPG"  alt="alt text" width="500"/>
+<img src="referencingCSSBootstarpInNetwork.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 # Spring Boot - Spring MVC with Thymeleaf and CSS - Coding.
  
@@ -175,11 +175,11 @@ public class DemoController {
 </html>
 ```
 
-<img src="cssWorking.JPG"  alt="alt text" width="500"/>
+<img src="cssWorking.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 # Spring Boot - Spring MVC Behind the Scenes.
 
-<img src="behindScenes.JPG"  alt="alt text" width="500"/>
+<img src="behindScenes.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. It collection of UI components.
 2. Collection of Spring beans.
@@ -190,11 +190,11 @@ public class DemoController {
 
 - In big look, Spring mvc works like such.
 
-<img src="springMVCworking.JPG"  alt="alt text" width="500"/>
+<img src="springMVCworking.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 <br>
 
-<img src="springMVCworkingFrontController.JPG"  alt="alt text" width="500"/>
+<img src="springMVCworkingFrontController.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. **You** develop these ones!
 2. Front Controller has **DispatcherServlet** implemented. This is inside Spring `.jar` file.
@@ -202,25 +202,25 @@ public class DemoController {
 
 - **Business logic** is usually inside Controller.
 
-<img src="model.PNG"  alt="alt text" width="500"/>
+<img src="model.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Model contains the data.
 
-<img src="view.PNG"  alt="alt text" width="500"/>
+<img src="view.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Most common **View template** is **Thymeleaf**.
 
-<img src="moreViewTemplates.PNG"  alt="alt text" width="500"/>
+<img src="moreViewTemplates.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - There is more **View Templates**. [Other view templates](www.luv2code.com/spring-mvc-views)
 
 # Spring Boot - Hello World Form and Model Overview.
 
-<img src="demoApplicationFlow.PNG"  alt="alt text" width="500"/>
+<img src="demoApplicationFlow.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Two mappings. Other for showing Form and other for processing form.
 
-<img src="mappingForHTMLinExample.PNG"  alt="alt text" width="500"/>
+<img src="mappingForHTMLinExample.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Mapping to html page from controller.
 
@@ -255,7 +255,7 @@ public class DemoController {
 
 - Reading from **HTML form field**.
 
-<img src="readingFromForm.PNG"  alt="alt text" width="500"/>
+<img src="readingFromForm.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Example processing page
 
@@ -284,23 +284,23 @@ public class DemoController {
 </html>
 ```
 
-<img src="readingFromFormExample.PNG"  alt="alt text" width="500"/>
+<img src="readingFromFormExample.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Reading form data with **Spring MVC**!
 
 
 # Spring Boot - Adding Data to Spring MVC Model - Overview.
 
-<img src="SpringModel.PNG"  alt="alt text" width="500"/>
+<img src="SpringModel.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. You can but any into **model**. 
 
-<img src="flexible.PNG"  alt="alt text" width="500"/>
+<img src="flexible.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Spring is flexible with parameters, you can add **parameters** to **Spring controller methods** when needed.
 2. Saving fields to **model**.
 
-<img src="accessingModel.PNG"  alt="alt text" width="500"/>
+<img src="accessingModel.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. We can access model in a template by type the **name of attribute** which was palaced there before.
 
@@ -335,7 +335,7 @@ public class DemoController {
 
 # Spring Boot - Spring MVC Binding Request Params - Overview.
 
-<img src="bindingOtherWay.PNG"  alt="alt text" width="500"/>
+<img src="bindingOtherWay.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Other way to bind incoming param in Spring. Is using **@RequestParam**.
 

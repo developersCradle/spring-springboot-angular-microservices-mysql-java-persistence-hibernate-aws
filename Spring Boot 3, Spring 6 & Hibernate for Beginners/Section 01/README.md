@@ -23,14 +23,14 @@ All thing which needs get started with Spring Boot.
 - Need to install JDK 17 or **higher**, **Spring Boot 3**.
 
 <div align="center">
-    <img src="problem.JPG" alt="alt text" width="500"/>
+    <img src="problem.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Normally setting up **Spring** is difficult, need to think many things first.
     - Here, **Spring Boot** comes in to play, it makes thing pre-configured all ready. 
 
 <div align="center">
-    <img src="solution.JPG" alt="alt text" width="500"/>
+    <img src="solution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - **Spring Boot** solves these things for you for providing these things.
@@ -42,13 +42,13 @@ All thing which needs get started with Spring Boot.
     - [SpringInitalizr](https://start.spring.io/).
 
 <div align="center">
-    <img src="SpringInit.JPG" alt="alt text" width="500"/>
+    <img src="SpringInit.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Will be using **Eclipse**.
 
 <div align="center">
-    <img src="EmbeddedServer.JPG" alt="alt text" width="500"/>
+    <img src="EmbeddedServer.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Not like with **JSP** application where your **.jar** needs to be run with separate server application, like **Tomcat**.
@@ -59,14 +59,14 @@ All thing which needs get started with Spring Boot.
         - Deployed as **.war** file, which can be ran with external server like **Tomcat**.
 
 <div align="center">
-    <img src="war.JPG" alt="alt text" width="500"/>
+    <img src="war.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. One server installed in company.
 2. This one server runs many applications like in the past.
 
 <div align="center">
-    <img src="springConfiguration.JPG" alt="alt text" width="400"/>
+    <img src="springConfiguration.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 </div>
 
 1. **Spring Boot** uses and configures these components **under it**, for easy to use.
@@ -78,19 +78,19 @@ All thing which needs get started with Spring Boot.
     - [Additional info](https://softwareengineering.stackexchange.com/questions/340223/should-you-include-libraries-and-code-unrelated-files-in-your-git-project-and-up).
 
 <div align="center">
-    <img src="MavenSummary.JPG" alt="alt text" width="400"/>
+    <img src="MavenSummary.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 </div>
 
 - Maven takes care of `.jar` files, summary here. External **.JAR** files like Spring, Hibernate which Spring boot uses.
 
 <div align="center">
-    <img src="caution.JPG" alt="alt text" width="400"/>
+    <img src="caution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 </div>
 
 <br>
 
 <div align="center">
-    <img src="springBootDencies.JPG" alt="alt text" width="400"/>
+    <img src="springBootDencies.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 </div>
  
 1. We want to add decencies to our **Spring Boot** project.
@@ -99,7 +99,7 @@ All thing which needs get started with Spring Boot.
 - After importing into your favorite **IDE** as Maven project. You can run as **Java application!** Not with server since, it's included in bundles.
 
 <div align="center">
-    <img src="embeddedServerInSpringBoot.JPG" alt="alt text" width="600"/>
+    <img src="embeddedServerInSpringBoot.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
  
 1. As you can see Embedded server is included and running.
@@ -109,11 +109,11 @@ All thing which needs get started with Spring Boot.
 - We can make basic app, by telling with such annotations.
 
 <div align="center">
-    <img src="RESTcontrollerMapping.JPG" alt="alt text" width="600"/>
+    <img src="RESTcontrollerMapping.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <div align="center">
-    <img src="GoalsOfSpring.JPG" alt="alt text" width="500"/>
+    <img src="GoalsOfSpring.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Much simple work with POJO:s than [EJB](https://www.javatpoint.com/what-is-ejb). EJB is like **COM** object
@@ -125,25 +125,25 @@ All thing which needs get started with Spring Boot.
 - Core components of Spring Boot.
 
 <div align="center">
-    <img src="coreComponentsStringBoot.JPG" alt="alt text" width="400" height="400"/>
+    <img src="coreComponentsStringBoot.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400" height="400"/>
 </div>
 
 - **SpEL** spring configuration language.
 
 <div align="center">
-    <img src="coreComponentsStringBoot2.JPG" alt="alt text" width="500"/>
+    <img src="coreComponentsStringBoot2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
 
 <div align="center">
-    <img src="coreComponentsStringBoot3.JPG" alt="alt text" width="500"/>
+    <img src="coreComponentsStringBoot3.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. ORM **Object Relation Mapping**. Popular one and important!
 
 <div align="center">
-    <img src="coreComponentsStringBoot4.JPG" alt="alt text" width="500"/>
+    <img src="coreComponentsStringBoot4.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Integration test supported.
@@ -152,26 +152,26 @@ All thing which needs get started with Spring Boot.
     - Are just Spring **modules**.
 
 <div align="center">
-    <img src="springProjects.JPG" alt="alt text" width="500"/>
+    <img src="springProjects.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - List of different projects [Spring Projects](https://spring.io/projects).
 
 <div align="center">
-    <img src="mavenSolve.JPG" alt="alt text" width="500"/>
+    <img src="mavenSolve.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - This can be also beneficial, if you don't want to push external library to your repository. You can let **Maven** do the work!
 
 <div align="center">
-    <img src="mavenInAction.JPG" alt="alt text" width="500"/>
+    <img src="mavenInAction.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Maven downloads our JAR files from internet.
     1. Remote repository is in internet.
 
 <div align="center">
-    <img src="howMavenWorks.JPG" alt="alt text" width="500"/>
+    <img src="howMavenWorks.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 -   How Maven works:
@@ -187,7 +187,7 @@ All thing which needs get started with Spring Boot.
 - Maven project structure, standard.
 
 <div align="center">
-    <img src="standardDirectoryStructure.JPG" alt="alt text" width="500"/>
+    <img src="standardDirectoryStructure.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 0. POM project configuration file.
@@ -200,7 +200,7 @@ All thing which needs get started with Spring Boot.
 - Why is important to have directory structure.
 
 <div align="center">
-    <img src="whyMavenImportant.JPG" alt="alt text" width="500"/>
+    <img src="whyMavenImportant.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Maven projects are portable, Eclipse, IntelliJ, NetBeans etc ... 
@@ -208,13 +208,13 @@ All thing which needs get started with Spring Boot.
 - As summary why using Maven.
 
 <div align="center">
-    <img src="SummaryUsingMaven.JPG" alt="alt text" width="400"/>
+    <img src="SummaryUsingMaven.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 </div>
 
 - Additionally, when new developer joins team, personnel can get easily into project whit out worrying about project config details.
 
 <div align="center">
-    <img src="pomFileFileStructure.JPG" alt="alt text" width="500"/>
+    <img src="pomFileFileStructure.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - **Project metadata** Data about your project.
@@ -224,19 +224,19 @@ All thing which needs get started with Spring Boot.
 - This structure reflected to **POM.xml**
 
 <div align="center">
-    <img src="pomFileFileStructureReflected.JPG" alt="alt text" width="600"/>
+    <img src="pomFileFileStructureReflected.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 2. Dependencies get added here, example Junit.
 
 <div align="center">
-    <img src="projectCoordinates.JPG" alt="alt text" width="600"/>
+    <img src="projectCoordinates.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - In POM there is `Project Coordinates` → These are like `UID`.
 
 <div align="center">
-    <img src="projectCoordinatesExample.JPG" alt="alt text" width="600"/>
+    <img src="projectCoordinatesExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Should use reverse domain naming convention.
@@ -245,7 +245,7 @@ All thing which needs get started with Spring Boot.
 - To add dependency we need add following.
 
 <div align="center">
-    <img src="addingDepency.JPG" alt="alt text" width="500"/>
+    <img src="addingDepency.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - When adding dependency we need, **Group ID**, **Artifact ID**, but version is optional.
@@ -253,32 +253,32 @@ All thing which needs get started with Spring Boot.
     - For **DevOps** this is important, that you can say it have been tested and proven to work with following versions of dependencies. Acronym **GAV**.
 
 <div align="center">
-    <img src="depencyCoordinates.JPG" alt="alt text" width="500"/>
+    <img src="depencyCoordinates.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Finding coordinates to input to POM.
     - Option 2, is far the easiest.
 
 <div align="center">
-    <img src="findDepencyCoordinates.JPG" alt="alt text" width="500"/>
+    <img src="findDepencyCoordinates.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Maven Wrapper files, helps run and download correct versions of maven.  
 
 <div align="center">
-    <img src="mavenFrapperFiles.JPG" alt="alt text" width="500"/>
+    <img src="mavenFrapperFiles.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - If Maven is all ready installed, no need for wrapper files.
 
 <div align="center">
-    <img src="mavenSpringPom.JPG" alt="alt text" width="500"/>
+    <img src="mavenSpringPom.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. ``spring-boot-starter-web`` is collection of decencies, for easy import on Maven.
 
 <div align="center">
-    <img src="springBootMavenPlugin.JPG" alt="alt text" width="500"/>
+    <img src="springBootMavenPlugin.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Plugin used for packaging and for running spring application
@@ -286,7 +286,7 @@ All thing which needs get started with Spring Boot.
 2. If Maven is locally installed, you can use following `mvn package` or `mvn spring-boot:run`.
 
 <div align="center">
-    <img src="applicationPropertySpring.JPG" alt="alt text" width="500"/>
+    <img src="applicationPropertySpring.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Default Spring Boot will load config data from `application.propertyes`.
@@ -294,7 +294,7 @@ All thing which needs get started with Spring Boot.
 2. Or make own **custom** properties!
 
 <div align="center">
-    <img src="usingApplicationProperties.JPG" alt="alt text" width="500"/>
+    <img src="usingApplicationProperties.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Using own **custom** properties using injection.
@@ -303,13 +303,13 @@ All thing which needs get started with Spring Boot.
     - Such as HTML file, CSS, Images etc ...
 
 <div align="center">
-    <img src="warning.JPG" alt="alt text" width="500"/>
+    <img src="warning.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - **Thymeleaf** is by far the most popular template engine.
 
 <div align="center">
-    <img src="templates.JPG" alt="alt text" width="500"/>
+    <img src="templates.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Setting Spring Boot app is **HARD!**
@@ -317,14 +317,14 @@ All thing which needs get started with Spring Boot.
 1. One dependency what is needed is Spring Boot Starters.
 
 <div align="center">
-    <img src="SpringStarters.JPG" alt="alt text" width="500"/>
+    <img src="SpringStarters.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Old days/normally you would need to add many imports to Maven.
     - Example **Spring MVC** app, needed lot of imports.
 
 <div align="center">
-    <img src="springMVC.JPG" alt="alt text" width="300"/>
+    <img src="springMVC.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="300"/>
 </div>
 
 - Using **starter web**, it has all needed dependencies need to get started.
@@ -337,7 +337,7 @@ All thing which needs get started with Spring Boot.
 ```
 
 <div align="center">
-    <img src="springWeb.JPG" alt="alt text" width="600"/>
+    <img src="springWeb.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 
@@ -351,7 +351,7 @@ All thing which needs get started with Spring Boot.
     - Below is the example form `spring-boot-starter-web`:
 
 <div align="center">
-    <img src="whatIsInisidePomDependency.JPG" alt="alt text" width="700"/>
+    <img src="whatIsInisidePomDependency.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 </div>
 
 1. In Eclipse, you can see there is example **tomcat server**. 
@@ -359,7 +359,7 @@ All thing which needs get started with Spring Boot.
 - Same inside **IntelliJ**.
 
 <div align="center">
-    <img src="SameInIntelliJ.JPG" alt="alt text" width="500"/>
+    <img src="SameInIntelliJ.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Starter parent comes default from spring boot:
@@ -376,24 +376,24 @@ All thing which needs get started with Spring Boot.
 - Benefits using starter parents.  
 
 <div align="center">
-    <img src="usingSpringBootStartParent.PNG" alt="alt text" width="500"/>
+    <img src="usingSpringBootStartParent.PNG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - To use spring boot starter is easy.
 
 <div align="center">
-    <img src="SpringBootStarterParent.PNG" alt="alt text" width="500"/>
+    <img src="SpringBootStarterParent.PNG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - The main takeaways for using `starter-parent`.
     - And great guy below!
     
 <div align="center">
-    <img src="benefits.PNG" alt="alt text" width="500"/>
+    <img src="benefits.PNG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <div align="center">
-    <img src="SpringBootDevTools.PNG" alt="alt text" width="500"/>
+    <img src="SpringBootDevTools.PNG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - To use Spring Boot Dev Tools, use such.
@@ -410,7 +410,7 @@ All thing which needs get started with Spring Boot.
 Spring boot Actuators:
 
 <div align="center">
-    <img src="SpringBootActuator.PNG" alt="alt text" width="500"/>
+    <img src="SpringBootActuator.PNG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Adding this to **POM**:
@@ -423,19 +423,19 @@ Spring boot Actuators:
 ```
 
 <div align="center">
-    <img src="SpringBootActuator.PNG" alt="alt text" width="500"/>
+    <img src="SpringBootActuator.PNG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Health endpoints. 
 
 <div align="center">
-    <img src="healthEndpoint.JPG" alt="alt text" width="500"/>
+    <img src="healthEndpoint.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - We can make our own custom Health status.
 
 <div align="center">
-    <img src="exposingEndsPoints.JPG" alt="alt text" width="500"/>
+    <img src="exposingEndsPoints.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - We can modify exposing our endpoint to public.
@@ -443,7 +443,7 @@ Spring boot Actuators:
 - Info `/info` endpoint in empty by default.
 
 <div align="center">
-    <img src="infoEndpoint.JPG" alt="alt text" width="500"/>
+    <img src="infoEndpoint.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Example of info.
@@ -456,7 +456,7 @@ Spring boot Actuators:
 - There is many Actuator Endpoints [ListOfActuators](www.luv2code.com/actuator-endpoints).
 
 <div align="center">
-    <img src="exposingEndsPoints.JPG" alt="alt text" width="500"/>
+    <img src="exposingEndsPoints.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Exposing all endpoints, keep in mind this is security also **concern**.
@@ -465,7 +465,7 @@ Spring boot Actuators:
     - This will expose, example following JSON.
 
 <div align="center">
-    <img src="jsonExposed.JPG" alt="alt text" width="500"/>
+    <img src="jsonExposed.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
  
  - This is also **security** concern!
@@ -482,7 +482,7 @@ management.info.env.enabled=true
 - As you can see two Actuators were exposed to public. **Health** and **Info**.
 
 <div align="center">
-    <img src="exposingActuatorsInAction.JPG" alt="alt text" width="500"/>
+    <img src="exposingActuatorsInAction.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Exposing some info by following configuration.
@@ -490,7 +490,7 @@ management.info.env.enabled=true
 - Health endpoint in action.
 
 <div align="center">
-    <img src="healthActuator.JPG" alt="alt text" width="500"/>
+    <img src="healthActuator.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 ```
@@ -506,7 +506,7 @@ info.reppu.tasku=Banaani on repussa!
 - This info page can be configured what ever you put there `info.reppu.`. Example
 
 <div align="center">
-    <img src="configuratonOfInfo.JPG" alt="alt text" width="500"/>
+    <img src="configuratonOfInfo.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 
@@ -526,14 +526,14 @@ info.reppu.tasku=Banaani on repussa!
 - **Mapping** `/mapping` for exposing used mapping in app.
 
 <div align="center">
-    <img src="security.JPG" alt="alt text" width="500"/>
+    <img src="security.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Using **Security Spring Boot**.
     - Default password can be found in console.
 
 <div align="center">
-    <img src="securedEndpointUsage.JPG" alt="alt text" width="500"/>
+    <img src="securedEndpointUsage.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - You can override default password:
@@ -546,13 +546,13 @@ spring.securty.user.passworld=SomeRandomPassord
 - Example using generated password! Can be seen in log.
 
 <div align="center">
-    <img src="springSecurtyPassword.JPG" alt="alt text" width="500"/>
+    <img src="springSecurtyPassword.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - We can **include** and **exclude** endpoints, as following:
 
 <div align="center">
-    <img src="excludingEndPoints.JPG" alt="alt text" width="500"/>
+    <img src="excludingEndPoints.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
@@ -573,7 +573,7 @@ spring.securty.user.passworld=SomeRandomPassord
 <br>
 
 <div align="center">
-    <img src="runningFromTheCommandLine.JPG" alt="alt text" width="500"/>
+    <img src="runningFromTheCommandLine.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Spring Boot apps are self-contained.
@@ -583,13 +583,13 @@ spring.securty.user.passworld=SomeRandomPassord
     - **Option 2** Use Spring Boot Maven plugin `mvnw spring-boot:run`.
 
 <div align="center">
-    <img src="Option1.JPG" alt="alt text" width="500"/>
+    <img src="Option1.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. No need IDE or Server installed, all included in **.jar**.
 
 <div align="center">
-    <img src="Option2.JPG" alt="alt text" width="500"/>
+    <img src="Option2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Maven comes with package we can run Maven plugin. In **Windows**.
@@ -598,13 +598,13 @@ spring.securty.user.passworld=SomeRandomPassord
 - If maven all ready **installed** you just run it normally.
 
 <div align="center">
-    <img src="mavenInstalled.JPG" alt="alt text" width="500"/>
+    <img src="mavenInstalled.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
 
 <div align="center">
-    <img src="Option2part2.JPG" alt="alt text" width="500"/>
+    <img src="Option2part2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
@@ -612,7 +612,7 @@ spring.securty.user.passworld=SomeRandomPassord
 - We can package our Spring Boot application using `spring-boot-maven-plugin`.
 
 <div align="center">
-    <img src="Option2part3.JPG" alt="alt text" width="500"/>
+    <img src="Option2part3.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Using command to Build Project `mvn package` [Building Project in vanilla Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html#build-the-project).
@@ -621,13 +621,13 @@ spring.securty.user.passworld=SomeRandomPassord
 4. If **Maven** already installed we can run it little differently!
 
 <div align="center">
-    <img src="examplePackakingSoftware.JPG" alt="alt text" width="500"/>
+    <img src="examplePackakingSoftware.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Example using `mvn package` building software.
 
 <div align="center">
-    <img src="reminderWhenUsingMaven.JPG" alt="alt text" width="500"/>
+    <img src="reminderWhenUsingMaven.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - Running our app from command line with **.jar** `java -jar mycoolapp-0.0.1-SNAPSHOT.jar`.
@@ -638,19 +638,19 @@ spring.securty.user.passworld=SomeRandomPassord
     - You can have no hard coded values here.
 
 <div align="center">
-    <img src="applicationPropertyesSolution.JPG" alt="alt text" width="500"/>
+    <img src="applicationPropertyesSolution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. You can define ANY custom properties in this file with `@value`.
 
 <div align="center">
-    <img src="defineCustom1.JPG" alt="alt text" width="500"/>
+    <img src="defineCustom1.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
 
 <div align="center">
-    <img src="defineCustom2.JPG" alt="alt text" width="500"/>
+    <img src="defineCustom2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. We are injecting value **from properties** file into **field**.
@@ -676,20 +676,20 @@ team.name=The Mouse Club
 - Eight main ways to categorize properties.
 
 <div align="center">
-    <img src="propertyesGroupping.JPG" alt="alt text" width="500"/>
+    <img src="propertyesGroupping.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. We can put different log levels for difference **package.level**.
 2. We can output logs into files.
 
 <div align="center">
-    <img src="WebPropertyes.JPG" alt="alt text" width="500"/>
+    <img src="WebPropertyes.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
 
 <div align="center">
-    <img src="actuatorPropertyes.JPG" alt="alt text" width="500"/>
+    <img src="actuatorPropertyes.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 ### Security Properties.
@@ -703,13 +703,13 @@ spring.security.user.password=topsecret
 ```
 
 <div align="center">
-    <img src="dataPropertyes.JPG" alt="alt text" width="500"/>
+    <img src="dataPropertyes.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - As you can see embedded servers start at `7070`.
 
 <div align="center">
-    <img src="exampleEmbededPort.JPG" alt="alt text" width="500"/>
+    <img src="exampleEmbededPort.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 

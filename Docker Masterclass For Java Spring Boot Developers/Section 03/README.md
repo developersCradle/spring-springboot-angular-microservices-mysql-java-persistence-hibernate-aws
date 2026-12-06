@@ -1,10 +1,10 @@
-# Section 03: Resource.
+# Section 03: Resource. ✅
 
 Resource section.
 
 # What I Learned.
 
-# 5. Resources.
+# Resources. ✅
 
 Dear All,
 

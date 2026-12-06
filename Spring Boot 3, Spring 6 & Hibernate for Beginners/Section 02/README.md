@@ -11,7 +11,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 - Why we would need this?
 
 <div align="center">
-	<img src="whyWouldnNeedInversionOfControll.JPG" alt="alt text" width="500"/>
+	<img src="whyWouldnNeedInversionOfControll.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. We could easily change sport to our implementation with **IoC**
@@ -19,7 +19,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 - In ideal solution:
 
 <div align="center">
-	<img src="idealSolution.JPG" alt="alt text" width="500"/>
+	<img src="idealSolution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Object Factory would return specific object based on configuration **2.**
@@ -27,7 +27,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 - Spring Container work like "object factory" 
 
 <div align="center">
-	<img src="SpringContainers2Responsibilities.JPG" alt="alt text" width="500"/>
+	<img src="SpringContainers2Responsibilities.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - There are two main responsibilities for **Spring Container**
@@ -45,7 +45,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 > dependencies.
 
 <div align="center">
-	<img src="carFactory.jpg" alt="alt text" width="500"/>
+	<img src="carFactory.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 d
 
@@ -54,7 +54,7 @@ d
     - Decency injection idea is to give us **full/complete** object. Do what you need to do, use helper classes/services/components
 
 <div align="center">
-	<img src="demoOfInjection.jpg" alt="alt text" width="500"/>
+	<img src="demoOfInjection.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. We want to **inject** the coach into **DemoController**
@@ -67,7 +67,7 @@ d
 2. **Setter Injection**
 
 <div align="center">
-	<img src="injectionTypes.jpg" alt="alt text" width="500"/>
+	<img src="injectionTypes.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 - While **Constructor Injection** is preferred one
@@ -75,13 +75,13 @@ d
 1. If decencies are not provided this is OK to use
 
 <div align="center">
-	<img src="autoWired.jpg" alt="alt text" width="500"/>
+	<img src="autoWired.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="autoWiredExample.jpg" alt="alt text" width="500"/>
+	<img src="autoWiredExample.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. Spring scans classes with `@Components`
@@ -89,7 +89,7 @@ d
 - To demonstrate this we are going to do this
 
 <div align="center">
-	<img src="exampleApplication.jpg" alt="alt text" width="500"/>
+	<img src="exampleApplication.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 1. When we visit `/dailyworkout` in our browser
@@ -98,7 +98,7 @@ d
 <br>
 
 <div align="center">
-	<img src="step1DefineDepency.jpg" alt="alt text" width="600"/>
+	<img src="step1DefineDepency.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - `@Compenent` marks class as a Spring Bean
@@ -110,19 +110,19 @@ d
 > `@Component` also makes the bean available for dependency injection
 
 <div align="center">
-	<img src="springBeanWorking.jpeg" alt="alt text" width="300"/>
+	<img src="springBeanWorking.jpeg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="300"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="step2CreateDemo.jpg" alt="alt text" width="600"/>
+	<img src="step2CreateDemo.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center">
-	<img src="step3CreateConstructor.jpg" alt="alt text" width="600"/>
+	<img src="step3CreateConstructor.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 </div>
 
@@ -130,45 +130,45 @@ d
 
 
 <div align="center">
-	<img src="step4GetMapping.jpg" alt="alt text" width="600"/>
+	<img src="step4GetMapping.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 
 - Todo palaa tähnä
 <hr>
 
-<img src="springCoreExample.jpg" alt="alt text" width="600"/>
+<img src="springCoreExample.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Spring Core example uses following settings
 
 - Example using how `@Component` is registered as Bean in **Spring Boot**
 
-<img src="beansCrickedCoachExample.JPG" alt="alt text" width="600"/>
+<img src="beansCrickedCoachExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="SpringFramerWorkDynamic.JPG" alt="alt text" width="600"/>
+<img src="SpringFramerWorkDynamic.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - IDE can be little behind, since dynamic nature of **Spring Framework**
 
-<img src="howSpringProcessesYourApplication.JPG" alt="alt text" width="600"/>
+<img src="howSpringProcessesYourApplication.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Spring Injects behind happens the scenes
     - There is more than this. **HARD** to see when using smaller project 
 
 ### Spring Scanning
 
-<img src="scanning.JPG" alt="alt text" width="600"/>
+<img src="scanning.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="SpringBootApplication.JPG" alt="alt text" width="600"/>
+<img src="SpringBootApplication.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - `SpringApplication.run(SpringcoredemoApplication.class, args);` bootstraps your Spring Boot application
 
 - Some most popular annotations are following:
 
-<img src="SpringAnnotations.JPG" alt="alt text" width="600"/>
+<img src="SpringAnnotations.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
@@ -181,51 +181,51 @@ d
 
 - Scanning start at **SpringBootDemoApplication** level and goes below
 
-<img src="componentScanningDrivingHome.JPG" alt="alt text" width="600"/>
+<img src="componentScanningDrivingHome.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
 - This is **very important**
 
-<img src="commonPitfall.JPG" alt="alt text" width="600"/>
+<img src="commonPitfall.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="tellingScanningPacakges.JPG" alt="alt text" width="600"/>
+<img src="tellingScanningPacakges.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Telling explicitly to scan these packages!
 
-<img src="scanningPackages.JPG" alt="alt text" width="600"/>
+<img src="scanningPackages.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="applicationFailedToStartPackageScanning.JPG" alt="alt text" width="600"/>
+<img src="applicationFailedToStartPackageScanning.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - We need to tell **Spring Boot** how to find these packages
 
 ## Setter injection when using setters injecting component
 
-<img src="applicationFailedToStartPackageScanning.JPG" alt="alt text" width="600"/>
+<img src="applicationFailedToStartPackageScanning.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - We will do such autowiring in this example 
 
-<img src="autowiringExample.JPG" alt="alt text" width="600"/>
+<img src="autowiringExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="step1.JPG" alt="alt text" width="600"/>
+<img src="step1.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="step2.JPG" alt="alt text" width="600"/>
+<img src="step2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="howSpringProcessesYourApplication.JPG" alt="alt text" width="700"/>
+<img src="howSpringProcessesYourApplication.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 1. Behind scenes spring will create instance of **CricketCoach()** and setted with **SETTER INJECTION**
 
-<img src="howSpringProcessesYourApplicationStep2.JPG" alt="alt text" width="700"/>
+<img src="howSpringProcessesYourApplicationStep2.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 1. We can use `@Autowired` and give any method name to handle dependency injection
 
@@ -277,7 +277,7 @@ d
 > Injecting dependencies by setting field values on your class directly (even private fields)
 > accomplished by using **Java Reflection**
 
-<img src="step2FieldInjection.JPG" alt="alt text" width="700"/>
+<img src="step2FieldInjection.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 1. Since we are using **field injection** we don't need to use constructors and setter in **injection**
 2. In other hand this will make 
@@ -286,19 +286,19 @@ d
 
 ### Autowiring
 
-<img src="autoWiring.jpg" alt="alt text" width="700"/>
+<img src="autoWiring.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 <br>
 
-<img src="multipleTypes.JPG" alt="alt text" width="700"/>
+<img src="multipleTypes.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 1. Which one **autowiring** should implement 
 
-<img src="whichOneSpringWillPick.JPG" alt="alt text" width="700"/>
+<img src="whichOneSpringWillPick.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 - This will be resulting in following error
 
-<img src="error.JPG" alt="alt text" width="700"/>
+<img src="error.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 - Spring don't know which coach it should give back!
 
@@ -308,17 +308,17 @@ d
 
 - One of solution is to be specific which **CricketCoach** you should be using
 
-<img src="solutionBeSpesific.JPG" alt="alt text" width="700"/>
+<img src="solutionBeSpesific.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 ## For Setter Injection
 
 - You can use Setter injection and use `@Qualifier` annotation
 
-<img src="setterInjection.JPG" alt="alt text" width="700"/>
+<img src="setterInjection.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 <br>
 
-<img src="failedToStart.JPG" alt="alt text" width="700"/>
+<img src="failedToStart.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 - As you can see, since its constructor injection whiteout being specific, we are experiencing problem where Spring boot does not know which class it should inject 
 
@@ -337,25 +337,25 @@ d
 
 - To fix this we add `@Qualifier`
 
-<img src="fixThisProblem.JPG" alt="alt text" width="700"/>
+<img src="fixThisProblem.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 <br>
 
-<img src="resolvingIssue.JPG" alt="alt text" width="700"/>
+<img src="resolvingIssue.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 <br>
 
-<img src="alternativeSolution.JPG" alt="alt text" width="700"/>
+<img src="alternativeSolution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 <br>
 
 # Primary
 
-<img src="usingPrimary.JPG" alt="alt text" width="700"/>
+<img src="usingPrimary.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="700"/>
 
 - Just need to use `@Primary` to tell **Spring Boot** to return specified primary coach
 
-<img src="resolvedWithPrimary.JPG" alt="alt text" width="600"/>
+<img src="resolvedWithPrimary.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - We just use primary `@Primary`
 	- Problem with primary that you can have only one of such annotation
@@ -363,7 +363,7 @@ d
 - If you mix `@Primary` and `@Qualifier`.
 	- Qualifier has higher priority
 
-<img src="whichOneToUse.JPG" alt="alt text" width="500"/>
+<img src="whichOneToUse.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. In General should prefer `@Quailifier`
 
@@ -371,7 +371,7 @@ d
 
 - When Spring starts, all beans are initialized and make them available
 
-<img src="LazyInitializationExmaple.JPG" alt="alt text" width="600"/>
+<img src="LazyInitializationExmaple.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - When made such, we could see such log
 
@@ -384,11 +384,11 @@ In contructor: TrackCoach
 
 ```
 
-<img src="lazyInitialization.JPG" alt="alt text" width="600"/>
+<img src="lazyInitialization.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="flowOfLazyInitialization.JPG" alt="alt text" width="600"/>
+<img src="flowOfLazyInitialization.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. **Bean** will be initialized only if its needed 
 2. We will inject cricket coach
@@ -396,7 +396,7 @@ In contructor: TrackCoach
 
 - If we are lazy to set `@Lazy` to each class, we could use **Global Configuration Property**
 
-<img src="lazyInitializationInOurExample.JPG" alt="alt text" width="600"/>
+<img src="lazyInitializationInOurExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Such global configuration will be used to make all **Beans** lazy → `spring.main.lazy-initialization=true`
 ## Advantage of lazy initialization ✅
@@ -414,7 +414,7 @@ In contructor: TrackCoach
 
 - You should profile your application before configuring lazy initialization.
 
-<img src="lazyInCode.JPG" alt="alt text" width="600"/>
+<img src="lazyInCode.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. As you can see the bean which was initialized because it was marked as `@Lazy` and weren't used 
 
@@ -431,7 +431,7 @@ In contructor: TrackCoach
 	- Cached in memory
 	- All dependencies are referencing to the same bean 
 
-<img src="usingSpringBeansSingleton.JPG" alt="alt text" width="600"/>
+<img src="usingSpringBeansSingleton.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Both are pointing to same instance, therefore they can be called **SINGLETON**
 
@@ -441,25 +441,25 @@ In contructor: TrackCoach
 @Scope(ConfigurableBeanFactory.SCOPE_SINGLETON)
 ```
 
-<img src="someBeanScopes.JPG" alt="alt text" width="600"/>
+<img src="someBeanScopes.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="checkingScopeDemoExample.JPG" alt="alt text" width="600"/>
+<img src="checkingScopeDemoExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Example of checking scope
 
-<img src="singletonBeanInIde.JPG" alt="alt text" width="600"/>
+<img src="singletonBeanInIde.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Remember we are handling singleton here!
 
-<img src="scope_prototype.JPG" alt="alt text" width="600"/>
+<img src="scope_prototype.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1.  Now with each injection bean will point to **own** instance
 
 # Bean Lifecycle
 
-<img src="beanLifeCycle.JPG" alt="alt text" width="600"/>
+<img src="beanLifeCycle.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. We can write own custom initialization methods
 2. Call to our custom destroy 
@@ -488,17 +488,17 @@ public void doMyStartupStuff(){
 
 - Destroy hook `@PostConstruct and @PreDestroy`
 
-<img src="intiMethod.JPG" alt="alt text" width="600"/>
+<img src="intiMethod.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. As you can see `@PostConstruct` is called after constructor
 
-<img src="realWordScenarioBean.JPG" alt="alt text" width="600"/>
+<img src="realWordScenarioBean.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Real world scenario bean
 
 - User case to use Beans with third party class, like from AWS
 
-<img src="usingThirdPartyBeansCase.JPG" alt="alt text" width="600"/>
+<img src="usingThirdPartyBeansCase.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Definition of bean 
 
@@ -515,11 +515,11 @@ public void doMyStartupStuff(){
 
 - Some main meta information which can be associated with **Spring Bean**
 
-<img src="springBean.JPG" alt="alt text" width="400"/>
+<img src="springBean.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 
 <br>
 
-<img src="notTodo.jpg" alt="alt text" width="500"/>
+<img src="notTodo.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Creating Services in such way is **NOT** recommended
 	- When writing tests, for `PostController` this will be cumbersome 

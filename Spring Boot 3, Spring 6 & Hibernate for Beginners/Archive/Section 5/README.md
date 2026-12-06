@@ -11,10 +11,10 @@
 	- Constructor injection	
 	- Setter Injection
 - Dependency injection
-- <img src="injectDepency.JPG" alt="alt text" width="300"/>
+- <img src="injectDepency.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="300"/>
 - Helper = dependency
 - Dependency injection in action
-- <img src="DepencyJava.JPG" alt="alt text" width="300"/>
+- <img src="DepencyJava.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="300"/>
 - Constructor injection 
 
 

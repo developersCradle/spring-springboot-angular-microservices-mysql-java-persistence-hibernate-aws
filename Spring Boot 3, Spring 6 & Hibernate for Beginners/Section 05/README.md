@@ -14,19 +14,19 @@ This section only covers most common Spring Security tasks.
     - **Declarative**
     - **Programmatic**
 
-<img src="springWtihServletFilter.JPG"  alt="alt text" width="500"/>
+<img src="springWtihServletFilter.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Most functionality comes from servlet filters
 
 ### Overview Spring Security
 
-<img src="overviewSpringSecurity.JPG"  alt="alt text" width="500"/>
+<img src="overviewSpringSecurity.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Web Browser wants access `2.` and get results
 3. Spring Security catches query and resolves, if request is allow or not
 4. Applications Security Configuration is being looked and `users` `passwords` `roles` from db if this user have been authenticated and also is this user authorized to access this resource.
 
-<img src="workFlowOfSpringSecurity.JPG"  alt="alt text" width="500"/> 
+<img src="workFlowOfSpringSecurity.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 - `Authentication` if users and password stored in db
 - `Authorization` if user has authorized role
@@ -52,21 +52,21 @@ spring.security.user.name=scott
 spring.security.user.password=tiger
 ```
 
-<img src="authenticantionAndAuthorization.JPG"  alt="alt text" width="500"/> 
+<img src="authenticantionAndAuthorization.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. There are many ways to do authentication and authorization. This course will cover **DB as plain-text and encrypted**
 
-<img src="step1.JPG"  alt="alt text" width="500"/> 
+<img src="step1.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 <br>
 
 - For Spring Security Password
 
-<img src="SpringSecurityPasswordStorage.JPG"  alt="alt text" width="500"/> 
+<img src="SpringSecurityPasswordStorage.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. We be using this
 
-<img src="addingUsers.JPG"  alt="alt text" width="500"/> 
+<img src="addingUsers.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 - We are going save Users in memory
 
@@ -102,7 +102,7 @@ public class DemoSecurityConfig {
 }
 ```
 
-<img src="inPostMan.JPG"  alt="alt text" width="500"/> 
+<img src="inPostMan.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. In postman user and password is inputted into such.
 2. Whiteout credentials we are having `401 Unauthorized`
@@ -110,22 +110,22 @@ public class DemoSecurityConfig {
 
 - We can restrict endpoints based on ROLES, we will do such
 
-<img src="example.PNG"  alt="alt text" width="500"/> 
+<img src="example.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 - We can specify restrict access by `requestMatchers(add path here).hasRole(add role here)`
 	- We can specify also for other HTTP verbs
 
 - Example using "EMPLOYEE" role
 
-<img src="exampleForRole.PNG"  alt="alt text" width="500"/> 
+<img src="exampleForRole.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. `**` is **wild card** and we can use it to refer all rest paths
 
-<img src="csrf.PNG"  alt="alt text" width="500"/> 
+<img src="csrf.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 - When to use CSRF Protection
 
-<img src="whenToUseCSRF.PNG"  alt="alt text" width="500"/> 
+<img src="whenToUseCSRF.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. Recommended generally
 2. Non-browsers usually disabled
@@ -198,12 +198,12 @@ public class DemoSecurityConfig {
 		- This means you have to write own JDBC, JPA/Hibernate code **by** yourself
 - **BUT**, you decide to use Spring Securit **predefined** table schema. No need to write any extra JDBC, JPA/Hibernate code 
 
-<img src="defaultSecuritySchemaPNG"  alt="alt text" width="500"/> 
+<img src="defaultSecuritySchemaPNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. Default tables and columns need to be present.
 2. Authorities think as "roles".
 
-<img src="updatingSpringSecurityWithJDBC.PNG"  alt="alt text" width="500"/> 
+<img src="updatingSpringSecurityWithJDBC.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 1. Datasource is coming automatically from **Spring Boot**
 2. No need to hard code users into the Manager 
@@ -269,13 +269,13 @@ VALUES
 
 - Design tables are a good way to visually inspect what is going on in Database
 
-<img src="diagram.PNG"  alt="alt text" width="500"/> 
+<img src="diagram.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/> 
 
 - This can be done **MySQL Workbench** 
 	- **Database**
 		- **Reverse engineer...**
 
-<img src="passwordStorage.PNG"  alt="alt text" width="500"/>
+<img src="passwordStorage.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 - Plaintext password are OK for prototypes, **not** for production / or real-time applications
 
@@ -297,14 +297,14 @@ VALUES
 
 - For same password you will get different password hash 
 
-<img src="usingBcrypt.PNG"  alt="alt text" width="500"/>
+<img src="usingBcrypt.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. Using **Bcrypt** when configuring **UserDetailManager**
 2. Columns must be at least **68 chars** wide
 
 - When changing encryption database table needs to be also considered 
 
-<img src="logInProgress.PNG"  alt="alt text" width="500"/>
+<img src="logInProgress.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 
 1. User enters password in plaintext
 2. **NOTE** When server return password, it is not **DECRYPTED**
@@ -375,15 +375,15 @@ VALUES
 
 - If we have custom tables for security, example like this in below.
 
-<img src="exampleCustom.PNG"  alt="alt text" width="600"/> 
+<img src="exampleCustom.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/> 
 
 - We need to write our JDBC connection
 
-<img src="configuringCustomSchema.PNG"  alt="alt text" width="400"/>
+<img src="configuringCustomSchema.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 
 - Telling custom tables, with **SQL**. We could use any table, we just tell how to access it
 
-<img src="tellingSringJDBCtoConfigureToCentainTables.PNG"  alt="alt text" width="400"/>
+<img src="tellingSringJDBCtoConfigureToCentainTables.PNG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="400"/>
 
 - If there is some problem with logging or in general, when no error is occurring
 	- It's recommended to enable logging, in this case `logging.level.org.springframework.security=DEBUG` 

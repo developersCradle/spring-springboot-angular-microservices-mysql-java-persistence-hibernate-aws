@@ -679,20 +679,42 @@ align="center">
 - [ ] Do the last piece of `OrderBy` from the chapter 
  `Sorted Maps - Write Some Code`. Just another way to OrderBy.
 
+
+
+todo heikki fix this
+
 <details>
 
-<summary id="cloud native progress" open="true"> <b>  Cloud native course series by Vinoth Selvaraj! </b> </summary>
+<summary 
+id="Kafka_Progression_Order?trk=public_profile_see-credential"
+open="true"
+alt="Kafka progression order here!"
+/> 
+<b>Cloud native course series by Vinoth Selvaraj!</b> </summary>
 
 <br>
 
-<div align="center">
-    <img src="cloudSeries.PNG"  alt="cloud series" width="600"/>
-</div>
+<p align="center">
+    <img 
+    src="cloudSeries.PNG" 
+    alt="Course progression graphics!" 
+    width="500"
+    />
+</p>
+ 
+1. **First** course:
+    - 🎓 Course in Udemy: **Apache Kafka for Beginners - Learn Kafka by Hands-On** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Beginners - Learn Kafka by Hands-On** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption?trk=public_profile_see-credential)!
+2. **Second** course:
+    - 🎓 Course in Udemy: **Apache Kafka for Developers using Spring Boot LatestEdition** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Developers using Spring Boot LatestEdition** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Developers_Using_Spring_Boot_Caption?trk=public_profile_see-credential)!
+
 
 1. About **Docker**. [Course](https://www.udemy.com/course/docker-java/).
 2. About **Kubernetes**. [Course](https://www.udemy.com/course/kubernetes-cloud-native/).
 3. About **Helm**.
 4. About **Service Mesh**. 
+
 
 </details>
 
@@ -815,11 +837,17 @@ All course material from *Kubernetes Masterclass For Beginners [Hands-On]* by **
 > Multiple services communicate with each other, exchange data, depend on shared resources, and form complex interconnected ecosystems. But have you ever wondered what keeps all these services running, available, and communicating reliably? 🐟
 >
 > 🔷 Kubernetes cluster architecture — understanding control planes and worker nodes.
+>
 > 🔷 Pods, Deployments, and ReplicaSets — managing application workloads.
+>
 > 🔷 Services and Service Discovery — enabling communication between microservices.
+>
 > 🔷 Scaling and Load Balancing — distributing workloads and handling increased demand.
+>
 > 🔷 Health Checks and Probes — keeping applications healthy and traffic routed to ready instances.
+>
 > 🔷 ConfigMaps, Secrets, and Namespaces — managing configuration, sensitive data, and resource isolation.
+>
 > 🔷 Rolling Updates and Rollbacks — deploying changes while maintaining application availability. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
