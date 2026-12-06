@@ -67,7 +67,7 @@ align="center">
 align="center">
     <img 
     src="Java_Related_Frameworks_Caption.png" 
-    id="studying"
+    id="Java_Related_Frameworks_Caption?trk=public_profile_see-credential"
     style="height: 200px; width: 900px;"
     />
   <text><b>Java rabbit</b> that goes deep into 🐇 The <b>Java Rabbit Hole, with its ecosystems</b>! 🐇 </text>
@@ -147,8 +147,6 @@ align="center">
     />
 </p>
 
-<br>
-
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
 #### Progress/Curriculum.
@@ -210,9 +208,9 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center">
     <img
-    src="#" 
+    src="Nordea_With_Passion.jpeg" 
     alt="dummy!" 
-    style="width:650px;height:490px;"
+    style="width:650px;height:590px;"
     />
     <img 
     src="Dummy_Cert.png" 
@@ -238,8 +236,6 @@ align="center">
 
 </details>
 
-<br>
-
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
 #### Progress/Curriculum.
@@ -263,8 +259,6 @@ align="center">
 - Use the `.gif` tool for making illustrations! Check the chapters and make GIFs out of it.
 - [x] The source repository can be found [here](https://github.com/darbyluv2code/spring-boot-3-spring-6-hibernate-for-beginners). ✅
 - [ ] Read/skim thought Spring documentation when finished this course.
-- [ ] Make Unix clock in **Thymeleaf** or in **Angular**.
-- [ ] Make crypt program in **Angular**.
 - [ ] Refactor paths and projects inside Eclipse.
 - [ ] Check typos.
 - [ ] Section 05 - Spring Boot REST Security with JPA/Hibernate Tutorial.
@@ -430,8 +424,6 @@ align="center">
     />
 </p>
 
-<br>
-
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
 - Currently transferring handwritten notes to **digital form**.
@@ -481,9 +473,12 @@ align="center">
 
 All course material from *Java Persistence: Hibernate and JPA Fundamentals* by **Deshraj Singh Kiran** ©.
 
-> I thought Hibernate was doing magic behind the scenes... until it broke my app. 😵
+> While working at 💳**Nordea**💳, I was involved in designing the database structure for a **KYC** (**K**now **Y**our **C**ustomer) system. One of the interesting challenges we faced was ensuring that every KYC record could be uniquely identified while maintaining the relationships between different data attributes.
 >
-> But now, I finally understand what's really happening between my Java objects and the database. One less mystery, one more skill unlocked. 🔓☕🐟 <br><br> ~ *DevelopersCradle*
+> We designed the database using **composite (compound) keys**, combining multiple columns to establish uniqueness based on business requirements. However, we also identified the need for a simpler and more reliable way to reference individual records across the system.
+>
+> To address this, we decided to use **SQL identity columns alongside the composite keys**. The composite keys ensured business-level uniqueness, while the SQL-generated identity provided a unique identifier for each KYC record. This made it easier to reference records, establish relationships between tables, and work with KYC data across different parts of the application. 🐟 <br><br> ~ *DevelopersCradle*
+
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -518,8 +513,6 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
     style="width:600px"
     />
 </p>
-
-<br>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -652,8 +645,6 @@ align="center">
     />
 </p>
 
-<br>
-
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
 #### Progress/Curriculum.
@@ -715,7 +706,6 @@ alt="Kafka progression order here!"
 3. About **Helm**.
 4. About **Service Mesh**. 
 
-
 </details>
 
 
@@ -770,8 +760,6 @@ align="center">
     style="width:590px;height:440px;"
     />
 </p>
-
-<br>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -1087,8 +1075,6 @@ This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/Inte
 
 [Course at Udemy](https://www.udemy.com/course/jackson-json-serialization-with-java/).
 
-
-
 If the content sparked 🔥 your interest, please consider buying the course and start learning 📖.
 
 <!-- 
@@ -1131,29 +1117,27 @@ align="center">
 
 - [ ] [Check this out also](https://www.youtube.com/watch?v=bV85_gIrHTc).
 
-# OpenTelemetry Observability For Java Spring Boot Developers.
-
-<!-- 
 <p 
 align="center">
     <img 
-    src="Spring_Boot_4_REST_APIs_Building_Modern_REST_APIs_Caption.png" 
-    id="spring" 
+    src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption.png" 
+    alt="OpenTelemetry observability for java spring boot developers caption!"
+    id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption?trk=public_profile_see-credential"
     style="height: 90px; width: 1200px;"
     />
-</p> -->
+</p> 
 
 <p 
 align="center">
     <img 
     src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description.PNG" 
+    alt="OpenTelemetry observability for java spring boot developers description!"
     id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description?trk=public_profile_see-credential" 
-    alt=" description!"
     style="width: 680px;"
     />
 </p>
 
-All course material from * dsad* by **add** and **add** ©. 
+All course material from *dsad* by **add** and **add** ©. 
 
 > Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -1165,9 +1149,9 @@ Contains my own with my own visual notes ✍️ with some course material to enf
 
 This repository is made with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#), therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-[Course at Udemy](#). 
+[Course at Udemy](https://www.udemy.com/course/opentelemetry-metrics-tracing-guide/). 
 
-[Content maker](#).
+[Content maker](https://blog.vinsguru.com/).
 
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
@@ -1193,8 +1177,6 @@ align="center">
     />
 </p>
 
-<br>
-
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
 #### Progress/Curriculum.
@@ -1204,3 +1186,77 @@ align="center">
 #### Additional stuff.
 
 - todo
+
+# Build Reports with JasperReports, Java and Spring Boot. 
+
+<!-- <p 
+align="center">
+    <img 
+    src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption.png" 
+    alt="OpenTelemetry observability for java spring boot developers caption!"
+    id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption?trk=public_profile_see-credential"
+    style="height: 90px; width: 1200px;"
+    />
+</p>  -->
+
+<p 
+align="center">
+    <img 
+    src="Build_Reports_With_JasperReports_Java_And_Spring_Boot_Description.PNG" 
+    alt="Build reports with jasperreports java and spring boot description!"
+    id="Build_Reports_With_JasperReports_Java_And_Spring_Boot_Description?trk=public_profile_see-credential" 
+    style="width: 680px;"
+    />
+</p>
+
+All course material from *Build Reports With JasperReports Java And Spring Boot Description* by **Infybuzz Learning** ©. 
+
+> Add story here! 🐟 <br><br> ~ *DevelopersCradle*
+
+<!-- Add here link to java 22 description! -->
+
+We are using [![Java 22](https://img.shields.io/badge/Java%2022-%23ED8B00.svg?logo=openjdk&logoColor=white)](#). Instead, the which are recommended!
+
+Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
+
+This repository is made with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#), therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
+
+[Course at Udemy](https://www.udemy.com/course/reporting-with-jasperreports-java-spring-boot-jasperstudio-jaspersoft/). 
+
+[Content maker](http://www.infybuzz.com/).
+
+
+If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
+
+<!-- 
+Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
+?trk=public_profile_see-credential 
+-->
+
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="Jasper_Reporting_System_Graphics.PNG" 
+    alt="Jasper reporting system graphics!" 
+    id="Jasper_Reporting_System_Graphics?trk=public_profile_see-credential"
+    style="width:750px;height:490px;"
+    />
+    <img 
+    src="Dummy_Cert.png"
+    id="?trk=public_profile_see-credential" 
+    alt="Master the basics of spring integration and its components certificate!" 
+    width="600"
+    />
+</p>
+
+**Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
+
+#### Progress/Curriculum.
+
+- [ ] [Section 01](#) -
+
+#### Additional stuff.
+
+- check https://github.com/developersCradle/jasper-reports-hall
+

@@ -35,7 +35,7 @@ Mapping Concepts.
 # Entities and Value Types.
 
 > [!NOTE]
-> How does the **Persistent classes** have the identity?
+> 📝 How does the **Persistent classes** have the identity? 📝
 
 <div align="center">
     <img src="EntitiesAndValueTypes.PNG"  alt="Hibernate Java Persistence!" width="600"/>
@@ -491,7 +491,7 @@ Task 1: What will happen to the Student and Guide tables after executing the del
 		- `Referential Integrity Constraint`.
 
 > [!IMPORTANT]
-> Then, how we can delete **Student**, without **violating** the Foreign-key Constraint?
+> ⁉️ Then, how we can delete **Student**, without **violating** the Foreign-key Constraint? ⁉️
 
 <div align="center">
     <img src="byPassingTheCascadingEffectInHibernate.PNG"  alt="Hibernate Java Persistence!" width="500"/>
@@ -547,7 +547,7 @@ Task 1: What will happen to the Student and Guide tables after executing the del
 1. We are adding the `CascadeType.Persist` in to the `inverse end` or `not the owner of the relationship`, to make sure that, when the `Guide` is **persisted**. All its `Student`'s associated with it, are also **persisted**.
 
 > [!IMPORTANT]
-> If you add a Student to the students set without setting the guide field on the Student, the relationship **won’t** be persisted properly, because the inverse side doesn’t control the foreign key.
+> ⁉️ If you add a Student to the students set without setting the guide field on the Student, the relationship **won’t** be persisted properly, because the inverse side doesn’t control the foreign key. ⁉️
 
 - Student Entity.
 
@@ -1089,7 +1089,7 @@ Loading class `com.mysql.jdbc.Driver'. This is deprecated. The new driver class 
 </div>
 
 > [!NOTE]  
-> **Delivered identity** means when **Entity** primary key is **derived from another Entities primary key**, this can come as:
+> 📝 **Delivered identity** means when **Entity** primary key is **derived from another Entities primary key**, this can come as: 📝
 >   - **Partly Delivered Identity**.
 >   - **Fully Delivered Identity**
 

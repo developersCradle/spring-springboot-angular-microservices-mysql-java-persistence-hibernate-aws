@@ -39,7 +39,7 @@ Getting Started with JPA.
 	- [Home Page](https://www.datanucleus.org/).
 
 > [!IMPORTANT]  
-> **Kide** taught me practical usage of the **JPA**(**DataNucleus**).
+> ⁉️ **Kide** taught me practical usage of the **JPA**(**DataNucleus**). ⁉️
 
 <div align="center">
 	<img src="datanucleusInKideAriBest.jpg"  alt="Hibernate Java Persistence!" width="500"/>
@@ -315,7 +315,7 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 # Caching Objects.
 
 > [!NOTE]
-> What is the cache?
+> 📝 What is the cache? 📝
 
 - **Cache** is **internal thing**, it is hard to grasp from the **coding perspective**.
 	- This is not exposed trough **JPA API**.

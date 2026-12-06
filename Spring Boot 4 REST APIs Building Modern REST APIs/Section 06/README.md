@@ -86,7 +86,7 @@ SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
 2. **JWT** Header is **encoded** with the `Base64` for the **first** part of the **JWT**! 
 
 > [!NOTE]
-> A `claim` = data about the user or request inside the JWT payload.
+> 📝 A `claim` = data about the user or request inside the JWT payload. 📝
 
 <div align="center">
     <img src="JWT_Payload.JPG"  alt="Spring Boot 4 REST APIs: Building Modern REST APIs" width="600"/>
@@ -103,7 +103,7 @@ SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
     ````
 
 > [!NOTE]
-> The `secret` is stored on the **server side** only—never in the client, **never in the JWT itself**.
+> 📝 The `secret` is stored on the **server side** only—never in the client, **never in the JWT itself**. 📝
 
 <div align="center">
     <img src="JWT_Signature.JPG"  alt="Spring Boot 4 REST APIs: Building Modern REST APIs" width="600"/>

@@ -7,7 +7,7 @@ Understanding object/relational persistence.
 # Object Relational Impedance Mismatch.
 
 > [!NOTE]  
-> **Object-Oriented** languages represent data in different format that the **Relational Databases**. 
+> 📝 **Object-Oriented** languages represent data in different format that the **Relational Databases**.  📝
 
 <div align="center">
     <img src="objMismatchAndRelationalDb.PNG"  alt="Hibernate Java Persistence!" width="600"/>
@@ -94,7 +94,8 @@ Understanding object/relational persistence.
 4. To say that classes have **bidirectional**, this relationship needs to be defined in **both way!**
 
 > [!IMPORTANT]
-> **5.** ❌ **Foreign Keys** are not bidirectional. ❌
+> ⁉️ **5.** ❌ **Foreign Keys** are not bidirectional. ❌ ⁉️
+
 ### Example of bidirectional relationship.
 
 - Here is example of **birational** reference!
@@ -368,7 +369,7 @@ CREATE TABLE CHAPTER (
 ```
 
 > [!IMPORTANT]
-> When using the **MySQL80**, you need to update the MySQL drivers!!
+> ⁉️ When using the **MySQL80**, you need to update the MySQL drivers!! ⁉️
 
 
 - New drivers `Class.forName("com.mysql.cj.jdbc.Driver");`.

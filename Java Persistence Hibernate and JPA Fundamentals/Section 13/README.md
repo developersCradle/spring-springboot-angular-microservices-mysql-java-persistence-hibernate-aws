@@ -90,7 +90,7 @@ N+1 SELECT's Problem, Batch Fetching and Entity Graphs.
     | Rahul Singh | 3        | David Crow       |
 
 > [!NOTE]
-> Let's have the following thought **experiment**:
+> 📝 Let's have the following thought **experiment**: 📝
 > &nbsp;&nbsp;&nbsp;&nbsp; How would we **query** all the data from the **student** table? We would need the `name` of the student and the `enrollment_id`?
 
 <div align="center">

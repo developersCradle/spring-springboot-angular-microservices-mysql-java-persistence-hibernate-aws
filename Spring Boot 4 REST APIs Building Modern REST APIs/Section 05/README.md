@@ -73,7 +73,7 @@ Spring Boot REST - Project 03 (Part 2).
 1. Example of the usage of **authorization** for the **ADMIN** role!
 
 > [!NOTE]  
-> **Spring Basic Authentication** is essentially **HTTP Basic Authentication**!
+> 📝 **Spring Basic Authentication** is essentially **HTTP Basic Authentication**! 📝
 
 <p align="center">
         <img alt="Spring REST API slide." src="SecurityFilterChain_Example.JPG" height="300px">

@@ -37,16 +37,16 @@ Parsing Json in Java Tutorial - Part 1: Jackson and Simple Objects.
 ````
 
 > [!NOTE]
-> The Jackson is presented in `JsonNode` called in **Tree Model** as **JSON**:
->````Xml
->{
->   "name": "Alice",
->   "age": 30,
->   "address": {
->       "city": "Helsinki"
+> 📝 The Jackson is presented in `JsonNode` called in **Tree Model** as **JSON**: 📝
+>   ````Xml
+>   {
+>       "name": "Alice",
+>       "age": 30,
+>       "address": {
+>           "city": "Helsinki"
+>       }
 >   }
->}
->````
+    >````
 
 <br>
 

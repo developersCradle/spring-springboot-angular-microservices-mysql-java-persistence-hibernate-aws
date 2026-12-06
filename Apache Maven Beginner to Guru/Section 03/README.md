@@ -71,9 +71,9 @@ jar cf myjar.jar HelloWorld.class
 
 > [!NOTE]  
 > 
-> In Java, setting the **classpath** means telling the Java Virtual Machine
+> 📝 In Java, setting the **classpath** means telling the Java Virtual Machine
 > (JVM) or compiler **where to look for compiled** `.class` files (or `.jar`
-> files) that your program needs to run.
+> files) that your program needs to run. 📝
 
 
 - Running the **Java** file from the `.jar` file. 
@@ -156,7 +156,7 @@ width="500"
 
 
 > [!NOTE]
-> All this can be simplified using of **Maven** build tool!
+> 📝 All this can be simplified using of **Maven** build tool! 📝
 
 # Quiz 01: Quiz: Compiling Java. ✅
 

@@ -333,7 +333,7 @@ public class Message {
 # Note for Hibernate 6 Users.
 
 > [!IMPORTANT]
-> Note when using **Hibernate 6** minimum version of Java is **11**.
+> ⁉️ Note when using **Hibernate 6** minimum version of Java is **11**. ⁉️
 
 - And for **Hibernate 6** `Session Factory` we are using **Metadata**. Below example.
 
@@ -429,10 +429,10 @@ import jakarta.persistence.Table;
 - Summary:
 
 > [!NOTE]
->**Three** states were:
->1. **Transient State**.
->2. **Persistent State**.
->3. **Detached State**.
+>📝 **Three** states were: 📝
+>   1. **Transient State**.
+>   2. **Persistent State**.
+>   3. **Detached State**.
 
 - There is more, but these are the most popular.
 
