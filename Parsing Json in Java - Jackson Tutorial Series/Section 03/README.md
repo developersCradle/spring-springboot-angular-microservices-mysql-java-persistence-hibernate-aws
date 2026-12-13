@@ -4,7 +4,7 @@ Parsing JSON in Java Tutorial - Part 3: More complex Mappings.
 
 # What I Learned.
 
-<div align="center">
+<div align="center"/>
     <img src="Parsing_JSON_In_Java_Part_Three.JPG"  alt="Parsing Json in Java - Jackson Tutorial Series." width="600"/>
 </div>
 
@@ -71,7 +71,7 @@ public class DayPOJO {
 
 - This illustrated as below:
 
-<div align="center">
+<div align="center"/>
     <img src="LocalDate_Testing.gif"  alt="Parsing Json in Java - Jackson Tutorial Series." width="700"/>
 </div>
 
@@ -164,7 +164,7 @@ public class BookPOJO {
 
 - This illustrated as below:
 
-<div align="center">
+<div align="center"/>
     <img src="Multiple_Objects_Processing.gif"  alt="Parsing Json in Java - Jackson Tutorial Series." width="700"/>
 </div>
 

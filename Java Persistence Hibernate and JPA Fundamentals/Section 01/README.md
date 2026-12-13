@@ -12,7 +12,7 @@ Introduction.
 
 - Some example of the concept.
 
-<div align="center">
+<div align="center"/>
     <img src="someJPAMapping.PNG"  alt="Hibernate Java Persistence!" width="500"/>
 </div>
 

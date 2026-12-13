@@ -1,4 +1,4 @@
-# Section 02: Spring Boot REST - Project 01.
+# Section 02: Spring Boot REST - Project 01. ✅
 
 Spring Boot REST - Project 01.
 

@@ -6,33 +6,33 @@ Fetching Strategies, Bytecode Enhancement and Equality.
 
 # SQL Joins (optional).
 
-<div align="center">
+<div align="center"/>
 	<img src="SQL_Joins.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. The **Inner Join** and **Left Outer Join** is the most common join!
 2. There is also, some matching data in both columns!
 
-<div align="center">
+<div align="center"/>
 	<img src="Inner_Join_In_Action.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Inner Join** return matching data!
 
-<div align="center">
+<div align="center"/>
 	<img src="Left_Join_In_Action.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. The Left Join container data from left table and matching data form the right table! 
 
-<div align="center">
+<div align="center"/>
 	<img src="Lazy_Fetching.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We are using `.find(...)` for **EntityManager**!
 	- For the `.get(...)` for **Sessions**!
 
-<div align="center">
+<div align="center"/>
 	<img src="Our_Current_Entity_Setup.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -41,12 +41,12 @@ Fetching Strategies, Bytecode Enhancement and Equality.
 
 # Lazy Fetching.
 
-<div align="center">
+<div align="center"/>
 	<img src="Default_Lazy.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
-<div align="center">
+<div align="center"/>
 	<img src="Quiz_When_Loading.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 

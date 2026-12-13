@@ -9,7 +9,7 @@ Understanding object/relational persistence.
 > [!NOTE]  
 > 📝 **Object-Oriented** languages represent data in different format that the **Relational Databases**.  📝
 
-<div align="center">
+<div align="center"/>
     <img src="objMismatchAndRelationalDb.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -34,7 +34,7 @@ Understanding object/relational persistence.
 
 - Below picture is in context is **e-commerce application**.
 
-<div align="center">
+<div align="center"/>
     <img src="granularity.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -47,7 +47,7 @@ Understanding object/relational persistence.
 4. The `fine-grained`, mean it only contains the **Address** specific details on this.
 5. The `coarse-grained` **Person**, means it contains a lot of information about the **Person**, details, **Address** etc...
 
-<div align="center">
+<div align="center"/>
     <img src="granularityContd.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -63,7 +63,7 @@ Understanding object/relational persistence.
 3. Only **One** Table in database.
 4. By definition the `granular` means **more depth** of info.
 
-<div align="center">
+<div align="center"/>
     <img src="subtypeInheritance.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -72,7 +72,7 @@ Understanding object/relational persistence.
 3. In **Object Model**, there is Concept of the **Inheritance**. 
     - Example Java and its OOP.
 
-<div align="center">
+<div align="center"/>
     <img src="identityMismatch.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -84,7 +84,7 @@ Understanding object/relational persistence.
     - **3.2** `id` of `bar` will be `2`.
 4. In Java, there is **Object Identity** and **Object equality**.
 
-<div align="center">
+<div align="center"/>
     <img src="assosationMismatch.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -115,7 +115,7 @@ Understanding object/relational persistence.
     private Order order;
 ```
 
-<div align="center">
+<div align="center"/>
     <img src="dataNavigationMismatch.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -124,13 +124,13 @@ Understanding object/relational persistence.
 3. Obvious way to make query more performant, is to minimize number of queries to the database.  This can be done using `SQL JOIN Query` from **two different tables**.
 4. The navigation in data is totally different in **Object Model** and in **Relational Model**.  
 
-<div align="center">
+<div align="center"/>
     <img src="summaryForTheMismatches.jpeg" alt="Hibernate Java Persistence!" width="400"/>
 </div>
 
 # Object Relational Mapping.
 
-<div align="center">
+<div align="center"/>
     <img src="bookStorePersist.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -138,13 +138,13 @@ Understanding object/relational persistence.
 1. We will model **Book Store** object graph
 2. We will **persist** it into database. 
 
-<div align="center">
+<div align="center"/>
     <img src="bookStoreRetrieve.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We will retrieve the Book **object**.
 
-<div align="center">
+<div align="center"/>
     <img src="bookStoreJDBC.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -153,7 +153,7 @@ Understanding object/relational persistence.
     - We will see if there are **problems** using this **approach**.
         - How will **ORM** mapping solves these closes :).
 
-<div align="center">
+<div align="center"/>
     <img src="umlAndErd.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -168,24 +168,24 @@ Understanding object/relational persistence.
 
 - We will have the following Java **POJO** classes.
 
-<div align="center">
+<div align="center"/>
     <img src="objectModelClasses.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
-<div align="center">
+<div align="center"/>
     <img src="relationalModel.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. One thing to notice is that, **CHAPTER_NUM** and **BOOK_ISBN** is marked as **PRIMARY KEY**, they make **CHAPTER** unique.
 
-<div align="center">
+<div align="center"/>
     <img src="overAllFlow.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We are using **JDBC** to write into database.
     - We need `.jar` driver.
 
-<div align="center">
+<div align="center"/>
     <img src="bookStoreClientCode.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -194,7 +194,7 @@ Understanding object/relational persistence.
 3. In the end we **persist** one object with **associates** with the `BookStoreService` class.
 4. Result of **persisting** will be following in the database.
 
-<div align="center">
+<div align="center"/>
     <img src="bookStoreService.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -211,13 +211,13 @@ Understanding object/relational persistence.
     - Book details need to be copied to `PreparedStatement` one more time. ❌ **Too Many Copy Codes** ❌.
     - SQL code is dependent to the **MySQL system**. ❌ **Database Dependent** ❌.
 
-<div align="center">
+<div align="center"/>
     <img src="clientGetBOok.PNG" alt="Hibernate Java Persistence!" width="500"/>
 </div>
 
 1. Printing will be looking, when printing Book object.
 
-<div align="center">
+<div align="center"/>
     <img src="bookStoreServiceSecond.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -291,21 +291,21 @@ public class BookStoreService {
 }
 ```
 
-<div align="center">
+<div align="center"/>
     <img src="problemsOfMismatchBetweenObjectModelAndRelationalModel.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
 1. These problems presented here could be solved by using **ORM**.
 
-<div align="center">
+<div align="center"/>
     <img src="ormMapping.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
 - This will be done with following associations.
 
-<div align="center">
+<div align="center"/>
     <img src="ormSave.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -323,7 +323,7 @@ public class BookStoreService {
 
 # Lab - Object Relational Mapping.
 
-<div align="center">
+<div align="center"/>
     <img src="makeFollowingTables.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -375,7 +375,7 @@ CREATE TABLE CHAPTER (
 - New drivers `Class.forName("com.mysql.cj.jdbc.Driver");`.
 
 
-<div align="center">
+<div align="center"/>
     <img src="rightTools.jpg" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -407,7 +407,7 @@ CREATE TABLE CHAPTER (
 		Book book = bookStoreService.retrieveObjectGraph("9781617290459");
 		System.out.println(book);
 ```
-<div align="center">
+<div align="center"/>
     <img src="relationshipAndGraphObjectMismatch.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -419,7 +419,7 @@ CREATE TABLE CHAPTER (
 
 # Lab Exercise - Object Relational Mapping.
 
-<div align="center">
+<div align="center"/>
     <img src="labObjectMapping.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 

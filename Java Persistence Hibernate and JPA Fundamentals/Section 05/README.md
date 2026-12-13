@@ -6,7 +6,7 @@ Getting Started with JPA.
 
 # What is JPA.
 
-<div align="center">
+<div align="center"/>
 	<img src="whatIsJpa.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -19,14 +19,14 @@ Getting Started with JPA.
         - **Hibernates API**.
         - **Hibernates JPA implementation API**.
 
-<div align="center">
+<div align="center"/>
 	<img src="JPAandHibernate.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. There are multiple **non JPA** things in **Hibernate** that are quite useful!
 2. We can get ultimate usefulness of the **Hibernate** using `unwrap()`.
 
-<div align="center">
+<div align="center"/>
 	<img src="whyUseJPA.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -41,7 +41,7 @@ Getting Started with JPA.
 > [!IMPORTANT]  
 > ⁉️ **Kide** taught me practical usage of the **JPA**(**DataNucleus**). ⁉️
 
-<div align="center">
+<div align="center"/>
 	<img src="datanucleusInKideAriBest.jpg"  alt="Hibernate Java Persistence!" width="500"/>
 </div>
 
@@ -53,7 +53,7 @@ Getting Started with JPA.
 - We want to get rid of following old notations. Example `Session session = HibernateUtil.getSessionFactory().openSession();`.
     - These are **Hibernate** specific things and to make **JPA** complaint, we would use `EntityManager` from **JPA**.
 
-<div align="center">
+<div align="center"/>
 	<img src="jpaVsHibernate.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -61,14 +61,14 @@ Getting Started with JPA.
 2. These are provided by **JPA**.
 3. These are **replaced**, by the things that are provided by **JPA**.
 
-<div align="center">
+<div align="center"/>
 	<img src="JPAloadingPersistanceUnit.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
 1. We are using **Hibernates** way **Persistence Unit**, which is loaded and called `hello-world` is loaded.
 
-<div align="center">
+<div align="center"/>
 	<img src="hibernateConfiguration.PNG"  alt="Hibernate Java Persistence!" width="300"/>
 </div>
 
@@ -115,7 +115,7 @@ Getting Started with JPA.
 
 - How was the **Hibernate** internals before `5.2`.
 
-<div align="center">
+<div align="center"/>
 	<img src="beforeHibernate5dot2.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -130,7 +130,7 @@ public class EntityManagerImpl {
 
 - How was the **Hibernate** internals after `5.2`.
 
-<div align="center">
+<div align="center"/>
 	<img src="afterHibernate5dot2.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -142,7 +142,7 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 
 - This would mean, with example:
 
-<div align="center">
+<div align="center"/>
 	<img src="exampleOfTheHibernate.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -153,36 +153,36 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 
 - We will explore the lifestyle of the methods.
 
-<div align="center">
+<div align="center"/>
 	<img src="workingWithObjects.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 - Will be using following object.
 
-<div align="center">
+<div align="center"/>
 	<img src="messageObject.PNG"  alt="Hibernate Java Persistence!" width="400"/>
 </div>
 
-<div align="center">
+<div align="center"/>
 	<img src="exploringObjectStates.PNG"  alt="Hibernate Java Persistence!" width="700"/>
 </div>
 
 1. **Transient object**, with `ID` value is `null`.
 
-<div align="center">
+<div align="center"/>
 	<img src="persistentObject.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Soon as the `.persist()` is called. The object will be **Persistent Object**, and its will have database identity.
 
-<div align="center">
+<div align="center"/>
 	<img src="persistentObjectWithTheQuery.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Persistent Object** can be also created thought calling **lookup method**.
 	- Example. `em.find(Message.class, 2L);`
 
-<div align="center">
+<div align="center"/>
 	<img src="persistentObjectPersistentContext.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -194,27 +194,27 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 3. What is the **Cache**?
 	- It is **copy of data**, where its data have been **pulled** from the database, but it's **living outside the database**.
 
-<div align="center">
+<div align="center"/>
 	<img src="persistenceContext.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Every time `EntityManager` or `Session object` has **Persistent Context**.
 2. **Persistent Context** is represented as **First-level Cache**.
 
-<div align="center">
+<div align="center"/>
 	<img src="closedDatabaseConnection.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Once the `.getTransaction().commit()` is **committed** the database connection is closed.
 	- It's still in **Persistent state** and managed by the **Persistent Context** or in **JPA** world its managed by the **Entity Manager**.
 
-<div align="center">
+<div align="center"/>
 	<img src="entityMangerClosingTheConnection.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When `.close` is called, the state will become **detached** and no longer handled by the **Entity Manger**.
 
-<div align="center">
+<div align="center"/>
 	<img src="detachedObjectAreMangaedInJavaMemory.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -222,40 +222,40 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
  **updated**, it will only update in **Java memory** and does not have any connection to the database. 
 	- We will only modify its state in **Detached mode**.
 
-<div align="center">
+<div align="center"/>
 	<img src="reAttachingThePersistentContext.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We can **attach** a detached entity, with the `.merge(message)`.
 	- Pass the **reference** to it.
 
-<div align="center">
+<div align="center"/>
 	<img src="mergeChecksThePersistenceContext.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. If **detached object** `id` is `1L`, it will first check from **Persistence Context** if its present there.
 
-<div align="center">
+<div align="center"/>
 	<img src="javaPersistanceEngineChecksTheIfItsPresentInDb.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. It will **perform** lookup method, for given `id` is `1L`.
 2. **Notice** the **content** of messages, another has `"hi"` and another one `"hello"`. 
 
-<div align="center">
+<div align="center"/>
 	<img src="contentOfTheMessageIsCopied.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. The **message** is copied to the object inside **Persistence Context**.
 
-<div align="center">
+<div align="center"/>
 	<img src="updatingTheDetachedObjectIntoToDatabase.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When the `.commit()` is executed, the state will be **dirty checked**, and it will be noticed that `Message` **Object** has been changed.
 2. The **update** will be executed to for that.
 
-<div align="center">
+<div align="center"/>
 	<img src="updatingTheDetachedObjectIntoToDatabaseAfter.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -263,20 +263,20 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 
 - We can manually **Detach Objects**, with the `detach()` method. Below example:
 
-<div align="center">
+<div align="center"/>
 	<img src="detachMethod.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We get `1L` from **database**.
 
-<div align="center">
+<div align="center"/>
 	<img src="CallingDetachMethod.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Soon as we call the `.detach()`, the `Message` object changes to the **Detached State**.
 	- ❌NEVER❌ **Delete** Detached Object. Example Below:
 
-<div align="center">
+<div align="center"/>
 	<img src="removingDetachObject.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -284,25 +284,25 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 	- **Detached Object** ❌cannot❌ be **deleted**!
 		- To delete object it needs to be in **Persistence State**.
 
-<div align="center">
+<div align="center"/>
 	<img src="removingFromPersistenceContext.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When we delete this in the **Persistence Context**.
 
-<div align="center">
+<div align="center"/>
 	<img src="removingFromPersistenceContextAfter.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. The `Message` object gets removed from the **Persistence Context** and its state turns into **removed state**.
 
-<div align="center">
+<div align="center"/>
 	<img src="removingFromPersistenceContextAfterDeleteStatemetn.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Once the `em.getTransaction().commit();` the **delete statement** gets executed and following line will be deleted form the database.
 
-<div align="center">
+<div align="center"/>
 	<img src="summaryWorkingWithObject.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -320,7 +320,7 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 - **Cache** is **internal thing**, it is hard to grasp from the **coding perspective**.
 	- This is not exposed trough **JPA API**.
 
-<div align="center">
+<div align="center"/>
 	<img src="cachingObjects.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -331,21 +331,21 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 
 2. When **querying** the `Message` object from the database, following **SQL** will be executed. 
 
-<div align="center">
+<div align="center"/>
 	<img src="cachingObjectsSecondQuery.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When `.find(Message.class, 7L)` will be executed for the **second time**, the **Object** is not queried from the database. Rather than its retrieved from **Cache**.
 	- **EntityManager** has cache.
 
-<div align="center">
+<div align="center"/>
 	<img src="cachingObjectsSecondQueryMultipleEntityManagers.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. There will be **two separate** select statements issued, for each a`EntityManger`.
 	- Notice the same `ID` values `7L`.
 
-<div align="center">
+<div align="center"/>
 	<img src="notPersistingHibernateObjectBetweenDifferentManagers.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -354,7 +354,7 @@ meaning a Hibernate Session now has **all** EntityManager methods too.
 
 # Lab Exercise - Caching Objects (covers more on PersistenceContext).
 
-<div align="center">
+<div align="center"/>
 	<img src="labExerciseCachingObject.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -369,14 +369,14 @@ Question 1: What will be the result of executing the following Question1Client g
 
 - How to **map** and **call Stored Procedure** from `EntityManger`.
 
-<div align="center">
+<div align="center"/>
 	<img src="StoredProcedure.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We want to call **Stored Procedure**. 
 2. How can we call the `count_employee_by_department` stored procedure.
 
-<div align="center">
+<div align="center"/>
 	<img src="StoredProcedureCallingNumberOne.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -390,14 +390,14 @@ Question 1: What will be the result of executing the following Question1Client g
     - `procedureName = "count_employee_by_department",` // DB-side procedure name
 	- `@StoredProcedureParameter` Is defining what parameters are going to be used.
 
-<div align="center">
+<div align="center"/>
 	<img src="StoredProcedureCallingNumberMapping.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 2. We're mapping **input** parameter, **SQL** `p_dept` into the Java to `dept`.
 1. We're mapping **input** parameter, **SQL** `p_count` into the Java to `count`.
 
-<div align="center">
+<div align="center"/>
 	<img src="StoredProcedureCallingNumberTwo.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -407,7 +407,7 @@ Question 1: What will be the result of executing the following Question1Client g
 4. This would return **4** from the procedure.
 5. If this would be **executed** in SQL client, it would throw exception, for `;` delimiter it would interpret as it would end of the query.
 
-<div align="center">
+<div align="center"/>
 	<img src="delimeterStoredProcedures.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -558,7 +558,7 @@ BEGIN
 END $$
 DELIMITER ;
 ```
-<div align="center">
+<div align="center"/>
 	<img src="findEmployeeByDepartmentProcedure.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -670,7 +670,7 @@ DELIMITER ;
 
 - If we want to return `name` and `salary` data, not the whole list. 
 
-<div align="center">
+<div align="center"/>
 	<img src="findEmployeeByDepartmentProcedureWithSelectedFieldsToReturn.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -694,7 +694,7 @@ Name: Rahul Singh, Salary: 4500
 
 - There is a better way to deal with the `Object[]` returning.
 
-<div align="center">
+<div align="center"/>
 	<img src="findEmployeeByDepartmentProcedureWithSelectedFieldsToReturnWithDTO.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -735,7 +735,7 @@ Name: Rahul Singh, Salary: 4500
 
 # Database Views.
 
-<div align="center">
+<div align="center"/>
 	<img src="databaseView.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -750,7 +750,7 @@ Name: Rahul Singh, Salary: 4500
 
 # Batch Processing.
 
-<div align="center">
+<div align="center"/>
 	<img src="batchProcessing.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -764,7 +764,7 @@ Name: Rahul Singh, Salary: 4500
 	- Batches contains part of the data.
 2. We process here one by one!
 
-<div align="center">
+<div align="center"/>
 	<img src="batchProcessing2.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -775,7 +775,7 @@ Name: Rahul Singh, Salary: 4500
 2. At line `12` all the **25** gets issued together.	
 	- Each will have their own database trip.
 
-<div align="center">
+<div align="center"/>
 	<img src="batchProcessing3.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -807,7 +807,7 @@ INSERT INTO book (id, title, isbn) VALUES (3, 'C', 'ISBN-C');
 
 - **1** trip only, this is done in one trip.
 
-<div align="center">
+<div align="center"/>
 	<img src="batchProcessing4.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -906,7 +906,7 @@ public class BatchingInsertsUsingIdentityStrategyClient {
 }
 ```
 
-<div align="center">
+<div align="center"/>
 	<img src="batchProcessingDoesNotWorkWithIdentityStrategy.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 

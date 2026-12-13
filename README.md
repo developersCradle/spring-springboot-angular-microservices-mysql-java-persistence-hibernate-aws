@@ -5,18 +5,18 @@ We are using following structure:
 <p 
 align="center">
     <img
-    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
-    alt="Jackson quick start json serialization with java made easy caption!"
-    style="width:1600px;height:120px;"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
+        alt="Jackson quick start json serialization with java made easy caption!"
+        style="width:1600px;height:120px;"
     />
 </p> 
 <p 
 align="center">
     <img
-    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
-    id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
-    alt="Jackson quick start json serialization with java made easy description!"
-    style="width:590px; height:160px;" 
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
+        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
+        alt="Jackson quick start json serialization with java made easy description!"
+        style="width:590px; height:160px;" 
     />
 </p>
 
@@ -36,7 +36,7 @@ The question comes here!
 
 - My answer:
 
-<div align="center">
+<div align="center"/>
     <img src="Quiz 07/Q1.PNG" width="600"/>
 </div>
 
@@ -62,6 +62,9 @@ align="center"/>
 1. **Question 1:** add here the question from the test!
 	- **Answer:** **D**. here can be the examplaniton!
  -->
+ 
+<!-- 
+todo rename the caption to the java-enterprise-development and repo itself -->
 
 <p 
 align="center"/>
@@ -71,14 +74,15 @@ align="center"/>
         id="Java_Related_Frameworks_Caption?trk=public_profile_see-credential"
         style="height: 200px; width: 900px;"
     />
-  <text><b>Java rabbit</b> that goes deep into 🐇 The <b>Java Rabbit Hole, with its ecosystems</b>! 🐇 </text>
+    <text><b>Java rabbit</b> that goes deep into 🐇 The <b>Java Rabbit Hole, with its ecosystems</b>! 🐇 </text>
 </p>
 
 <p 
 align="center"/>
     <img 
         src="Java_Rabbit.gif"
-        alt="Java rabbit!" 
+        alt="Java rabbit!"
+        id="Java_Rabbit?trk=public_profile_see-credential" 
         width="400" height="300"
     />
 </p>
@@ -87,22 +91,28 @@ align="center"/>
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
-
 <p 
 align="center"/>
     <a 
-        href="https://www.youtube.com/watch?v=4qTwA6Y1-OI"  target="_blank"
+        href="https://www.youtube.com/watch?v=4qTwA6Y1-OI"  
+        target="_blank"
     />
         <img
-            src="Peon_Join_The_Spring_Cult.jpg"
-            alt="Java related frameworks caption!"
-            id="Java_Related_Frameworks_Caption"
-            style="height: 200px; width: 900px;"
+            src="Spring_Cult_Invites_You_To_Click.gif"
+            alt="Spring cult invites you to click!"
+            id="Spring_Cult_Invites_You_To_Click?trk=public_profile_see-credential"
+            style="height: 300px; width: 600px;"
         />
     </a>
+    <br>
+    <!-- todo put bubble -->
+    <img
+        src="Be_Hot_Like_Peon_With_Spring_Boot_And_Get_Babes.jpg"
+        alt="Be hot like peon with spring boot and get babes!"
+        id="Be_Hot_Like_Peon_With_Spring_Boot_And_Get_Babes?trk=public_profile_see-credential"
+        style="height: 300px; width: 300px;"
+    />
 </p>
-
-
 
 <p 
 align="center"/>
@@ -124,7 +134,7 @@ align="center"/>
     />
 </p>
 
-All course material from *Spring Boot 4 REST APIs: Building Modern REST APIs* by **Chad Darby** and **Eric Roby** ©. 
+All course material from *Spring Boot 04 REST APIs: Building Modern REST APIs!* by **Chad Darby** and **Eric Roby** ©. 
 
 > Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -194,14 +204,14 @@ align="center"/>
 <p 
 align="center"/>
     <img
-    src="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Description.png" 
-    id="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Description?trk=public_profile_see-credential" 
-    alt="Spring boot 4 spring 7 and hibernate for beginners description!"
-    style="width: 680px;"
+        src="Spring_Boot_04,_Spring_07_And_Hibernate_For_Beginners_Description.png" 
+        alt="Spring boot 04 spring 07 and hibernate for beginners description!"
+        id="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Description?trk=public_profile_see-credential" 
+        style="width: 680px;"
     />
 </p>
 
-All course material from *Spring Boot 03, Spring 06 & Hibernate for Beginners* by **Chad Darby** ©. 
+All course material from *Spring Boot 04, Spring 07 And Hibernate For Beginners* by **Chad Darby** ©. 
 
 > Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -232,10 +242,10 @@ align="center">
         style="width:650px;height:590px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="add certificate!"
-    id="#?trk=public_profile_see-credential"
-    width="600"
+        src="Dummy_Cert.png" 
+        alt="add certificate!"
+        id="#?trk=public_profile_see-credential"
+        width="600"
     />
 </p>
 
@@ -245,7 +255,8 @@ align="center">
 
 <br>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
         src="Spring_Boot_Roadmap.PNG"
         alt="Spring boot roadmap!"
@@ -328,7 +339,7 @@ align="center"/>
     <img
         src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Caption.JPG"
         alt="Master the basics of spring integration and its components caption!"
-        id="#?trk=public_profile_see-credential"
+        id="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Caption?trk=public_profile_see-credential"
         style="width:1600px;height:120px;"
     />
 </p>
@@ -338,6 +349,7 @@ align="center"/>
     <img 
         src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Description.JPG"
         alt="Master the basics of spring integration and its components description!"
+        id="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Description?trk=public_profile_see-credential"
         style="width:690px; height:220px;" 
     />
 </p>
@@ -366,17 +378,17 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!" 
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Certificate.jpg"
-    id="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Certificate?trk=public_profile_see-credential" 
-    alt="Master the basics of spring integration and its components certificate!"
-    width="600"
+        src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Certificate.jpg"
+        alt="Master the basics of spring integration and its components certificate!"
+        id="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Certificate?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -393,19 +405,23 @@ align="center">
 - [x] [Source code repo](https://github.com/misstechack/spring-integration). ✅
 - [x] Additional [content](https://www.baeldung.com/spring-integration) to check. ✅
 
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Master_Microservices_With_Spring_Boot_And_Spring_Cloud_Caption.png"
-    alt="Microservices with spring boot and spring cloud caption!"
-    style="width:1600px;height:120px;"
+        src="Master_Microservices_With_Spring_Boot_And_Spring_Cloud_Caption.png"
+        alt="Microservices with spring boot and spring cloud caption!"
+        id="Master_Microservices_With_Spring_Boot_And_Spring_Cloud_Caption?trk=public_profile_see-credential" 
+        style="width:1600px;height:120px;"
     />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    src="Master_Microservices_With_Spring_Boot_And_Spring_Cloud_Description.JPG"
-    alt="Microservices with spring boot and spring cloud description!"
-    style="width:690px; height:220px;" 
+        src="Master_Microservices_With_Spring_Boot_And_Spring_Cloud_Description.JPG"
+        alt="Microservices with spring boot and spring cloud description!"
+        id="Master_Microservices_With_Spring_Boot_And_Spring_Cloud_Description?trk=public_profile_see-credential" 
+        style="width:690px; height:220px;" 
     />
 </p>
 
@@ -432,17 +448,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!"
+        id="dumm?trk=public_profile_see-credential" 
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="dummy!" 
-    id="dumm?trk=public_profile_see-credential"
-    style="width:590px;height:440px;"
+        src="Dummy_Cert.png" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -476,21 +493,23 @@ align="center">
     - Also numbering got changed.
 - [ ] Remove numbers from packages and from lecture notes `.md` if there is.
 
-
-
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Java_Persistence_Hibernate_And_JPA_Fundamentals_Caption.png"
-    alt="Java persistence hibernate and JPA fundamentals caption!"
-    style="width:1600px;height:120px;"
+        src="Java_Persistence_Hibernate_And_JPA_Fundamentals_Caption.png"
+        alt="Java persistence hibernate and JPA fundamentals caption!"
+        id="Java_Persistence_Hibernate_And_JPA_Fundamentals_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>
 
-<p align="center">
-    <img src="Java_Persistence_Hibernate_And_JPA_Fundamentals_Description.jpg"
-    alt="Java persistence hibernate and JPA fundamentals description!"
-    style="width:690px; height:220px;" 
-    />
+<p align="center"/>
+        <img
+            src="Java_Persistence_Hibernate_And_JPA_Fundamentals_Description.jpg"
+            alt="Java persistence hibernate and JPA fundamentals description!"
+            id="Java_Persistence_Hibernate_And_JPA_Fundamentals_Description?trk=public_profile_see-credential"
+            style="width:690px; height:220px;" 
+        />
 </p>
 
 All course material from *Java Persistence: Hibernate and JPA Fundamentals* by **Deshraj Singh Kiran** ©.
@@ -500,7 +519,6 @@ All course material from *Java Persistence: Hibernate and JPA Fundamentals* by *
 > We designed the database using **composite (compound) keys**, combining multiple columns to establish uniqueness based on business requirements. However, we also identified the need for a simpler and more reliable way to reference individual records across the system.
 >
 > To address this, we decided to use **SQL identity columns alongside the composite keys**. The composite keys ensured business-level uniqueness, while the SQL-generated identity provided a unique identifier for each KYC record. This made it easier to reference records, establish relationships between tables, and work with KYC data across different parts of the application. 🐟 <br><br> ~ *DevelopersCradle*
-
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -515,24 +533,20 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-
-
-<!-- 
-Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
-?trk=public_profile_see-credential 
--->
-
-<p id="Logo_Combination" align="center">
+<p 
+id="Logo_Combination" 
+align="center" />
     <img 
-    src="Hibernate_Book_For_The_Course.jpeg"
-    alt="Hibernate book for the course!" 
-    style="width:490px;height:510px;"
+        src="Hibernate_Book_For_The_Course.jpeg"
+        alt="Hibernate book for the course!"
+        id="Hibernate_Book_For_The_Course?trk=public_profile_see-credential"
+        style="width:590px;height:610px;"
     />
     <img 
-    src="Java_Persistence_Hibernate_And_JPA_Fundamentals_Certificate.jpg" 
-    id="Java_Persistence_Hibernate_And_JPA_Fundamentals_Certificate?trk=public_profile_see-credential"
-    alt=Java persistence hibernate and JPA fundamentals certificate!" 
-    style="width:600px"
+        src="Java_Persistence_Hibernate_And_JPA_Fundamentals_Certificate.jpg" 
+        alt=Java persistence hibernate and JPA fundamentals certificate!" 
+        id="Java_Persistence_Hibernate_And_JPA_Fundamentals_Certificate?trk=public_profile_see-credential"
+        style="width:600px"
     />
 </p>
 
@@ -617,26 +631,27 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <hr>
 
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Hibernate_Advanced_Development_Techniques_Caption.png"
-    alt="Hibernate advanced development techniques caption!"
-    style="width:1600px;height:120px;"
+        src="Hibernate_Advanced_Development_Techniques_Caption.png"
+        alt="Hibernate advanced development techniques caption!"
+        style="width:1600px;height:120px;"
     />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    src="Hibernate_Advanced_Development_Techniques_Description.PNG"
-    alt="Hibernate advanced development techniques description!"
-    style="width:690px; height:220px;" 
+        src="Hibernate_Advanced_Development_Techniques_Description.PNG"
+        alt="Hibernate advanced development techniques description!"
+        style="width:690px; height:220px;" 
     />
 </p>
 
 All course material from *Hibernate: Advanced Development Techniques* by **Harinath Kuntamukkala** and **Chad Darby** ©.
 
-> Add story here! 🐟 <br><br>
-~ *DevelopersCradle*
+> Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -653,17 +668,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!"
+        id="#?trk=public_profile_see-credential" 
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    id="dumm?trk=public_profile_see-credential"
-    alt="dummy!" 
-    style="width:590px;height:440px;"
+        src="Dummy_Cert.png" 
+        alt="dummy!"
+        id="dumm?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -692,26 +708,24 @@ align="center">
 - [ ] Do the last piece of `OrderBy` from the chapter 
  `Sorted Maps - Write Some Code`. Just another way to OrderBy.
 
-
-
-todo heikki fix this
-
 <details>
 
 <summary 
-id="Kafka_Progression_Order?trk=public_profile_see-credential"
-open="true"
-alt="Kafka progression order here!"
-/> 
-<b>Cloud native course series by Vinoth Selvaraj!</b> </summary>
+    open="true"
+    alt="Kafka progression order here!"
+    id="Kafka_Progression_Order?trk=public_profile_see-credential"
+/>
+<b>Cloud native series by Vinoth Selvaraj!</b> </summary>
 
 <br>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    src="cloudSeries.PNG" 
-    alt="Course progression graphics!" 
-    width="500"
+        src="Cloud_Native_Series.PNG" 
+        alt="Cloud native series graphics!"
+        id="Cloud_Native_Series?trk=public_profile_see-credential" 
+        width="500"
     />
 </p>
  
@@ -730,27 +744,28 @@ alt="Kafka progression order here!"
 
 </details>
 
-
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Docker_Masterclass_For_Java_Spring_Boot_Developers_Caption.png"
-    alt="Docker masterclass for java spring boot developers caption!"
-    style="width:1600px;height:120px;"
+        src="Docker_Masterclass_For_Java_Spring_Boot_Developers_Caption.png"
+        alt="Docker masterclass for java spring boot developers caption!"
+        id="Docker_Masterclass_For_Java_Spring_Boot_Developers_Caption?trk=public_profile_see-credential" 
+        style="width:1600px;height:120px;"
     />
 </p>
 
-<p align="center">
+<p align="center"/>
     <img 
-    src="Docker_Masterclass_For_Java_Spring_Boot_Developers_Description.PNG"
-    alt="Docker masterclass for java spring boot developers description!"
-    style="width:690px; height:220px;" 
+        src="Docker_Masterclass_For_Java_Spring_Boot_Developers_Description.PNG"
+        alt="Docker masterclass for java spring boot developers description!"
+        id="Docker_Masterclass_For_Java_Spring_Boot_Developers_Description.PNG?trk=public_profile_see-credential" 
+        style="width:690px; height:220px;" 
     />
 </p>
 
 All course material from *Docker Masterclass For Java Spring Boot Developers* by **Vinoth Selvaraj** ©.
 
-> Add story here! 🐟 <br><br>
-~ *DevelopersCradle*
+> Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -769,17 +784,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    id="dumm?trk=public_profile_see-credential"
-    alt="dummy!" 
-    style="width:590px;height:440px;"
+        src="Dummy_Cert.png" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -807,36 +823,23 @@ align="center">
 
 <br>
 
-<!-- todo -->
-<!-- <p align="center">
-    <img
-     src="Apache_Maven_Beginner_To_Guru_Fire_Caption.gif"
-    alt="Apache Maven Beginner To Guru Caption"
-    style="width:1600px;height:120px;"/>
-</p>
-
-<p align="center">
-    <img src="Apache_Maven_Beginner_To_Guru_Description.PNG"
-    alt="Apache Maven Beginner To Guru Description"
-    style="width:690px; height:220px;" />
-</p> -->
-
-
 <p 
-align="center">
+align="center"/>
     <img
-    src="Kubernetes Masterclass For Beginners caption.png"
-    alt="Apache maven beginner to guru caption!"
-    style="width:1600px;height:120px;"
+        src="Mastering_Kubernetes_From_Scratch_Hands_On_Caption.jpg"
+        alt="Mastering kubernetes from scratch hands on caption!"
+        id="Mastering_Kubernetes_From_Scratch_Hands_On_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Mastering_Kubernetes_From_Scratch_Hands_On_Description.JPG"
-    alt="Mastering kubernetes from scratch hands on description!"
-    style="width:690px; height:220px;" 
+        src="Mastering_Kubernetes_From_Scratch_Hands_On_Description.JPG"
+        alt="Mastering kubernetes from scratch hands on description!"
+        id="Mastering_Kubernetes_From_Scratch_Hands_On_Description?trk=public_profile_see-credential"
+        style="width:690px; height:220px;"
     />
 </p>
 
@@ -879,17 +882,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="dummy!" 
-    id="dumm?trk=public_profile_see-credential"
-    style="width:590px;height:440px;"
+        src="Dummy_Cert.png" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -917,24 +921,29 @@ align="center">
 
 - [ ] Some.
 
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Apache_Maven_Beginner_To_Guru_Fire_Caption.gif"
-    alt="Apache Maven Beginner To Guru Caption"
-    style="width:1600px;height:120px;"/>
+        src="Apache_Maven_Beginner_To_Guru_Fire_Caption.gif"
+        alt="Apache maven beginner to guru caption!"
+        id="Apache_Maven_Beginner_To_Guru_Fire_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:140px;"
+    />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    src="Apache_Maven_Beginner_To_Guru_Description.PNG"
-    alt="Apache Maven Beginner To Guru Description"
-    style="width:690px; height:220px;" />
+        src="Apache_Maven_Beginner_To_Guru_Description.PNG"
+        alt="Apache maven beginner to guru description!"
+        id="Apache_Maven_Beginner_To_Guru_Description?trk=public_profile_see-credential"
+        style="width:690px; height:220px;"
+    />
 </p>
 
 All course material from *Apache Maven: Beginner to Guru* by **John Thompson** and **Spring Ahead Code Academy** ©. With my own notes need this to manage our corporate POM :fire: $${\color{red}HELL}$$ :fire:.
 
-> By excluding the transitive dependencies causing the conflicts and explicitly including the correct versions in the POM, order was restored. No more cryptic clashes, no more mystery libraries braking the pipeline! 🐟 <br><br>
-~ *DevelopersCradle*
+> By excluding the transitive dependencies causing the conflicts and explicitly including the correct versions in the POM, order was restored. No more cryptic clashes, no more mystery libraries braking the pipeline! 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some video material to enforce learning experience. There is also project, which enhances the learning process!
 
@@ -956,17 +965,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    id="dumm?trk=public_profile_see-credential"
-    alt="dummy!" 
-    style="width:590px;height:440px;"
+        src="Dummy_Cert.png" 
+        alt="dummy!" 
+        id="dumm?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -1000,21 +1010,22 @@ align="center">
 - [x] For now do till basic level.
 
 <p 
-align="center">
+align="center"/>
     <img
-    src="Parsing_JSON_In_Java_Jackson_Tutorial_Series_Caption.png"
-    alt="MySQL SQL And Stored Procedures From Beginner To Advanced Caption"
-    style="width:1600px;height:120px;"
+        src="Parsing_JSON_In_Java_Jackson_Tutorial_Series_Caption.png"
+        alt="Parsing JSON in java jackson tutorial series caption!"
+        id="Parsing_JSON_In_Java_Jackson_Tutorial_Series_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>
 
 <p 
 align="center">
     <img
-    src="Parsing_JSON_In_Java_Jackson_Tutorial_Series_Description.JPG"
-    id="MySQL_SQL_And_Stored_Procedures_From_Beginner_To_Advanced_Description" 
-    alt="MySQL SQL And Stored Procedures From Beginner To Advanced Description"
-    style="width:590px; height:320px;"
+        src="Parsing_JSON_In_Java_Jackson_Tutorial_Series_Description.JPG"
+        id="Parsing_JSON_In_Java_Jackson_Tutorial_Series_Description?trk=public_profile_see-credential" 
+        alt="Parsing JSON in java jackson tutorial series description!"
+        style="width:590px; height:320px;"
     />
 </p>
 
@@ -1039,17 +1050,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="Me_Targetting_Right_Layer_Is_Important.jpeg" 
-    alt="Me targetting right layer is important!" 
-    style="width:500px;height:550px;"
+        src="Me_Targetting_Right_Layer_Is_Important.jpeg" 
+        alt="Me targetting right layer is important!" 
+        id="Me_Targetting_Right_Layer_Is_Important?trk=public_profile_see-credential"
+        style="width:500px;height:550px;"
     />
     <img 
-    src="Jackson_Tutorial_Certficate.png" 
-    id="Jackson_Tutorial_Certficate?trk=public_profile_see-credential"
-    alt="Jackson tutorial certficate!" 
-    style="width:590px;height:440px;"
+        src="Jackson_Tutorial_Certficate.png" 
+        alt="Jackson tutorial certficate!" 
+        id="Jackson_Tutorial_Certficate?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -1069,19 +1081,22 @@ align="center">
 
 - [x] [Intro to JSON and Jackson's ObjectMapper](https://www.youtube.com/watch?v=bV85_gIrHTc). ✅
 
-<p align="center">
+<p
+align="center"/>
     <img
-    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
-    alt="MySQL S§QL And Stored Procedures From Beginner To Advanced Caption"
-    style="width:1600px;height:120px;"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
+        alt="Jackson quick start JSON serialization with java made easy caption!"
+        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p> 
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
-    id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
-    alt="Jackson Quick Start JSON Serialization With Java Made Easy Description!"
-    style="width:590px; height:160px;"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
+        alt="Jackson Quick Start JSON Serialization With Java Made Easy Description!"
+        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
+        style="width:590px; height:160px;"
     />
 </p>
 
@@ -1111,17 +1126,18 @@ https://github.com/shubho0908/Certificate-Generator
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="Trust_The_Mouse_Process_The_JSON_One_At_The_Time.jpeg" 
-    alt="Trust the mouse process the JSON one at the time!" 
-    style="width:610px;height:490px;"
+        src="Trust_The_Mouse_And_Process_The_JSON_One_At_The_Time.jpeg" 
+        alt="Trust the mouse and process the JSON one at the time!" 
+        id="Trust_The_Mouse_And_Process_The_JSON_One_At_The_Time?trk=public_profile_see-credential"
+        style="width:610px;height:490px;"
     />
     <img 
-    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Certificate.PNG" 
-    id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Certificate?trk=public_profile_see-credential"
-    alt="Jackson quick start JSON serialization with java made easy certificate!" 
-    style="width:590px;height:440px;"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Certificate.PNG" 
+        alt="Jackson quick start JSON serialization with java made easy certificate!" 
+        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Certificate?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
 </p>
 
@@ -1140,26 +1156,26 @@ align="center">
 - [ ] [Check this out also](https://www.youtube.com/watch?v=bV85_gIrHTc).
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption.png" 
-    alt="OpenTelemetry observability for java spring boot developers caption!"
-    id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption?trk=public_profile_see-credential"
-    style="height: 90px; width: 1200px;"
+        src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption.png" 
+        alt="OpenTelemetry observability for java spring boot developers caption!"
+        id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Caption?trk=public_profile_see-credential"
+        style="height: 90px; width: 1200px;"
     />
 </p> 
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description.PNG" 
-    alt="OpenTelemetry observability for java spring boot developers description!"
-    id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description?trk=public_profile_see-credential" 
-    style="width: 680px;"
+        src="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description.PNG" 
+        alt="OpenTelemetry observability for java spring boot developers description!"
+        id="OpenTelemetry_Observability_For_Java_Spring_Boot_Developers_Description?trk=public_profile_see-credential" 
+        style="width: 680px;"
     />
 </p>
 
-All course material from *dsad* by **add** and **add** ©. 
+All course material from *OpenTelemetry Observability For Java Spring Boot Developers* by **Vinoth Selvaraj** ©.
 
 > Add story here! 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -1185,17 +1201,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!" 
+        id="#?trk=public_profile_see-credential" 
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png"
-    id="#?trk=public_profile_see-credential" 
-    alt="Master the basics of spring integration and its components certificate!" 
-    width="600"
+        src="Dummy_Cert.png"
+        alt="Master the basics of spring integration and its components certificate!" 
+        id="#?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -1222,12 +1239,12 @@ align="center">
 </p>  -->
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Build_Reports_With_JasperReports_Java_And_Spring_Boot_Description.PNG" 
-    alt="Build reports with jasperreports java and spring boot description!"
-    id="Build_Reports_With_JasperReports_Java_And_Spring_Boot_Description?trk=public_profile_see-credential" 
-    style="width: 680px;"
+        src="Build_Reports_With_JasperReports_Java_And_Spring_Boot_Description.PNG" 
+        alt="Build reports with jasperreports java and spring boot description!"
+        id="Build_Reports_With_JasperReports_Java_And_Spring_Boot_Description?trk=public_profile_see-credential" 
+        style="width: 680px;"
     />
 </p>
 
@@ -1257,18 +1274,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="Jasper_Reporting_System_Graphics.PNG" 
-    alt="Jasper reporting system graphics!" 
-    id="Jasper_Reporting_System_Graphics?trk=public_profile_see-credential"
-    style="width:750px;height:490px;"
+        src="Jasper_Reporting_System_Graphics.PNG" 
+        alt="Jasper reporting system graphics!" 
+        id="Jasper_Reporting_System_Graphics?trk=public_profile_see-credential"
+        style="width:750px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png"
-    id="?trk=public_profile_see-credential" 
-    alt="Master the basics of spring integration and its components certificate!" 
-    width="600"
+        src="Dummy_Cert.png"
+        id="?trk=public_profile_see-credential" 
+        alt="Master the basics of spring integration and its components certificate!" 
+        width="600"
     />
 </p>
 

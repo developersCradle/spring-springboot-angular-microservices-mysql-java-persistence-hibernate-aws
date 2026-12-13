@@ -4,7 +4,7 @@ Parsing Json in Java Tutorial - Part 1: Jackson and Simple Objects.
 
 # What I Learned.
 
-<div align="center">
+<div align="center"/>
     <img src="Parsing_JSON_In_Java.JPG"  alt="Parsing Json in Java - Jackson Tutorial Series." width="600"/>
 </div>
 
@@ -14,7 +14,7 @@ Parsing Json in Java Tutorial - Part 1: Jackson and Simple Objects.
     - **Gson** (Google).
     - **JSON-B** (Jakarta standard).
 
-<div align="center">
+<div align="center"/>
     <img src="JSON_Format.JPG"  alt="Parsing Json in Java - Jackson Tutorial Series." width="600"/>
 </div>
 
@@ -142,7 +142,7 @@ public class JsonTestMain {
 
 - This illustrated as below:
 
-<div align="center">
+<div align="center"/>
     <img src="Reading_The_JSON_With_The_ReadTree_Method.gif"  alt="Parsing Json in Java - Jackson Tutorial Series." width="700"/>
 </div>
 
@@ -208,7 +208,7 @@ class JsonTest {
 
 - This illustrated as below:
 
-<div align="center">
+<div align="center"/>
     <img src="Reading_The_JsonNode_To_POJO_With_The_TreeToValue_Method.gif"  alt="Parsing Json in Java - Jackson Tutorial Series." width="700"/>
 </div>
 

@@ -26,7 +26,7 @@ Intro to JSON and Jackson's ObjectMapper | Parse JSON in Java | Convert Object t
 
 - We can parse **JSON** Array into to the **Java List**!
 
-<div align="center">
+<div align="center"/>
     <img src="Parsing_Into_The_List.JPG"  alt="Parsing Json in Java - Jackson Tutorial Series." width="600"/>
 </div>
 
@@ -51,7 +51,7 @@ ObjectMapper objectMapper = new ObjectMapper();
 objectMapper.readValue(jsonArray, new TypeReference<List<BankAccount>>(){});
 ````
 
-<div align="center">
+<div align="center"/>
     <img src="Parsing_Into_The_Map.JPG"  alt="Parsing Json in Java - Jackson Tutorial Series." width="600"/>
 </div>
 

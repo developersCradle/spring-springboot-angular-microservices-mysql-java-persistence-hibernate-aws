@@ -10,7 +10,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 
 - Why we would need this?
 
-<div align="center">
+<div align="center"/>
 	<img src="whyWouldnNeedInversionOfControll.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -18,7 +18,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 
 - In ideal solution:
 
-<div align="center">
+<div align="center"/>
 	<img src="idealSolution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -26,7 +26,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 
 - Spring Container work like "object factory" 
 
-<div align="center">
+<div align="center"/>
 	<img src="SpringContainers2Responsibilities.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -44,7 +44,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 > the responsibility of providing its 
 > dependencies.
 
-<div align="center">
+<div align="center"/>
 	<img src="carFactory.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 d
@@ -53,7 +53,7 @@ d
 2. In background **Car Factory** needs to build and return Car Object
     - Decency injection idea is to give us **full/complete** object. Do what you need to do, use helper classes/services/components
 
-<div align="center">
+<div align="center"/>
 	<img src="demoOfInjection.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -66,7 +66,7 @@ d
 1. **Constructor Injection**
 2. **Setter Injection**
 
-<div align="center">
+<div align="center"/>
 	<img src="injectionTypes.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -74,13 +74,13 @@ d
 
 1. If decencies are not provided this is OK to use
 
-<div align="center">
+<div align="center"/>
 	<img src="autoWired.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
 <br>
 
-<div align="center">
+<div align="center"/>
 	<img src="autoWiredExample.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -88,7 +88,7 @@ d
 
 - To demonstrate this we are going to do this
 
-<div align="center">
+<div align="center"/>
 	<img src="exampleApplication.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
 </div>
 
@@ -97,7 +97,7 @@ d
 
 <br>
 
-<div align="center">
+<div align="center"/>
 	<img src="step1DefineDepency.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
@@ -109,19 +109,19 @@ d
 > A **Spring Bean** is just a regular **Java class** that is **managed by Spring**
 > `@Component` also makes the bean available for dependency injection
 
-<div align="center">
+<div align="center"/>
 	<img src="springBeanWorking.jpeg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="300"/>
 </div>
 
 <br>
 
-<div align="center">
+<div align="center"/>
 	<img src="step2CreateDemo.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
-<div align="center">
+<div align="center"/>
 	<img src="step3CreateConstructor.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 </div>
@@ -129,7 +129,7 @@ d
 <br>
 
 
-<div align="center">
+<div align="center"/>
 	<img src="step4GetMapping.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 

@@ -4,7 +4,7 @@ Parsing Json in Java Tutorial - Part 2: ObjectMapper and Generate Json Strings.
 
 # What I Learned.
 
-<div align="center">
+<div align="center"/>
     <img src="Parsing_JSON_In_Java_Part_Two.JPG"  alt="Parsing Json in Java - Jackson Tutorial Series." width="600"/>
 </div>
 
@@ -47,7 +47,7 @@ Parsing Json in Java Tutorial - Part 2: ObjectMapper and Generate Json Strings.
 
 - This illustrated as below:
 
-<div align="center">
+<div align="center"/>
     <img src="POJO_To_Json.gif"  alt="Parsing Json in Java - Jackson Tutorial Series." width="700"/>
 </div>
 
@@ -82,7 +82,7 @@ Parsing Json in Java Tutorial - Part 2: ObjectMapper and Generate Json Strings.
 
 - This illustrated as below:
 
-<div align="center">
+<div align="center"/>
     <img src="POJO_To_String.gif"  alt="Parsing Json in Java - Jackson Tutorial Series." width="700"/>
 </div>
 

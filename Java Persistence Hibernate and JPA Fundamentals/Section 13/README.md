@@ -4,7 +4,7 @@ N+1 SELECT's Problem, Batch Fetching and Entity Graphs.
 
 # Learned what the N+1 Selects Problem is and why it causes unnecessary database queries and performance issues.
 
-<div align="center">
+<div align="center"/>
     <img src="HIbernate_N_Plus_One_Problem.PNG"  alt="Hibernate Java Persistence!" width="700"/>
 </div>
 
@@ -27,13 +27,13 @@ N+1 SELECT's Problem, Batch Fetching and Entity Graphs.
 | 2  | Ian Lamb     | 2000   | 2000IM10901 |
 
 
-<div align="center">
+<div align="center"/>
     <img src="Student_And_Guide.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We have **one-to-many** relation shit!
 
-<div align="center">
+<div align="center"/>
     <img src="N_Plus_One_Problem_Cleint_Code.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -71,13 +71,13 @@ N+1 SELECT's Problem, Batch Fetching and Entity Graphs.
 
 - We will be having the following data persisted!
 
-<div align="center">
+<div align="center"/>
     <img src="N_Plus_One_Problem_Cleint_Code_Is_Being_Persisted.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 - Notice the current **data associations**!
 
-<div align="center">
+<div align="center"/>
     <img src="Current_Data_Associations.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -93,7 +93,7 @@ N+1 SELECT's Problem, Batch Fetching and Entity Graphs.
 > 📝 Let's have the following thought **experiment**: 📝
 > &nbsp;&nbsp;&nbsp;&nbsp; How would we **query** all the data from the **student** table? We would need the `name` of the student and the `enrollment_id`?
 
-<div align="center">
+<div align="center"/>
     <img src="How_We_Would_LIke_To_Get_The_Data_From_The_Studen_Table.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -150,7 +150,7 @@ public class HelloWorldClient {
 ````
 </details> 
 
-<div align="center">
+<div align="center"/>
     <img src="The_N_Plus_One_Being_Quaried_With_The_Three_Different_Queries.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -163,7 +163,7 @@ public class HelloWorldClient {
 > [!CAUTION]
 > There is nothing wrong with our statement `select student from Student student`, which we have written! Then why we are getting these **two** extra statements `2.` and `3.`!
 
-<div align="center">
+<div align="center"/>
     <img src="The_Reason_Is_The_Fetch_Type_Eagerly.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -275,7 +275,7 @@ public class Guide {
     SELECT * FROM orders WHERE id = 1;
     ````
 
-<div align="center">
+<div align="center"/>
     <img src="Reason_For_These_Queries.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -285,7 +285,7 @@ public class Guide {
 
 - Let's look these queries from **EntityManager** perspective: 
 
-<div align="center">
+<div align="center"/>
     <img src="N_Plus_One_Working.gif"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -294,7 +294,7 @@ public class Guide {
 3. The **Student** with **ID** `2`, this is **NOT** making query to the database, since we have this present in the **First-level cache**! We will just associate with **Guide** with **ID** `2`.
 4. When **THIRD**, JPQL is executed, we are getting **Guide** with **ID** `3`. This is associated with the **Student** with **ID** `4`!
 
-<div align="center">
+<div align="center"/>
     <img src="Hibernate_N_Plus_One_Problem_From_EntityManager_Level.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
@@ -302,34 +302,34 @@ public class Guide {
     - We have **1 select** for **parent objects**.
     - We have **N select** for **child objects**.
 
-<div align="center">
+<div align="center"/>
     <img src="N_Plush_One_Illustration.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **N+1** problem is when we have to do **1 plus N** statements to retrieve same data! 
 2. Which we could have done with **one select statement**!
 
-<div align="center">
+<div align="center"/>
     <img src="N_Plus_One_Problem_Cleint_Code_Fixed.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. To fix this, we can change the `FetchType.EAGER` to `FetchType.LAZY`!
 2. Now its loading only **one select statement**!
 
-<div align="center">
+<div align="center"/>
     <img src="Fetch_Eagerly.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. This is default behavior of fetching!
 2. When changed we will be getting proxy of that **Guide**!
 
-<div align="center">
+<div align="center"/>
     <img src="We_Will_Be_Having_Following_Error_Occurring_When_There_Is_Associations.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When we will be having the following data being retrieved, we will be having the same **n+1** problem!
 
-<div align="center">
+<div align="center"/>
     <img src="Another_N_Plus_One_Problem.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 

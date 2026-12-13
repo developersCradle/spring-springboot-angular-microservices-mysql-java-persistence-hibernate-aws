@@ -1,4 +1,4 @@
-# Section 07: Summary.
+# Section 07: Summary. ✅
 
  Summary.
 
