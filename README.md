@@ -51,11 +51,11 @@ Template for the task/exercies:
 # Lab Exercise - Mapping Collections of Value Types.
 
 <div 
-align="center">
+align="center"/>
     <img 
-    src="add here the exercise!" 
-    alt="Hibernate Java Persistence!" 
-    width="500"
+        src="add here the exercise!" 
+        alt="Hibernate Java Persistence!" 
+        width="500"
     />
 </div>
 
@@ -64,45 +64,51 @@ align="center">
  -->
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Java_Related_Frameworks_Caption.png" 
-    id="Java_Related_Frameworks_Caption?trk=public_profile_see-credential"
-    style="height: 200px; width: 900px;"
+        src="Java_Related_Frameworks_Caption.png" 
+        alt="Java related frameworks caption!" 
+        id="Java_Related_Frameworks_Caption?trk=public_profile_see-credential"
+        style="height: 200px; width: 900px;"
     />
   <text><b>Java rabbit</b> that goes deep into 🐇 The <b>Java Rabbit Hole, with its ecosystems</b>! 🐇 </text>
 </p>
 
-
 <p 
-align="center">
-   <img 
-   src="Java_Rabbit.gif"
-   alt="Java rabbit!" 
-   width="400" height="300"
-   />
+align="center"/>
+    <img 
+        src="Java_Rabbit.gif"
+        alt="Java rabbit!" 
+        width="400" height="300"
+    />
 </p>
 
 - For these courses one should configure **GIT** for handle projects.
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
+
+<video controls width="600">
+  <source src="https://www.youtube.com/watch?v=4qTwA6Y1-OI" type="video/mp4">
+</video>
+
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Spring_Boot_4_REST_APIs_Building_Modern_REST_APIs_Caption.png" 
-    id="spring" 
-    style="height: 90px; width: 1200px;"
+        src="Spring_Boot_4_REST_APIs_Building_Modern_REST_APIs_Caption.png" 
+        alt="Spring boot 4 REST APIs building modern REST APIs caption!"
+        id="Spring_Boot_4_REST_APIs_Building_Modern_REST_APIs_Caption?trk=public_profile_see-credential" 
+        style="height: 90px; width: 1200px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Spring_Boot_04_REST_APIs_Building_Modern_REST_APIs_Description.JPG" 
-    id="Spring_Boot_04_REST_APIs_Building_Modern_REST_APIs_Description?trk=public_profile_see-credential" 
-    alt="Spring boot 04 REST APIs building modern REST APIs description!"
-    style="width: 680px;"
+        src="Spring_Boot_04_REST_APIs_Building_Modern_REST_APIs_Description.JPG" 
+        alt="Spring boot 04 REST APIs building modern REST APIs description!"
+        id="Spring_Boot_04_REST_APIs_Building_Modern_REST_APIs_Description?trk=public_profile_see-credential" 
+        style="width: 680px;"
     />
 </p>
 
@@ -133,17 +139,17 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img
-    src="#" 
-    alt="dummy!" 
-    style="width:650px;height:490px;"
+        src="#" 
+        alt="dummy!" 
+        style="width:650px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png"
-    id="#?trk=public_profile_see-credential" 
-    alt="Master the basics of spring integration and its components certificate!" 
-    width="600"
+        src="Dummy_Cert.png"
+        id="#?trk=public_profile_see-credential" 
+        alt="Master the basics of spring integration and its components certificate!" 
+        width="600"
     />
 </p>
 
@@ -165,16 +171,16 @@ align="center">
 - [Original repository](https://github.com/darbyluv2code/spring-boot-rest-apis)!
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Caption.png" 
-    id="spring"
-    style="height: 90px; width: 1200px;"
+        src="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Caption.png" 
+        id="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Caption?trk=public_profile_see-credential"
+        style="height: 90px; width: 1200px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img
     src="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Description.png" 
     id="Spring_Boot_4,_Spring_7_And_Hibernate_For_Beginners_Description?trk=public_profile_see-credential" 
@@ -208,14 +214,15 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center">
     <img
-    src="Nordea_With_Passion.jpeg" 
-    alt="dummy!" 
-    style="width:650px;height:590px;"
+        src="Nordea_With_Passion.jpeg" 
+        alt="Nordea with passion!" 
+        id="Nordea_With_Passion?trk=public_profile_see-credential"
+        style="width:650px;height:590px;"
     />
     <img 
     src="Dummy_Cert.png" 
+    alt="add certificate!"
     id="#?trk=public_profile_see-credential"
-    alt="Master the basics of spring integration and its components certificate!" 
     width="600"
     />
 </p>
@@ -228,9 +235,10 @@ align="center">
 
 <p align="center">
     <img 
-    src="Spring_Boot_Roadmap.PNG"
-    alt="Spring boot roadmap!" 
-    width="800"
+        src="Spring_Boot_Roadmap.PNG"
+        alt="Spring boot roadmap!"
+        id="#?trk=public_profile_see-credential"
+        width="800"
     />
 </p>
 
@@ -303,19 +311,22 @@ align="center">
 
 </details>
 
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Caption.JPG"
-    alt="Master the basics of spring integration and its components caption!"
-    style="width:1600px;height:120px;"
+        src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Caption.JPG"
+        alt="Master the basics of spring integration and its components caption!"
+        id="#?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Description.JPG"
-    alt="Master the basics of spring integration and its components description!"
-    style="width:690px; height:220px;" 
+        src="Master_The_Basics_Of_Spring_Integration_And_Its_Components_Description.JPG"
+        alt="Master the basics of spring integration and its components description!"
+        style="width:690px; height:220px;" 
     />
 </p>
 
@@ -327,7 +338,6 @@ All course material from *Master the Basics of Spring Integration and it's Compo
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This came helpful when updating our ancient repositories, which had **Spring integration** modules.
-
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
