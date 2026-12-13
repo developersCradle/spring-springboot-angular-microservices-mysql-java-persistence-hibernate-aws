@@ -88,9 +88,21 @@ align="center"/>
     - `git config --global core.longpaths true`.
 
 
-<video controls width="600">
-  <source src="https://www.youtube.com/watch?v=4qTwA6Y1-OI" type="video/mp4">
-</video>
+<p 
+align="center"/>
+    <a 
+        href="https://www.youtube.com/watch?v=4qTwA6Y1-OI"  target="_blank"
+    />
+        <img
+            src="Peon_Join_The_Spring_Cult.jpg"
+            alt="Java related frameworks caption!"
+            id="Java_Related_Frameworks_Caption"
+            style="height: 200px; width: 900px;"
+        />
+    </a>
+</p>
+
+
 
 <p 
 align="center"/>
