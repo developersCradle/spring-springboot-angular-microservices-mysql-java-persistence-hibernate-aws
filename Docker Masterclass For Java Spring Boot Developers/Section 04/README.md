@@ -10,7 +10,7 @@ Docker crash course.
 
 # Install Verification. ✅
 todo heikki continues here
-<img src="dockerArchitecture.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerArchitecture.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Server application will be running.
 2. Client will be interacting with the server.
@@ -20,7 +20,7 @@ todo heikki continues here
 
 # 8. Docker Terminologies.
 
-<img src="dockerTerminologies.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerTerminologies.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. **Image** is output of **Build**.
 2. **Tag** is the version.
@@ -30,25 +30,25 @@ todo heikki continues here
 
 - These commands are for **cleaning temp files**.
 
-<img src="dockerIgnorePrune.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerIgnorePrune.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. `-f` for **forcefully remove** and `-a` including **images**.
 2. `-f` for **forcefully remove**.
 
 # 10. Hello World.
 
-<img src="dockerCommand.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerCommand.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. `docker run` makes instance of the image.
 
 - `docker run hello-world`
     - If image **not** found, this will be pulled from **Docker Hub**.
         - So `pull` command is included inside `run`.
-<img src="dockerImages.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerImages.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. First time, it will look for local installation, then it will be pulling it from registry.
 
-<img src="dockerImagesSecondTime.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerImagesSecondTime.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Second time, when the image is found in local, this is being used!
 
@@ -58,13 +58,13 @@ todo heikki continues here
 
 - We have the following command `docker pull hello-world`. Does the pulling.
 
-<img src="dockerRunWithDifferentVersions.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerRunWithDifferentVersions.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. `Docker run` will check local **v1**, if someone have been updated the registery with **v2**, **v1** will be prioritized.
 
 > Should we use `pull` or `run` ?
 
-<img src="dockerPullWithDifferentVersions.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerPullWithDifferentVersions.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - Once in the while, `pull` should be used. It can update local images.
 
@@ -79,7 +79,7 @@ todo heikki continues here
 
 # 13. Interactive Mode.
 
-<img src="dockerRun.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerRun.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - Interacting with Ubuntu **Container**. `docker run -it ubuntu`.
 
@@ -91,7 +91,7 @@ todo heikki continues here
 
 - Starting container with **name** `docker run -it -name=c1 ubuntu`.
 
-<img src="dockerRunWithName.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerRunWithName.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - We can launch existing container with `docker start`.
     - This is not very frequent command!
@@ -108,13 +108,13 @@ todo heikki continues here
 
 # 16. Docker Exec Command.
 
-<img src="dockerExec.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerExec.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. This is the same with the `run`, but with `exec` it does not create **new container**.
 
 - We can use this to execute **commands** in **pre-existing containers**.
 
-<img src="dockerExecOnPreExistingContainers.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerExecOnPreExistingContainers.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. You can see that, you can **execute** commands on **pre-existent** **containers** without using the terminal which was used to start the **container**.
 
@@ -124,7 +124,7 @@ todo heikki continues here
 
 - This is format, when starting `docker run`.
 
-<img src="dockerImageFormat.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerImageFormat.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Some of the these parameters are **optional**. In this case if this is private image, this can be useful.
 
@@ -145,16 +145,16 @@ todo heikki continues here
 
 # 19. Port Mapping.
 
-<img src="dockerNginxContainer.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerNginxContainer.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. This container is running inside virtual machine.
 2. To make port listening same port as in inside your **chrome** with **VM** is done with **port mapping**.
 
-<img src="DockerPortMapping.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="DockerPortMapping.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Localhost port is mapped to the **VM** with **Nginx port**.
 
-<img src="dockerPortMappingDocument.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerPortMappingDocument.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. For single instance.
 2. For multiple instances.
@@ -176,16 +176,16 @@ todo heikki continues here
 
 # 23. Volume Mapping - Theory.
 
-<img src="DockerVolumeMapping.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="DockerVolumeMapping.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. **Container** and own computer has its **own file structure**. Also, containers are **stateless**.
 2. **Volume mapping** can be pointing folder from folder.
 
-<img src="dockerVolumeMappingCommands.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerVolumeMappingCommands.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - When sharing in **Mac** or **Windows**, there is security settings to be checked. They must follow specific folder pattern.
 
-<img src="whenSharingMacAndWindows.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="whenSharingMacAndWindows.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 # 24. Volume Mapping - Demo Part 1.
 
@@ -222,18 +222,18 @@ todo heikki continues here
 
 # 29. Network - Theory.
 
-<img src="dockerNetwork.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerNetwork.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - Docker container can talk to each others.
 
-<img src="dockerNetwork2.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerNetwork2.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Docker will place container in default network called **bridge network**.
     - Container can talk to each others.   
         - Problem comes with when there is no **name server**.
             - These can talk to each other only if these containers know each others IP-address.
         
-<img src="dockerNetworkDrivers.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerNetworkDrivers.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. For **Docker** default is **Bridge**.  
 2. **None** disables all network.
@@ -485,7 +485,7 @@ todo heikki continues here
 
 # 33. DockerFile - Intro.
 
-<img src="dockerCommand.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerCommand.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Simple commands to create **Dockerfile**.
 2. **Base Image**, you always need some kind **base image**.
@@ -519,7 +519,7 @@ CMD cat welcomeMessage.txt
 
 # 35. Exploring Our Image.
 
-<img src="workDirWorking.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="workDirWorking.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - `docker run -it my-hello-world bash`
     - Stops execution and gives bash.
@@ -644,13 +644,13 @@ ENV PATH $PATH:/java/jdk-23.0.1/bin
 
 - If we assign same name for image, the older one will get replaced by `None` tag.
 
-<img src="none.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="none.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. We are making same image, but with extra stuff. Old image gets named as **None**, where new one gets the name.
 
 # 41. [Quick Note] - COPY Usage.
 
-<img src="copy.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="copy.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Copying whole folder content into another folder.
 2. Copies all `.txt` ending files to the `text` folder and `/` if not created, docker will create the folder.
@@ -713,7 +713,7 @@ Received Input : 3
 
 # 43. Exec vs Shell Form.
 
-<img src="shellAndExecForm.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="shellAndExecForm.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Process to be executed is `Shell Form`.
 2. Process to be executed is `Exec Form`.
@@ -729,7 +729,7 @@ CMD ps
 
 - `docker build -t test` running following command.
 
-<img src="childProcess.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="childProcess.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. This will be executed as child process.
     - **Shell** will be executing what command you are giving it. This is **Shell Form**.
@@ -745,7 +745,7 @@ CMD ["ps"]
 
 ```
 
-<img src="execForm.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="execForm.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Only one process. `ps` is run one as one process.
 
@@ -753,24 +753,24 @@ CMD ["ps"]
 
 # 44. How Docker Builds Image - Theory.
 
-<img src="dockerImageBuildProcess.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerImageBuildProcess.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. When we make **change** in docker file, we create branch. When this gets **merged** into the main **branch**. It creates another hash.
 
-<img src="buildingDockerImageProcess.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="buildingDockerImageProcess.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Docker will build from bottom to up the image. These commands are applied layer by layer.
 2. After every added layer, the **hash** will be different.
 
 - Docker image is list of **layers** or **hashes**.
 
-<img src="howDockerBuildImages.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="howDockerBuildImages.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. When **rebuilding** the image or **changing** the image, docker sees these layers, which are not changed and will not try to build **again** these! 
 2. Instead, it will only **build** these one which are changed!
 3. The file got changed.
 
-<img src="howDockerBuildImages2.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="howDockerBuildImages2.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. So, we could arrange the `docker file` as such, where the frequent changed line would be at bottom. It would not affect the building process time.
 
@@ -861,7 +861,7 @@ COPY file.txt file.txt
 
 - And the result of such.
 
-<img src="rightWayOfArranging.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="rightWayOfArranging.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. In this right one, all of these are **Cached**, so it becomes much faster!
 
@@ -871,13 +871,13 @@ COPY file.txt file.txt
 
 - We can also **push**, docker images to AWS.
 
-<img src="dockerPush.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerPush.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. We don't own this image. So we need to create this image.
 
 - Chancing name for docker image `docker tag my-table vinsdocker/my-table`.
 
-<img src="imagesIsBeingCloned.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="imagesIsBeingCloned.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Image is cloned, only name is changed. See the **hash** is the same.
 
@@ -889,15 +889,15 @@ COPY file.txt file.txt
 
 # 47. Summary.
 
-<img src="DockerSummary.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="DockerSummary.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 - Main docker terminologies.
 
-<img src="dockerTerminologiesSummary.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="dockerTerminologiesSummary.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Running version of **image** is **container**.
 
-<img src="DockerSummaryCommands.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="DockerSummaryCommands.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. Naming format of docker images. 
 
@@ -905,7 +905,7 @@ COPY file.txt file.txt
 
 1. **Remember** docker start **pull** latest image form repository 
 
-<img src="DockerSummaryCommandsThird.PNG"  alt="Docker masterclass for java spring boot developers course!" width="500"/>
+<img src="DockerSummaryCommandsThird.PNG"  alt="Docker masterclass for java spring boot developers course!" width="600"/>
 
 1. We can build with two ways. 
 

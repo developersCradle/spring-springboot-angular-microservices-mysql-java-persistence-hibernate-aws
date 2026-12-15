@@ -1,5 +1,4 @@
 <!-- 
-
 We are using following structure:
 
 <p 
@@ -19,9 +18,7 @@ align="center">
         style="width:590px; height:160px;" 
     />
 </p>
-
 -->
-
 
 <!--
 Template for the questions:
@@ -55,7 +52,7 @@ align="center"/>
     <img 
         src="add here the exercise!" 
         alt="Hibernate Java Persistence!" 
-        width="500"
+        width="600"
     />
 </div>
 
@@ -74,7 +71,7 @@ align="center"/>
         id="Java_Related_Frameworks_Caption?trk=public_profile_see-credential"
         style="height: 200px; width: 900px;"
     />
-    <text><b>Java rabbit</b> that goes deep into 🐇 The <b>Java Rabbit Hole, with its ecosystems</b>! 🐇 </text>
+    <text 🐇 ><b>Java rabbit</b> that goes deep into <b>rabbit holes of Java Enterprise Development ecosystems</b>! 🐇 </text>
 </p>
 
 <p 
@@ -105,12 +102,11 @@ align="center"/>
         />
     </a>
     <br>
-    <!-- todo put bubble -->
     <img
-        src="Be_Hot_Like_Peon_With_Spring_Boot_And_Get_Babes.jpg"
+        src="Be_Hot_Like_Peon_With_Spring_Boot_And_Get_Babes.gif"
         alt="Be hot like peon with spring boot and get babes!"
         id="Be_Hot_Like_Peon_With_Spring_Boot_And_Get_Babes?trk=public_profile_see-credential"
-        style="height: 300px; width: 300px;"
+        style="height: 500px; width: 300px;"
     />
 </p>
 
@@ -179,7 +175,7 @@ align="center"/>
 
 #### Progress/Curriculum.
 
-- [ ] [Section 01](#) - Introduction.
+- [x] [Section 01](https://github.com/developersCradle/spring-springboot-angular-microservices-mysql-java-persistence-hibernate-aws/tree/main/Spring%20Boot%2004%20REST%20APIs%20Building%20Modern%20REST%20APIs/Section%2001#section-01-introduction-) - Introduction. ✅
 - [ ] [Section 02](#) - Spring Boot REST - Project 01.
 - [ ] [Section 03](#) - Spring Boot REST - Project 02.
 - [ ] [Section 04](#) - Spring Boot REST - Project 03 (Part 1).
@@ -725,7 +721,7 @@ align="center"/>
         src="Cloud_Native_Series.PNG" 
         alt="Cloud native series graphics!"
         id="Cloud_Native_Series?trk=public_profile_see-credential" 
-        width="500"
+        width="600"
     />
 </p>
  

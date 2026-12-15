@@ -48,7 +48,7 @@ Getting Started with Maven.
 <img 
 src="mvn package command in action.JPG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. You can see that **target** folder is made, also there is `SNAPSHOT` version in folder.

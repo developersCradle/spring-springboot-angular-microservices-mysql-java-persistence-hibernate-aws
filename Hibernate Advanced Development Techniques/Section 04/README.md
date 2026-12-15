@@ -14,7 +14,7 @@ Mapping Components - Embeddable.
 2. **Value** types have **no identity** nor the own **lifecycle**.
 **Entity** has **unique identifier**.
 
-<img src="categoriesOfValueTypes.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="categoriesOfValueTypes.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 	
 1. **Basic type**: `String`, `Integer`, `Double`, `Boolean`, `Date`, etc ...
 
@@ -22,43 +22,43 @@ Mapping Components - Embeddable.
 
 3. **Collections**: `Set`, `List`, `Map`, etc ... We used this earlier with `@ElementCollection`.
 
-<img src="embeddedValueType.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="embeddedValueType.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. This **encourages**, for multiple uses inside other objects.	
 
-<img src="useCasesForEmbeddedValueTypes.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="useCasesForEmbeddedValueTypes.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. This will be **Address** will be composition of `street`, `city`, `zip code`. These fields will be same in the **database**!
 
-<img src="databseDiagram.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="databseDiagram.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. These will be included as we previously mentioned : `street`, `city`, `zip code`.
     - We can **re-use** in multiple tables!
 
-<img src="umlDiagram.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="umlDiagram.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
-<img src="devProcess.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="devProcess.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
-<img src="step1.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="step1.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
-<img src="annotationsForEmbeddable.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="annotationsForEmbeddable.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. `@Embeddable` For identifying, that this is **Embeddable value type**. Example of `Adress`.
 2. For referencing this, we use `@Embedded`.
 
-<img src="step2.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="step2.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
-<img src="step3.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="step3.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. We have The `@Embedded private Address homeAddress;` in the `Student`.
 
-<img src="step3SecondDia.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="step3SecondDia.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. Table `student` will have these fields included. 
 
-<img src="step4.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="step4.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
-<img src="runningTheApp.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="runningTheApp.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. The new field will be logged.
 
@@ -341,7 +341,7 @@ public class CreateStudentAddressDemo {
 </hibernate-configuration>
 ```
 
-<img src="youCanseThatEmbeddedIsworking.PNG"  alt="Hibernate Java Persistence!" width="500"/>s
+<img src="youCanseThatEmbeddedIsworking.PNG"  alt="Hibernate Java Persistence!" width="600"/>s
 
 1. You can see that the `@Embedded` working.
 
@@ -359,6 +359,6 @@ public class CreateStudentAddressDemo {
 	private Address billingAddress;
 ```
 
-<img src="youCanseeThatEmbeddedIsworking.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+<img src="youCanseeThatEmbeddedIsworking.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 
 1. You can see the **override** working.

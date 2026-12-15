@@ -20,13 +20,13 @@ Mapping Collections - Sets and Lists.
 <img 
 src="sectionRoadMap.PNG" 
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="PersistingCollecitons.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. In **Hibernate** we can need to persist **collections**.
@@ -34,7 +34,7 @@ width="500"
 <img 
 src="javaCollections.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. **List** that can contain **duplicates**.
@@ -44,7 +44,7 @@ width="500"
 <img 
 src="JavaCollectionProperty.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. **List** preserves the ordering and allows duplicates. 
@@ -56,7 +56,7 @@ width="500"
 <img 
 src="javaCollectionFramework.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Main point, there are many collection types in **Java**.
@@ -70,7 +70,7 @@ width="500"
 <img 
 src="useCaseForTheSet.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Does this **contain** this particular one.
@@ -87,7 +87,7 @@ width="500"
 <img 
 src="studentImages.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Example of usage, **Student** have **Images**.
@@ -98,7 +98,7 @@ width="500"
 <img 
 src="DatabaseDiagramToBeUsed.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Image has `key` for **Student**.
@@ -106,13 +106,13 @@ width="500"
 <img 
 src="devSteps.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="step1.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. `filename` for given `image`.
@@ -120,7 +120,7 @@ width="500"
 <img 
 src="step2.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Basic **CRUD** entity setup.
@@ -128,7 +128,7 @@ width="500"
 <img 
 src="step3.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Mapping in **Java**.
@@ -136,7 +136,7 @@ width="500"
 <img 
 src="annotationsToMapCollection.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. **@Annotations** used for the mapping.
@@ -144,7 +144,7 @@ width="500"
 <img 
 src="mappingCollection.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. The mappings for the **set**, which we were discussing in previous slide.
@@ -152,7 +152,7 @@ width="500"
 <img 
 src="mappingCollectionCode.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Getting reference for the **Set**.
@@ -186,7 +186,7 @@ session.getTransaction().commit();
 <img 
 src="runApp.PNG" 
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 - We can see the mapped **Student** to multiple **Images** in the **Collection** (collection are mapped in separate table!).
@@ -196,7 +196,7 @@ width="500"
 <img 
 src="mappingCollectionDeepper.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. `name=image` What table we are using.
@@ -208,7 +208,7 @@ width="500"
 <img 
 src="ElementCollectionMore.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. `@ElementCollection` can be used for define **relationships**.
@@ -220,7 +220,7 @@ width="500"
 <img 
 src="comparingOneToManyInTheElementsCollection.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. This behaves like **One-to-many**, but with the **collection** of the simple/basic objects.
@@ -228,7 +228,7 @@ width="500"
 <img 
 src="limitationsOnTheElementCollections.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 - Since these are included into the parent objects, they have some limitations.
@@ -240,7 +240,7 @@ width="500"
 <img 
 src="comparingOneToManyInTheElementsCollection.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. For **simple** cases!
@@ -251,7 +251,7 @@ width="500"
 <img 
 src="simpleMavenArchetype.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We will use the `maven-archetype-quickstart`.
@@ -450,7 +450,7 @@ width="500"
 <img 
 src="studentImages.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Here we will map the **images**.
@@ -613,7 +613,7 @@ width="400"
 <img 
 src="useCaseForTheList.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. When the **order** is important.
@@ -623,7 +623,7 @@ width="500"
 <img 
 src="studentImagesWithList.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We will do store the **images** with in the **list**, With these:
@@ -633,19 +633,19 @@ width="500"
 <img 
 src="databaseForTheImagesInList.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="theProcess.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="step1WithTheList.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We can also use **hibernate** for the creating the database!
@@ -656,7 +656,7 @@ width="500"
 <img 
 src="hibernateConfiguration.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We need to add following. `<property name="hibernate.hbm2ddl.auto">create</property>`.
@@ -668,7 +668,7 @@ width="500"
 <img 
 src="creatingTableInTheCode.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. These will be read and created into the database.
@@ -677,7 +677,7 @@ width="500"
 <img 
 src="hibernateConfigurationDifferentOptions.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. These can have **different** values! This will take place when there will be **startup action**.
@@ -702,7 +702,7 @@ width="500"
 <img 
 src="warning.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. ❌❌❌❌❌❌❌❌❌ **NOT** for the production ❌❌❌❌❌❌❌.
@@ -711,7 +711,7 @@ width="500"
 <img 
 src="step2Mapping.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We will have the following list for having **order**.
@@ -719,7 +719,7 @@ width="500"
 <img 
 src="annotationToMapList.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Used to **store** the position for the **order**.
@@ -728,7 +728,7 @@ width="500"
 <img 
 src="mappingCollectionAndUsingTheOrderAnnotation.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We can use following **annotation** for the mapping images.
@@ -738,7 +738,7 @@ width="500"
 <img 
 src="columnForTheImageName.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. The column for the **image** name.
@@ -746,7 +746,7 @@ width="500"
 <img 
 src="savingMultipleImagesIntoTheListWithTheOrderAnnotation.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We are adding the images to the list.
@@ -755,7 +755,7 @@ width="500"
 <img 
 src="runningTheAppWithSavingIntoTheList.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Notice the **List** can have **duplicates**.
@@ -907,7 +907,7 @@ public class CreateStudentImagesSetDemo {
 <img 
 src="savingImagesIntoListAndInDb.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. As you can see, the **images** have been saved into to the db and the **order** is saved as well.<>

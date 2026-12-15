@@ -17,12 +17,12 @@ Apache Maven Introduction.
 <img 
 src="numberOneTip.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="gitHub.PNG"  
-alt="Apache maven: beginner to guru course!" width="500"
+alt="Apache maven: beginner to guru course!" width="600"
 />
 
 1. If there is some **small typo** in project, we can compare versions.
@@ -30,31 +30,31 @@ alt="Apache maven: beginner to guru course!" width="500"
 <img 
 src="gitHubWorkflow.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="slackCommunity.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="intelliJ.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="sfgNewsletter.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="summary.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 # Why Use Apache Maven? ✅
@@ -62,7 +62,7 @@ width="500"
 <img 
 src="whyUseMaven.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 - Maven stable.
@@ -70,7 +70,7 @@ width="500"
 <img 
 src="mavenPlusses.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. Like **spring tools**.
@@ -78,7 +78,7 @@ width="500"
 <img 
 src="deFacto.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. Before **Maven**, there was no project **structure**.
@@ -87,7 +87,7 @@ width="500"
 <img 
 src="minuses.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. **XML** in general considered "old".

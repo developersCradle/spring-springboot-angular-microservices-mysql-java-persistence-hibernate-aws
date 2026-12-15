@@ -14,7 +14,7 @@ Mapping Collections - Maps, Sorted Maps and Sorted Sets.
 <img 
 src="useForTheMaps.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. Examples of usage:
@@ -27,7 +27,7 @@ width="500"
 <img 
 src="studentAndImages.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We will have **map** that maps to **images**.
@@ -36,25 +36,25 @@ width="500"
 <img 
 src="dbDiagram.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="step1.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="step2.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="annotationForTheMaps.PNG" 
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. `@MapKeyColumn` for mapping
@@ -90,7 +90,7 @@ width="500"
 <img 
 src="MakingMapTable.PNG"  
 alt="Hibernate java persistence course!" 
-width="500"
+width="600"
 />
 
 1. **Maps** the **key** of the **map** for given column in the database. `@MapKeyColumn(name="file_name")`
@@ -99,13 +99,13 @@ width="500"
 <img 
 src="step3Coding.PNG"  
 alt="Hibernate java persistence course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="runningTheApp.PNG"  
 alt="Hibernate java persistence course!" 
-width="500"
+width="600"
 />
 
 1. Like in the code, we will map **one** value for the **three** images in database.
@@ -247,7 +247,7 @@ width="500"
 <img 
 src="mapInDb.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. `image_name` is used as **key**.
@@ -263,7 +263,7 @@ width="500"
 <img 
 src="useCaseForTheSet.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. When you are interested in `yes`**/**`no` answers from the `.contains()`. Also, when getting the **element** the **order** is important!
@@ -272,7 +272,7 @@ width="500"
 <img 
 src="usingOrderSetInEntity.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We will have the `images` in the **set**. We want **get** image in the **descending** order. This cannot contain **duplicates**!
@@ -280,7 +280,7 @@ width="500"
 <img 
 src="databaseDiagram.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. **Notice** that we will not have the external **Entity**.
@@ -288,13 +288,13 @@ width="500"
 <img 
 src="devProcessForTheSet.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="step1CreatingDb.PNG"  
 alt="hiqbernate course" 
-width="500"
+width="600"
 />
 
 1. We will be using `update`, for the **Hibernate** configuration!
@@ -303,7 +303,7 @@ width="500"
 <img 
 src="annotationForTheOrdering.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. `@OrderBy` specifies the **ordering** of the **elements when** a collection is **retrieved**.
@@ -336,7 +336,7 @@ width="500"
 <img 
 src="mappingCollection.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. We are using the `@OrderBy"file_name DESC")`. This will **order** by `file_name`.
@@ -344,7 +344,7 @@ width="500"
 <img 
 src="step3CodingForTheOrdering.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 - Code as following:
@@ -370,13 +370,13 @@ width="500"
 <img 
 src="step3ForTheDeveloping.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="runTheApp.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 1. These will be **saved** into the database as in order like in the database as in **Sorted Set**.

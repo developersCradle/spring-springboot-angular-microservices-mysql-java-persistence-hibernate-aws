@@ -212,7 +212,7 @@ Understanding object/relational persistence.
     - SQL code is dependent to the **MySQL system**. ❌ **Database Dependent** ❌.
 
 <div align="center"/>
-    <img src="clientGetBOok.PNG" alt="Hibernate Java Persistence!" width="500"/>
+    <img src="clientGetBOok.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Printing will be looking, when printing Book object.

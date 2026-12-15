@@ -50,13 +50,13 @@
 
 ### Configuration Management
 
-<img src="configurationManagement.PNG" alt="some" width="500"/>
+<img src="configurationManagement.PNG" alt="some" width="600"/>
 
 - These have much of configurations to manage. All the servers and deployments.
 
 ### Dynamic scale up and scale down
 
-<img src="microservicesScalingUpAndDown.PNG" alt="some" width="500"/>
+<img src="microservicesScalingUpAndDown.PNG" alt="some" width="600"/>
 
 1.  When there is need to bring **Microservice2** **up** or **down** based on needs. With dynamic load balancing load between these instances of this microservice.
 
@@ -83,7 +83,7 @@
 
 1. **Spring Cloud Config Server** in GIT. Can be used to hold configurations in place.
 
-<img src="dynamicScaleUpAndDown.PNG" alt="Jpa Course here" width="500"/>
+<img src="dynamicScaleUpAndDown.PNG" alt="Jpa Course here" width="600"/>
 
 <br>
  
@@ -96,11 +96,11 @@
 
 - **Eureka** naming service will return **Services** when asked. These URL are returned.
 
-<img src="visibilityAndMonitoring.PNG" alt="some" width="500"/>
+<img src="visibilityAndMonitoring.PNG" alt="some" width="600"/>
 
 - We don't want to implement different solutions to every microservice  **Logging, analytics ... etc**. We are using Gateways for this.
 
-<img src="faultTolerance.PNG" alt="some" width="500"/>
+<img src="faultTolerance.PNG" alt="some" width="600"/>
 
 - **Hystrix** will provide default response when service is down.
 
@@ -108,7 +108,7 @@
 
 - Microservices ables you adapt new technologies & process adaptions more easily.
 
-<img src="adaptions.PNG" alt="some" width="500"/>
+<img src="adaptions.PNG" alt="some" width="600"/>
 
 1. These microservices can be easily written in different languages.
 

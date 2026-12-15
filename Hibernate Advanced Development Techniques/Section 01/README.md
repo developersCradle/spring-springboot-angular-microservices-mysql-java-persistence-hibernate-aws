@@ -9,13 +9,13 @@
 <img 
 src="courseRoadMap.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="bestTeam.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 - Best team!
@@ -23,7 +23,7 @@ width="500"
 <img 
 src="preRequisitives.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 - All check.
@@ -31,13 +31,13 @@ width="500"
 <img 
 src="devEnv.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 <img 
 src="getAllPdfs.PNG"  
 alt="Hibernate Java Persistence!" 
-width="500"
+width="600"
 />
 
 # How To Take This Course and How To Get Help. ✅

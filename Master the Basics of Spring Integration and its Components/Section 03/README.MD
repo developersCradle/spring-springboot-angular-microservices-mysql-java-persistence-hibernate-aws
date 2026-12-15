@@ -9,7 +9,7 @@ align="center">
     <img 
     src="serviceActivatorGet.png" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -31,7 +31,7 @@ align="center">
     <img 
     src="MessageConsists.png" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -44,7 +44,7 @@ align="center">
     <img 
     src="serviceActivator.png" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -105,7 +105,7 @@ align="center">
     <img 
     src="serviceActivatorPost.png" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -227,7 +227,7 @@ align="center">
     <img 
     src="answersFromThePost.png" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -338,7 +338,7 @@ public class EmployeeService{
 align="center">
     <img 
     src="returningTransformedTextToCaller.png" alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -518,7 +518,7 @@ align="center">
     <img 
     src="exampleOfSplitting.PNG" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -617,7 +617,7 @@ align="center">
     <img 
     src="filterAtWorking.jpg" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -709,7 +709,7 @@ Received message from output channel: [ Pekka & Simo & Ville ]
 align="center">
     <img 
     src="weAreAgrigatingWhatSpliterSplitted.jpg" alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -762,7 +762,7 @@ align="center">
     <img 
     src="routingTheCall.jpg" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 
@@ -856,7 +856,7 @@ align="center">
     <img 
     src="assigment2Working.jpg" 
     alt="ticket" 
-    width="500"
+    width="600"
     />
 </div>
 

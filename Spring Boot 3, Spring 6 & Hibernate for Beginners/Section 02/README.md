@@ -11,7 +11,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 - Why we would need this?
 
 <div align="center"/>
-	<img src="whyWouldnNeedInversionOfControll.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="whyWouldnNeedInversionOfControll.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We could easily change sport to our implementation with **IoC**
@@ -19,7 +19,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 - In ideal solution:
 
 <div align="center"/>
-	<img src="idealSolution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="idealSolution.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Object Factory would return specific object based on configuration **2.**
@@ -27,7 +27,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 - Spring Container work like "object factory" 
 
 <div align="center"/>
-	<img src="SpringContainers2Responsibilities.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="SpringContainers2Responsibilities.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - There are two main responsibilities for **Spring Container**
@@ -45,7 +45,7 @@ Spring Boot 3 - Inversion of Control and Dependency Injection.
 > dependencies.
 
 <div align="center"/>
-	<img src="carFactory.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="carFactory.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 d
 
@@ -54,7 +54,7 @@ d
     - Decency injection idea is to give us **full/complete** object. Do what you need to do, use helper classes/services/components
 
 <div align="center"/>
-	<img src="demoOfInjection.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="demoOfInjection.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. We want to **inject** the coach into **DemoController**
@@ -67,7 +67,7 @@ d
 2. **Setter Injection**
 
 <div align="center"/>
-	<img src="injectionTypes.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="injectionTypes.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 - While **Constructor Injection** is preferred one
@@ -75,13 +75,13 @@ d
 1. If decencies are not provided this is OK to use
 
 <div align="center"/>
-	<img src="autoWired.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="autoWired.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 <br>
 
 <div align="center"/>
-	<img src="autoWiredExample.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="autoWiredExample.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. Spring scans classes with `@Components`
@@ -89,7 +89,7 @@ d
 - To demonstrate this we are going to do this
 
 <div align="center"/>
-	<img src="exampleApplication.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+	<img src="exampleApplication.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 </div>
 
 1. When we visit `/dailyworkout` in our browser
@@ -363,7 +363,7 @@ d
 - If you mix `@Primary` and `@Qualifier`.
 	- Qualifier has higher priority
 
-<img src="whichOneToUse.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="whichOneToUse.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. In General should prefer `@Quailifier`
 
@@ -519,7 +519,7 @@ public void doMyStartupStuff(){
 
 <br>
 
-<img src="notTodo.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="notTodo.jpg" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Creating Services in such way is **NOT** recommended
 	- When writing tests, for `PostController` this will be cumbersome 

@@ -11,7 +11,7 @@ align="center"/>
     <img 
         src="Course_Introduction.JPG"  
         alt="Spring Boot 04 REST APIs: Building Modern REST APIs!"
-        width="500"
+        width="600"
     />
 </div>
 
@@ -22,7 +22,7 @@ align="center"/>
     <img 
         src="Course_Team.JPG"  
         alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
-        width="500"
+        width="600"
     />
 </div>
 
@@ -33,7 +33,7 @@ align="center"/>
     <img 
         src="What_We_Will_Learn.JPG"  
         alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
-        width="500"
+        width="600"
     />
 </div>
 
@@ -46,9 +46,9 @@ align="center"/>
 <div 
 align="center"/>
     <img 
-    src="Will_Learn_How_To.JPG"  
-    alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
-    width="500"
+        src="Will_Learn_How_To.JPG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
     />
 </div>
 
@@ -57,9 +57,9 @@ align="center"/>
 <div 
 align="center"/>
     <img 
-    src="Source_Code_And_PDF.JPG"  
-    alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
-    width="500"
+        src="Source_Code_And_PDF.JPG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
     />
 </div>
 
@@ -116,6 +116,9 @@ Enjoy the class :-)
 
 # Downloading the Source Code and PDFs. ✅
 
+
+``` 
+
 Download Source Code:
 
 You have three options for downloading the code.
@@ -141,18 +144,12 @@ git clone https://github.com/darbyluv2code/spring-boot-rest-apis
 
 Note: Options 1, 2 and 3 are links to the exact same code. You only need to choose one of the options based on your personal preference
 
----
-
-
-
 Download PDFs
 
 PDF slides are available for download at the link below:
 
 https://www.luv2code.com/downloads/udemy-spring-boot-4-modern-rest-apis/spring-boot-4-modern-rest-apis.zip
 
-
----
 
 NOTES FOR MICROSOFT WINDOWS USERS - Error "File Names Too Long"
 
@@ -164,16 +161,15 @@ If you are using the .zip file, then use the 7Zip Utility. The 7Zip Utility is a
 
 https://www.7-zip.org/download.html
 
-
+```
 
 If you are using git clone at command line, then follow these steps:
 
 1. Open a Command Prompt window with Administrator privileges.
 2. Run the following command
-
-````Bash
-git clone -c core.longpaths=true https://github.com/darbyluv2code/spring-boot-rest-apis
-````
+    ````Bash
+    git clone -c core.longpaths=true https://github.com/darbyluv2code/spring-boot-rest-apis
+    ````
 
 # Java Development Environment Checkpoint. ✅
 
@@ -231,7 +227,6 @@ align="center"/>
 </div>
 
 1. Intro REST API!
-
 
 <div 
 align="center"/>
@@ -359,7 +354,6 @@ align="center"/>
 
 1. We are passing `theLatitude`and `theLogitude` to get **weather report**!
 
-
 <div 
 align="center"/>
     <img 
@@ -371,9 +365,146 @@ align="center"/>
 
 1. The **response** for the Weather Report!
 
+<div 
+align="center"/>
+    <img 
+        src="Multiple_Client_Apps.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. We can use with **language independent clients** for REST endpoints!
 
 # What are REST Services - Part 02. ✅
 
+<div 
+align="center"/>
+    <img 
+        src="Example_Client.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. We can create **Currency Converter** App!
+
+<div 
+align="center"/>
+    <img 
+        src="Movie_Ticket_App.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. We could make the **Movie App**!
+
+<div 
+align="center"/>
+    <img 
+        src="Crm_App.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. Get customers in CRM app.
+
+<div 
+align="center"/>
+    <img 
+        src="Sales_Force.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. **Salesforce** could be one of the endpoint for retrieving data!
+
+<div 
+align="center"/>
+    <img 
+        src="What_We_Will_Call_It.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. What would be the name for these endpoints!
+    - They are all the same... **ISH**!
+
 # JSON Basics. ✅
 
+<div 
+align="center"/>
+    <img 
+        src="REST_Web_Service.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. We will be checking JSON basics!
+
+<div 
+align="center"/>
+    <img 
+        src="What_Is_Json.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+<div 
+align="center"/>
+    <img 
+        src="Json_Example.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+<div 
+align="center"/>
+    <img 
+        src="Nested_Json.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. Nested object inside JSON!
+
+<div 
+align="center"/>
+    <img 
+        src="Json_Array.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
 # Spring Boot REST HTTP Basics. ✅
+
+<div 
+align="center"/>
+    <img 
+        src="REST_HTTP_Basics.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+1. REST HTTP Basics!
+
+<div 
+align="center"/>
+    <img 
+        src="Rest_Over_HTTP.PNG"  
+        alt="Spring Boot 04 REST APIs: Building Modern REST APIs!" 
+        width="600"
+    />
+</div>
+
+todo

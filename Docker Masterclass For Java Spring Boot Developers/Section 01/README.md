@@ -12,7 +12,7 @@ Introduction.
 <img 
 src="courseSetup.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 - We will manage all these blocks with docker, to bring up dependencies. 
@@ -20,7 +20,7 @@ width="500"
 <img 
 src="courseSummary.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. We can start early development with **Docker MockSererver**. 

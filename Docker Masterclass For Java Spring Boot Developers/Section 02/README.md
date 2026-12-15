@@ -10,7 +10,7 @@ What need for Docker.
 <img 
 src="problemBefore.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. Every team had their own software.
@@ -18,7 +18,7 @@ width="500"
 <img 
 src="isolationBeforeVirtialization.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. They used to buy own Hardware for everything.
@@ -26,7 +26,7 @@ width="500"
 <img 
 src="virtualization.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. These individuals are **virtual machines**.
@@ -40,7 +40,7 @@ width="500"
 <img 
 src="kerner.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 - **Kernel** is loaded into memory. This cannot be accessed thought normal means. This can be accessed **API layer**. 
@@ -48,7 +48,7 @@ width="500"
 <img 
 src="layerForAccessingKernel.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 - We have **OS** for accessing **kernel** layer.
@@ -56,7 +56,7 @@ width="500"
 <img 
 src="linuxDistros.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 - We have different distros for different Linux. They have still the same **Kernel**, but different covering. 
@@ -64,7 +64,7 @@ width="500"
 <img 
 src="vmAndDocker.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. **VM** has own **kernel** and db installed into these **vm's**. These are super heavy. 
@@ -76,7 +76,7 @@ width="500"
 <img 
 src="problemWithVm.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. Problem in production detected!
@@ -88,7 +88,7 @@ width="500"
 <img 
 src="dockerPackage.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. You define dependencies, by yourself.
@@ -99,7 +99,7 @@ width="500"
 <img 
 src="dockerRunApp.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 - Docker can run these just fine.
@@ -107,7 +107,7 @@ width="500"
 <img 
 src="whatIsDocker.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 # How Docker works on Mac/Windows. ✅
@@ -115,7 +115,7 @@ width="500"
 <img 
 src="dockerWorksInWindowsOrMac.PNG"  
 alt="Docker masterclass for java spring boot developers course!" 
-width="500"
+width="600"
 />
 
 1. Docker will share **Linux** lightweight layer in these other operating systems. For Linux distros it is included all ready.

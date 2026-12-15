@@ -13,19 +13,19 @@ Getting Started.
 <img 
 src="System_Requirements.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="osReq.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 <img 
 src="javaReq.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 - `OpenJDK` in the past were really buggy, now it's fine.
@@ -33,7 +33,7 @@ width="500"
 <img 
 src="IDErequirement.PNG"  
 alt="Apache maven: beginner to guru course!"
-width="500"
+width="600"
 />
 
 # Maven Installation. ✅

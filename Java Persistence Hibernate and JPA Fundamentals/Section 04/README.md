@@ -126,7 +126,7 @@ Mapping Concepts.
 2. We can also notice that, Entity outside cannot refer to the **Type object** inside it.
 
 <div align="center"/>
-    <img src="componentsInsideJavaEntity.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="componentsInsideJavaEntity.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
@@ -135,32 +135,32 @@ Mapping Concepts.
 2. Also, we add this to the parent object who owns it `@Embedded`.
 
 <div align="center"/>
-    <img src="configOfTheEntity.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="configOfTheEntity.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. You just need to add the **configuration** for the file.
 
 <div align="center"/>
-    <img src="helloWoldClient.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="helloWoldClient.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Mapping** can be done just like in `.xml` mapping.
 
 <div align="center"/>
-    <img src="personTable.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="personTable.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Who decided about **schema** about this database table?
 
 <div align="center"/>
-    <img src="mappingOfTheEntity.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="mappingOfTheEntity.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
 1. We never instructed the mapping to the **Hibernate**!?
 
 <div align="center"/>
-    <img src="componentMappingReason1.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="componentMappingReason1.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Hibernate** uses **Reasonable Default Values**, for **XML**-mapping and **annotations**-based mapping.
@@ -169,7 +169,7 @@ Mapping Concepts.
     - If there is no `name`, or `column` information provided, these informations will be used as the name.
 
 <div align="center"/>
-    <img src="componentMappingReason2.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="componentMappingReason2.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We are using `<property name="hibernate.hbm2ddl.auto" value="update"/>` or the `update` strategy. It **creates** tables 
@@ -226,19 +226,19 @@ public class ComponentMappingClient {
 ```
 
 <div align="center"/>
-    <img src="customMappingForColumns.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="customMappingForColumns.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. If we want, we could specify the mapping for the columns.
 
 <div align="center"/>
-    <img src="mappingOfSingleFields.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="mappingOfSingleFields.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Fields will be mapped with default name.
 
 <div align="center"/>
-    <img src="attributeOverride.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="attributeOverride.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 - You can see the **fields** getting mapped into following `COLUMNS` with customer names.
@@ -257,14 +257,14 @@ public class ComponentMappingClient {
 ```
 
 <div align="center"/>
-    <img src="embeddedableObjectTwoAddresses.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="embeddedableObjectTwoAddresses.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When there are **TWO Addresses** in `1` and `2`, it becomes requirement for the use of `@AttributeOverrides`, for both `Home Address` and for `Billing Adress`.
     - You need both unique address rows names!
 
 <div align="center"/>
-    <img src="embeddedableObject.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="embeddedableObject.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Component** is also called, **Embeddable Object**, since it embedded inside `Entity` and **persisted** as **Value Type**.
@@ -286,7 +286,7 @@ by a database identity for e.g., would you create it as an Entity or a Value Typ
 ```
 
 <div align="center"/>
-    <img src="labExerciseComponentMapping2.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="labExerciseComponentMapping2.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Question 2:**
@@ -302,7 +302,7 @@ Question 2: Looking at the Figure 1 given below, could you figure out which of t
 ```
 
 <div align="center"/>
-    <img src="labExerciseComponentMapping3.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="labExerciseComponentMapping3.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
@@ -314,20 +314,20 @@ Question 3: Which of the relationships shown in the Figure 2 given below indicat
 ```
 
 <div align="center"/>
-    <img src="labExerciseComponentMapping4.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="labExerciseComponentMapping4.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We talked about the `update` configuration in last session.
 
 <div align="center"/>
-    <img src="labExerciseComponentMapping5.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="labExerciseComponentMapping5.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. This case, we are using the `create` mapping.
 	- When using the `create` mapping, following behavior is expected:
 
 <div align="center"/>
-    <img src="createMappingUsed.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="createMappingUsed.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. When we are using `create` config, the `DROP` statement is executed and then the `CREATE` statement is created.
@@ -335,7 +335,7 @@ Question 3: Which of the relationships shown in the Figure 2 given below indicat
 3. The `Person` is being affected, from the config. This **SQL** is being executed once the `.save()` been executed.
 
 <div align="center"/>
-    <img src="createMappingUsedCommitIsIssued.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="createMappingUsedCommitIsIssued.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. `.commit()` is issued, the date is **persisted** into to the database.
@@ -377,14 +377,14 @@ public class Question4Client {
 ```
 
 <div align="center"/>
-    <img src="labExerciseComponentMapping6.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="labExerciseComponentMapping6.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. This case is with the `create-drop` mapping.
 	- This will be the same, until the `sessionFacotory.close()` is called. 
 
 <div align="center"/>
-    <img src="caseDroppedMappingUsed.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="caseDroppedMappingUsed.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. The table will be dropped, with the `DROP` statement.
@@ -392,7 +392,7 @@ public class Question4Client {
 # Mapping Associations.
 
 <div align="center"/>
-    <img src="manyToOne.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="manyToOne.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 - In this example **Student** has **Guide**.
@@ -401,31 +401,31 @@ public class Question4Client {
 2. In **Relational Model** associating is done with the **foreign key**.
 
 <div align="center"/>
-    <img src="manyToOneSecond.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="manyToOneSecond.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Guide is the `One side` and Student is the `Many side`.
 
 <div align="center"/>
-    <img src="mappingObjectReferenceManyToOne.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="mappingObjectReferenceManyToOne.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We need to add mapping to the for **Object Model**.
 
 <div align="center"/>
-    <img src="mappingObjectReferenceManyToOneWithTheAnnotation.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="mappingObjectReferenceManyToOneWithTheAnnotation.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. To achieve this, we are using the `@ManyToOne` and `@JoinColumn(...)`
 
 <div align="center"/>
-    <img src="addingThenEntityToTheConfiguration.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="addingThenEntityToTheConfiguration.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We just add the **Entities** to the configurations.
 
 <div align="center"/>
-    <img src="mappingWIthTheUpdate.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="mappingWIthTheUpdate.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. To save these to db, we need to call **two times** `session.save()`.
@@ -435,7 +435,7 @@ public class Question4Client {
 - We want to **persist** all object in same time.
 
 <div align="center"/>
-    <img src="usingTheCascade.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="usingTheCascade.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We want to call one method `session.persist(student)`.
@@ -443,7 +443,7 @@ public class Question4Client {
 	- We can use the `(cascade=CascadeType.PERSIST))` for mapping.
 
 <div align="center"/>
-    <img src="persistingTheObjectWithTheCascadingOperationInTheCode.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="persistingTheObjectWithTheCascadingOperationInTheCode.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 
@@ -455,13 +455,13 @@ public class Question4Client {
 </div>
 
 <div align="center"/>
-    <img src="cascadingWithThePersistAndDeleteOperationInCode.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="cascadingWithThePersistAndDeleteOperationInCode.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 # Lab Exercise - Cascades.
 
 <div align="center"/>
-    <img src="labExerciseCasccading.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="labExerciseCasccading.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. `session.delete()`, what will happen when this line will be executed.
@@ -474,14 +474,14 @@ Task 1: What will happen to the Student and Guide tables after executing the del
 	- **Answer:** There will be exception will be thrown, `ConstraintViolationException`.
 
 <div align="center"/>
-    <img src="exceptionWillBeThrown.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="exceptionWillBeThrown.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Once the `.delete()` is called, the following **SQL** will be generated and executed.
 2. The following `ConstraintViolationException` will be thrown.
 
 <div align="center"/>
-    <img src="exceptionWillBeThrownDeleted.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="exceptionWillBeThrownDeleted.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. **Student** with `id` **2** will be deleted and its **Guide**, which were referred. There is no guide to refer with `id` **2**. 
@@ -494,7 +494,7 @@ Task 1: What will happen to the Student and Guide tables after executing the del
 > ⁉️ Then, how we can delete **Student**, without **violating** the Foreign-key Constraint? ⁉️
 
 <div align="center"/>
-    <img src="byPassingTheCascadingEffectInHibernate.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="byPassingTheCascadingEffectInHibernate.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We need to setting `Guide` value to `null`.
@@ -981,7 +981,7 @@ Loading class `com.mysql.jdbc.Driver'. This is deprecated. The new driver class 
 - And same as from **instructor**.
 
 <div align="center"/>
-    <img src="extraQueriesWhenUpdating.PNG"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="extraQueriesWhenUpdating.PNG"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Extra `JOIN`.
@@ -1085,7 +1085,7 @@ Loading class `com.mysql.jdbc.Driver'. This is deprecated. The new driver class 
 # Derived Identifiers with @MapsId.
 
 <div align="center"/>
-    <img src="twoWayUsingTheMapsId.jpeg"  alt="Hibernate Java Persistence!" width="500"/>
+    <img src="twoWayUsingTheMapsId.jpeg"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 > [!NOTE]  
@@ -1438,17 +1438,17 @@ public class EmployeeStatusConverter implements AttributeConverter<EmployeeStatu
 3. What holds the **Simple value type** → `@Column`.
 
 <div align="center"/>
-    <img src="configsForPersitingCollectionOfValueTypes.PNG" alt="Hibernate Java Persistence!" width="500"/>
+    <img src="configsForPersitingCollectionOfValueTypes.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 <div align="center"/>
-    <img src="helloWoldClientForSimpleCollectionTypes.PNG" alt="Hibernate Java Persistence!" width="500"/>
+    <img src="helloWoldClientForSimpleCollectionTypes.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. Persisted correctly.
 
 <div align="center"/>
-    <img src="simpleValueTypesWithCompositeKey.PNG" alt="Hibernate Java Persistence!" width="500"/>
+    <img src="simpleValueTypesWithCompositeKey.PNG" alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 1. We need to add **composite key**, to make the **names** unique. 

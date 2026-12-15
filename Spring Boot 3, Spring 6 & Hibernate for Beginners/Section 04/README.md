@@ -28,34 +28,34 @@ NEW - REST CRUD APIs.
 
 <br>
 
-<img src="jsonExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="jsonExample.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
 - You can nest as many levels as you can in JSON Object model
 
-<img src="nestedJSON.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="nestedJSON.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="jsonArrays.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="jsonArrays.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="restOverHTTPVerbs.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="restOverHTTPVerbs.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="HTTPrequestMessage.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="HTTPrequestMessage.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - **Message body:**
   Message of content will be inside message body as **JSON**. If adding is happening.
 
-<img src="HTTPresponse.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="HTTPresponse.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - **MIME** Content Type, media type of the payload.
 
-<img src="mimeContentType.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="mimeContentType.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - For getting dummy JSON files
 
@@ -65,18 +65,18 @@ NEW - REST CRUD APIs.
 
 - `http://jsonplaceholder.typicode.com/users`
 
-<img src="postmanGet.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="postmanGet.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 
 ### Rest client with REST Controller
 
-<img src="restController.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="restController.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Annotation for class adds support for **REST**
 
 - We can query this **URL** with many ways
 
-<img src="webBrowserVsPostman.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="webBrowserVsPostman.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - **RestController** in Java
 
@@ -104,7 +104,7 @@ public class DemoRestController {
 
 - As you can see both get requests return same answer in `1.` and `2.`
 
-<img src="restControllerWorkign.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="restControllerWorkign.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 ### Spring Boot REST POJO 
 
@@ -175,35 +175,35 @@ public class DemoRestController {
 
 ### Spring Boot REST Exception Handling
 
-<img src="sendingBackException.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="sendingBackException.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. We want to send back exception inside response as JSON
 
-<img src="processForMakingThis.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="processForMakingThis.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. We are making JAVA(POJO) for custom error response
 
 2. We are making our own custom exception
 
-<img src="step3.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="step3.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 4. Step for whose taking care of exception and returning exception back to client
 
-<img src="step4.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="step4.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="addingStep4.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="addingStep4.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. We are making our own POJO class
 
 - To catch exception we write
 
-<img src="catchingExceptions.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="catchingExceptions.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="exceptionHandlingWorking.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="exceptionHandlingWorking.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - After implementing our exception handling exception mechanism we did not cover all edge cases. The error we countered such error message 
 
@@ -232,7 +232,7 @@ public class DemoRestController {
 	}
 ```
 
-<img src="jsonExceptionReturned.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="jsonExceptionReturned.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 ###  Spring Boot REST Global Exception Handling
 
@@ -240,15 +240,15 @@ public class DemoRestController {
 
 - We can write **global** exception handlers, and they are kinda recommended.
 
-<img src="globalExceptionHandler.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="globalExceptionHandler.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="SpringControllerAdvice.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="SpringControllerAdvice.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - We can `@ControllerAdvice` annotation
 
-<img src="globarExceptionHandling.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="globarExceptionHandling.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Here we will handle all global exception in this controller `@ControllerAdvice`
 - We don't need to make exception handling REST specific. This can be used from **global controller** advice handler.
@@ -260,14 +260,14 @@ public class DemoRestController {
 	- Update an employee (PUT)
 	- Delete an employee (DELETE)
 
-<img src="namingRestInterface.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="namingRestInterface.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Since name "employee" is often present, we will use such naming
 
 
 ### REST ANTI-PATTERNS
 
-<img src="antiPattern.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="antiPattern.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Use HTTP verbs for REST API names 
 
@@ -306,28 +306,28 @@ INSERT INTO `employee` VALUES
 - We are adding `Employee Service`
 	-  Between DAO and REST controller
 
-<img src="weAreAddingServiceLayer.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="weAreAddingServiceLayer.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="serviceLayer.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="serviceLayer.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
 - [Facade](https://en.wikipedia.org/wiki/Facade_pattern) 
 
-<img src="integratingMultipleDataSource.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="integratingMultipleDataSource.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Pulling data from multiple sources
 2. Providing **Rest Controller** single view as Service from multiple data sources
 
 - We want to pull data from many sources
 
-<img src="BestPracticeArhitecture.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="BestPracticeArhitecture.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Even if you have one DAO its recommended separating **Service** and **DAO** for future **architecture**.
 
-<img src="serviceTag.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="serviceTag.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Old ones
 2. `@Service` is new one
@@ -369,11 +369,11 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 ### Best practices using service layer
 
-<img src="serviceLayerBestPractives.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="serviceLayerBestPractives.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Transactions are refactored to service layer
 
-<img src="performingMerge.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="performingMerge.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. `.merge` operation performs **update** or **modifying** depending on ID.
 	- If not equal to 0, perform update other perform insert
@@ -381,7 +381,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 - We want `@Transactional` refactored to **service layer**
 
-<img src="delettingDao.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="delettingDao.JPG" alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 
 <br>
@@ -407,11 +407,11 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 <br>
 
-<img src="sendingJSONtoSpringRestController.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="sendingJSONtoSpringRestController.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. For processing JSON data, setting HTTP request header is needed
 
-<img src="settinngHeaderInPostMan.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="settinngHeaderInPostMan.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Adding via POST
 
@@ -428,18 +428,18 @@ public class EmployeeServiceImpl implements EmployeeService {
 	}
 ```
 
-<img src="problemWhitoutDAO.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="problemWhitoutDAO.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1.  We created interface and implementation for **Employee**
 3. Do we create again for Customer, Student, Product Book
 
-<img src="sameWillBe.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="sameWillBe.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Such implementation will be around the same only these specified types would change.
 
 - Create **DAO** for me, input 
 
-<img src="inputting.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="inputting.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Spring Data JPA provides **The interface JpaRepository**
 
@@ -447,24 +447,24 @@ public class EmployeeServiceImpl implements EmployeeService {
 	- Spring will provide following methods
 	- **SOLUTION** Spring Data **JPA**
 
-<img src="SpringDataJPAsolution.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="SpringDataJPAsolution.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="extendsReposotory.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="extendsReposotory.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - You just extends **JpaRepository<Employee, Integer>** 
 
 - [JPARepository](www.luv2code.com/jpa-repository-javadoc)
 
-<img src="JPAminimizedBoilerplate.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="JPAminimizedBoilerplate.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Old way
 2. New way
 
 - JPA data spring advanced features
 
-<img src="JPAadvancedFeatures.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="JPAadvancedFeatures.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - [Advanced repositories](www.luv2code.com/spring-data-jpa-defining-custom-queries)
 
@@ -472,7 +472,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 - Using **Optional** in Java 
 
-<img src="optionalnJava.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="optionalnJava.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 ```
 @Transactional
@@ -497,28 +497,28 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 ### Spring Data REST
 
-<img src="Spring Data REST.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="Spring Data REST.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - [Spring Data REST](https://spring.io/projects/spring-data-rest)
 
-<img src="Spring Data REST 2.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="Spring Data REST 2.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 <br>
 
-<img src="restEndPoint.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="restEndPoint.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 1. Will automatically makes such REST endpoint
 	- this will create REST API `/employees`
 
 - Just need to add Spring Data REST to your **Maven POM** file. **That's t it**
 
-<img src="restEndPoint.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="restEndPoint.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 - Just import **dependency** and Spring Data REST will scan project for **Repository** and expose these automatically
 
 <br>
 
-<img src="pomFileJa.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="500"/>
+<img src="pomFileJa.JPG"  alt="Spring boot 04, spring 07 & hibernate for beginners course!" width="600"/>
 
 ## Three Things needed
 

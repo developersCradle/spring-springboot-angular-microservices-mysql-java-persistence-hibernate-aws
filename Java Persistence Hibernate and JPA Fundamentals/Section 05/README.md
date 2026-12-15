@@ -42,7 +42,7 @@ Getting Started with JPA.
 > ⁉️ **Kide** taught me practical usage of the **JPA**(**DataNucleus**). ⁉️
 
 <div align="center"/>
-	<img src="datanucleusInKideAriBest.jpg"  alt="Hibernate Java Persistence!" width="500"/>
+	<img src="datanucleusInKideAriBest.jpg"  alt="Hibernate Java Persistence!" width="600"/>
 </div>
 
 

@@ -6,13 +6,13 @@ Pod.
 
 # 13. Introduction.
 
-<img src="pod.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
+<img src="pod.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 - In Java basic building block would be **Java** class.
 
-<img src="summaryDocker.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
+<img src="summaryDocker.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
-<img src="pod2.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
+<img src="pod2.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. Smallest of unit of k8.
 2. Pod can **run one or more containers**.
@@ -21,7 +21,7 @@ Pod.
 
 # 14. Simple Pod Creation
 
-<img src="yaml.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
+<img src="yaml.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. `kind` what **kind/type** of Kubernetes resource you will be creating.
 2. `spec` will have parameters for creating of the **type/resource**.

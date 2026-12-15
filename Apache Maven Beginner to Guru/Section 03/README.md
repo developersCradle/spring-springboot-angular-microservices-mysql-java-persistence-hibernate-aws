@@ -13,7 +13,7 @@ Compiling Java.
 <img 
 src="javaCompile.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. These files are getting into **javac**.
@@ -22,7 +22,7 @@ width="500"
 
 <img src="packingJava.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. Java project will have many files.
@@ -31,7 +31,7 @@ width="500"
 <img 
 src="javaPackaging.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. There are many ways to back Java application.
@@ -41,7 +41,7 @@ width="500"
 <img 
 src="javaDeployment.PNG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. Nowadays, industry is moving more into **Deployable Stand-Alone** format.
@@ -104,7 +104,7 @@ unzip myjar.jar
 <img 
 src="noticeTheUnzipFiles.JPG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. Notice the **unzipped** files, there is more than one file!
@@ -145,7 +145,7 @@ width="500"
 <img 
 src="weCanSeeTheOutputWorkingCorrectly.JPG"  
 alt="Apache maven: beginner to guru course!" 
-width="500"
+width="600"
 />
 
 1. As you can see, the imported library working, the second print is in **lower** cases.

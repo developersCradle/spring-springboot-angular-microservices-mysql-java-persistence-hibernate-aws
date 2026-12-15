@@ -9,7 +9,7 @@ Introduction.
 - This is for Java Spring developers.
     - Docker improves development speed. 
 
-<img src="cloudNativeApplicationDevelopement.PNG"  alt="Kubernetes masterclass for beginners course!" width="500"/>
+<img src="cloudNativeApplicationDevelopement.PNG"  alt="Kubernetes masterclass for beginners course!" width="600"/>
 
 1. This is mindset for developing applications.
 
